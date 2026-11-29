@@ -57,7 +57,8 @@ export default {
   },
 };
 
-// Alte Artikeladressen: /blog-<slug> (auch mit /) → 301 auf /blog/<slug>.
+// Alte Artikeladressen: /blog-<slug>, /blog-<slug>/ und /blog-<slug>.html → 301 auf /blog/<slug>.
+// (.html war das Format der alten Social-Media-Links, z. B. in Metricool.)
 //
 // Es wird bewusst NICHT geprüft, ob der Artikel existiert: sonst müsste der Worker
 // für jede alte Adresse einen Unterabruf machen. Gibt es den Slug nicht, landet die
@@ -65,7 +66,7 @@ export default {
 // weil /blog/<slug> den Worker gar nicht mehr erreicht (run_worker_first).
 async function legacyBlogRedirect(request, url) {
   if (request.method !== "GET" && request.method !== "HEAD") return null;
-  const match = url.pathname.match(/^\/blog-([a-z0-9][a-z0-9-]*)\/?$/);
+  const match = url.pathname.match(/^\/blog-([a-z0-9][a-z0-9-]*)(?:\.html|\/)?$/);
   if (!match) return null;
   const target = new URL(`/blog/${match[1]}`, url);
   target.search = url.search;
