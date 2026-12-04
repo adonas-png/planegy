@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Investitionsmehrkosten berechnen: So geht es bei erneuerbaren Anlagen – PLANEGY</title>
+  <meta name="description" content="Investitionsmehrkosten bei erneuerbaren Energien berechnen: Formel, Referenzinvestition, Rechenbeispiel und Nachweise für EEW, BEW und AGVO-Förderung." />
+  <meta name="author" content="Alexios Donas, PLANEGY" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Investitionsmehrkosten berechnen: So geht es bei erneuerbaren Anlagen" />
+  <meta property="og:description" content="Investitionsmehrkosten bei erneuerbaren Energien berechnen: Formel, Referenzinvestition, Rechenbeispiel und Nachweise für EEW, BEW und AGVO-Förderung." />
+  <meta property="og:image" content="https://planegy.de/assets/og-planegy.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="PLANEGY, Ingenieurbüro für Energieplanung" />
+  <meta property="og:url" content="https://planegy.de/blog/investitionsmehrkosten-berechnung-erneuerbare" />
+  <meta property="og:site_name" content="PLANEGY" />
+  <meta property="og:locale" content="de_DE" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://planegy.de/assets/og-planegy.png" />
+  <link rel="canonical" href="https://planegy.de/blog/investitionsmehrkosten-berechnung-erneuerbare" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "mainEntityOfPage": { "@type": "WebPage", "@id": "https://planegy.de/blog/investitionsmehrkosten-berechnung-erneuerbare" },
+    "headline": "Investitionsmehrkosten berechnen: So geht es bei erneuerbaren Anlagen",
+    "author": { "@type": "Person", "name": "Alexios Donas" },
+    "publisher": { "@type": "Organization", "name": "PLANEGY", "url": "https://planegy.de" },
+    "datePublished": "2026-12-04",
+    "dateModified": "2026-12-04",
+    "description": "Investitionsmehrkosten bei erneuerbaren Energien berechnen: Formel, Referenzinvestition, Rechenbeispiel und Nachweise für EEW, BEW und AGVO-Förderung."
+  }
+  </script>
+  <script src="/assets/consent.js" defer></script>
+  <link rel="stylesheet" href="/assets/fonts.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%231a7fd4'/><text y='.9em' font-size='75' x='12'>⚡</text></svg>" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --blue:#1a7fd4; --blue-l:#3b9ae1; --blue-d:#1565b0; --navy:#0d2b5e; --slate:#64748b; --border:#e2e8f0; --off:#f8fafc; }
+    html { scroll-behavior: smooth; }
+    body { font-family:'Inter',sans-serif; color:var(--navy); background:#fff; -webkit-font-smoothing:antialiased; }
+    nav { background:var(--navy); padding:0 5%; display:flex; align-items:center; justify-content:space-between; height:70px; position:sticky; top:0; z-index:100; }
+    .nav-logo { font-family:'DM Sans',sans-serif; font-size:1.4rem; font-weight:800; color:#fff; text-decoration:none; letter-spacing:-.5px; }
+    .nav-logo span { color:var(--blue-l); }
+    .nav-back { font-size:.85rem; color:rgba(255,255,255,.6); text-decoration:none; display:flex; align-items:center; gap:.4rem; transition:color .2s; }
+    .nav-back:hover { color:#fff; }
+    .article-hero { background:linear-gradient(135deg,#0d2b5e,#1a7fd4); padding:70px 5% 60px; position:relative; overflow:hidden; }
+    .article-hero::before { content:"⚡"; position:absolute; right:8%; top:50%; transform:translateY(-50%); font-size:14rem; opacity:.07; line-height:1; pointer-events:none; }
+    .hero-inner { max-width:860px; margin:0 auto; position:relative; z-index:1; }
+    .breadcrumb { display:flex; align-items:center; gap:.5rem; margin-bottom:1.5rem; font-size:.8rem; }
+    .breadcrumb a { color:rgba(255,255,255,.5); text-decoration:none; }
+    .breadcrumb a:hover { color:rgba(255,255,255,.9); }
+    .breadcrumb span { color:rgba(255,255,255,.3); }
+    .article-cat { display:inline-block; background:#1a7fd4; color:#fff; font-size:.72rem; font-weight:700; padding:.3rem .8rem; border-radius:4px; text-transform:uppercase; letter-spacing:.06em; margin-bottom:1rem; }
+    .article-hero h1 { font-family:'DM Sans',sans-serif; font-size:clamp(1.6rem,3.5vw,2.4rem); font-weight:800; color:#fff; line-height:1.15; letter-spacing:-.02em; margin-bottom:1rem; }
+    .article-meta { display:flex; align-items:center; gap:1.5rem; flex-wrap:wrap; }
+    .article-meta span { font-size:.82rem; color:rgba(255,255,255,.55); }
+    .article-meta strong { color:rgba(255,255,255,.8); }
+    .article-layout { max-width:1100px; margin:0 auto; padding:60px 5% 80px; display:grid; grid-template-columns:1fr 280px; gap:4rem; align-items:start; }
+    .article-body { min-width:0; }
+    .prose h2 { font-family:'DM Sans',sans-serif; font-size:1.4rem; font-weight:800; color:var(--navy); margin:2.5rem 0 .8rem; padding-bottom:.5rem; border-bottom:2px solid var(--blue); display:inline-block; }
+    .prose h3 { font-size:1.05rem; font-weight:700; color:var(--navy); margin:1.5rem 0 .5rem; }
+    .prose p { font-size:.97rem; color:#374151; line-height:1.85; margin-bottom:1rem; }
+    .prose ul,.prose ol { padding-left:1.5rem; margin-bottom:1rem; }
+    .prose li { font-size:.95rem; color:#374151; line-height:1.75; margin-bottom:.4rem; }
+    .prose strong { color:var(--navy); font-weight:700; }
+    .prose a { color:var(--blue); text-decoration:none; }
+    .prose a:hover { text-decoration:underline; }
+    .prose table { width:100%; border-collapse:collapse; margin:1.5rem 0; font-size:.88rem; }
+    .prose th { background:var(--navy); color:#fff; padding:.75rem 1rem; text-align:left; font-weight:600; }
+    .prose td { padding:.65rem 1rem; border-bottom:1px solid var(--border); color:#374151; }
+    .prose tr:nth-child(even) td { background:var(--off); }
+    .sidebar { position:sticky; top:90px; }
+    .sidebar-card { background:var(--off); border:1px solid var(--border); border-radius:14px; padding:1.5rem; margin-bottom:1.2rem; }
+    .sidebar-card h3 { font-family:'DM Sans',sans-serif; font-size:.95rem; font-weight:800; color:var(--navy); margin-bottom:1rem; }
+    .author-card { text-align:center; }
+    .author-avatar { width:70px; height:70px; border-radius:50%; background:linear-gradient(135deg,var(--navy),var(--blue)); display:flex; align-items:center; justify-content:center; font-size:2rem; margin:0 auto 1rem; }
+    .author-name { font-weight:700; font-size:.92rem; color:var(--navy); }
+    .author-role { font-size:.78rem; color:var(--slate); margin-top:.2rem; }
+    .author-cta { display:block; margin-top:1rem; background:var(--blue); color:#fff; text-decoration:none; padding:.6rem; border-radius:8px; font-size:.82rem; font-weight:700; text-align:center; transition:background .2s; }
+    .author-cta:hover { background:var(--blue-d); }
+    .cta-banner { background:linear-gradient(135deg,var(--navy),#1a4a8a); border-radius:16px; padding:2.5rem; margin-top:3rem; text-align:center; }
+    .cta-banner h3 { font-family:'DM Sans',sans-serif; font-size:1.2rem; font-weight:800; color:#fff; margin-bottom:.5rem; }
+    .cta-banner p { color:rgba(255,255,255,.6); font-size:.88rem; margin-bottom:1.2rem; }
+    .cta-banner a { background:var(--blue); color:#fff; text-decoration:none; padding:.75rem 1.5rem; border-radius:10px; font-weight:700; font-size:.9rem; display:inline-block; transition:background .2s; }
+    .cta-banner a:hover { background:var(--blue-d); }
+    footer { background:var(--navy); padding:30px 5%; text-align:center; }
+    footer p { font-size:.82rem; color:rgba(255,255,255,.4); }
+    footer a { color:rgba(255,255,255,.5); text-decoration:none; margin:0 .7rem; }
+    footer a:hover { color:var(--blue-l); }
+    @media(max-width:900px) { .article-layout { grid-template-columns:1fr; } .sidebar { position:static; } }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="/" class="nav-logo">PLAN<span>EGY</span></a>
+  <a href="/blog" class="nav-back">← Zurück zum Blog</a>
+</nav>
+
+<div class="article-hero">
+  <div class="hero-inner">
+    <div class="breadcrumb">
+      <a href="/">Startseite</a>
+      <span>/</span>
+      <a href="/blog">Blog</a>
+      <span>/</span>
+      <span style="color:rgba(255,255,255,.7)">Investitionsmehrkosten berechnen: So geht es bei erneuerbaren Anlagen</span>
+    </div>
+    <div class="article-cat">Energie</div>
+    <h1>Investitionsmehrkosten berechnen: So geht es bei erneuerbaren Anlagen</h1>
+    <div class="article-meta">
+      <span>📅 <strong>Dezember 2026</strong></span>
+      <span>⏱ <strong>10 Min. Lesezeit</strong></span>
+      <span>👤 <strong>Alexios Donas</strong>, PLANEGY</span>
+    </div>
+  </div>
+</div>
+
+<div class="article-layout">
+  <article class="article-body">
+    <div class="prose">
+      
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-20616/1796207587429_Energieberaterin-vergleicht-Investitionskosten-erneuerbarer-Anlagen.jpeg" alt="Eine Energieberaterin vergleicht die Investitionskosten für Anlagen zur Nutzung erneuerbarer Energien."></p>
+<p>Wer für eine Wärmepumpe, eine Biomasseanlage oder ein Wärmenetz Bundesförderung nach der Allgemeinen Gruppenfreistellungsverordnung (AGVO) beantragt, bekommt in der Regel keinen Zuschuss auf die vollen Kosten. Gefördert werden die Investitionsmehrkosten: das, was die klimafreundliche Anlage mehr kostet als eine realistische, weniger umweltfreundliche Alternative. Die Rechnung selbst ist eine Subtraktion. Über die Höhe des Zuschusses entscheidet aber, welche Vergleichsanlage Sie ansetzen, welche Kosten Sie einrechnen und wie belastbar Sie beides belegen. Genau an diesen Stellen gewinnen oder verlieren Unternehmen, Stadtwerke und Kommunen sechsstellige Beträge. Diese Anleitung zeigt Ihnen die Formel, die Regeln je Anlagentyp, ein durchgerechnetes Beispiel und die Nachweise, die KfW und BAFA verlangen.</p>
+<div data-blg-cta="after_tldr" data-blg-cta-layout="split" style="margin:28px 0;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;box-sizing:border-box;"><div style="border-radius:26px;padding:min(22px,3.2vw);background:radial-gradient(circle at 100% 0%,#d6e8f7 0 150px,rgba(255,255,255,0) 151px),radial-gradient(circle at 0% 100%,#d6e8f7 0 130px,rgba(255,255,255,0) 131px),linear-gradient(180deg,#e4f0fa 0%,#f1f7fc 100%);"><div style="background:#ffffff;border-radius:18px;box-shadow:0 12px 34px rgba(0,0,0,0.13);overflow:hidden;"><div style="display:flex;flex-wrap:wrap;"><div style="flex:1 0 36%;min-width:220px;box-sizing:border-box;padding:30px 76px 30px 26px;color:#ffffff;background:linear-gradient(104deg,#0c3c65 0%,#07233a 82%,rgba(0,0,0,0) 82.15%);"><div style="margin:0 0 14px;"><span style="display:inline-block;max-width:100%;box-sizing:border-box;border-radius:999px;padding:6px 13px;font-size:12px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;line-height:1.3;background:#ffffff;color:#0f4b7e;">PLANEGY</span></div><div style="font-size:12px;opacity:0.75;">planegy.de</div></div><div style="flex:999 1 300px;min-width:0;padding:30px 28px;"><div style="font-size:23px;font-weight:800;line-height:1.2;letter-spacing:-0.01em;color:#1f2937;margin:0;">Förderrechnungen fundiert absichern</div><div style="font-size:15px;line-height:1.55;color:#64748b;margin:0 0 22px;">PLANEGY unterstützt Unternehmen und Kommunen bei Fördermitteln und entwickelt technologieoffene Energielösungen von der Analyse bis zur Umsetzung.</div><a href="https://planegy.de/leistungen" style="display:inline-flex;align-items:center;gap:9px;border-radius:10px;font-weight:700;font-size:15px;text-decoration:none;padding:13px 22px 13px 26px;background:#1A7FD4;color:#ffffff;">Genehmigung<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="display:block;flex:0 0 auto;"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></div></div></div></div></div>
+<h2 id="kurz-gesagt" tabindex="-1">Kurz gesagt</h2>
+<ul>
+<li>Investitionsmehrkosten (IMK) sind die Differenz zwischen den Kosten Ihrer erneuerbaren Anlage und einer technisch vergleichbaren, weniger klimafreundlichen Referenzinvestition.</li>
+<li>Bei Wärmepumpen und Biomasse wird die fossile Vergleichsanlage abgezogen, bei Solarthermie, Wärmespeichern und Tiefengeothermie gelten die vollen Nettokosten als Mehrkosten.</li>
+<li>Die Referenz muss realistisch sein und mit einem konkreten Vergleichsangebot belegt werden; sie bestimmt direkt die Förderhöhe.</li>
+<li>Anteilige Planungskosten gehören in die Rechnung, Betriebskosten nicht, und Kostensteigerungen nach Antragstellung erhöhen den Zuschuss nicht mehr.</li>
+<li>Bei Wärmenetzen in der BEW zählt zusätzlich die Wirtschaftlichkeitslücke als Obergrenze.</li>
+</ul>
+<h2 id="inhaltsverzeichnis" tabindex="-1">Inhaltsverzeichnis</h2>
+<ul>
+<li><a href="#was-investitionsmehrkosten-sind-und-wann-sie-sie-brauchen">Was Investitionsmehrkosten sind und wann Sie sie brauchen</a></li>
+<li><a href="#die-formel-so-rechnen-kfw-und-bafa">Die Formel: So rechnen KfW und BAFA</a></li>
+<li><a href="#welche-rechenlogik-fur-welche-anlage-gilt">Welche Rechenlogik für welche Anlage gilt</a></li>
+<li><a href="#die-referenzinvestition-hier-entscheidet-sich-die-forderhohe">Die Referenzinvestition: Hier entscheidet sich die Förderhöhe</a></li>
+<li><a href="#rechenbeispiel-grosswarmepumpe-fur-prozesswarme">Rechenbeispiel: Großwärmepumpe für Prozesswärme</a></li>
+<li><a href="#warmenetze-mehrkosten-und-wirtschaftlichkeitslucke">Wärmenetze: Mehrkosten und Wirtschaftlichkeitslücke</a></li>
+<li><a href="#nachweise-und-ablauf-schritt-fur-schritt">Nachweise und Ablauf: Schritt für Schritt</a></li>
+<li><a href="#so-unterstutzt-planegy-ihre-forderrechnung">So unterstützt PLANEGY Ihre Förderrechnung</a></li>
+<li><a href="#unsere-sicht-die-referenz-ist-eine-technische-entscheidung-keine-formalie">Unsere Sicht: Die Referenz ist eine technische Entscheidung, keine Formalie</a></li>
+<li><a href="#haufige-fragen-zu-investitionsmehrkosten">Häufige Fragen zu Investitionsmehrkosten</a></li>
+<li><a href="#quellen">Quellen</a></li>
+</ul>
+<h2 id="was-investitionsmehrkosten-sind-und-wann-sie-sie-brauchen" tabindex="-1">Was Investitionsmehrkosten sind und wann Sie sie brauchen</h2>
+<p>Der Begriff stammt aus dem EU-Beihilferecht. Die AGVO erlaubt staatliche Zuschüsse für Umwelt- und Energieprojekte ohne Einzelgenehmigung durch die EU-Kommission, begrenzt sie aber auf den Teil der Investition, der tatsächlich dem Klimaschutz dient. Das <a href="https://www.bafa.de/SharedDocs/Downloads/DE/Energie/eew_infoblatt_investitionsmehrkosten_2021.pdf?__blob=publicationFile&amp;v=3" rel="nofollow noopener noreferrer" target="_blank">BAFA-Informationsblatt zu Investitionsmehrkosten</a> stellt klar, dass bei einer Förderung nach Artikel 36, 38, 41 oder 46 AGVO die beihilfefähigen Kosten den Investitionsmehrkosten entsprechen.</p>
+<p>Das <a href="https://www.kfw.de/PDF/Download-Center/F%C3%B6rderprogramme-(Inlandsf%C3%B6rderung)/PDF-Dokumente/6000004389_M_295_EE_Prozessw%C3%A4rme.pdf" rel="nofollow noopener noreferrer" target="_blank">KfW-Merkblatt zum Kredit 295</a> (Stand 12/2025) definiert sie als Kostendifferenz zwischen einer effizienten oder klimafreundlichen Investition und einer weniger klimafreundlichen, aber günstigeren.</p>
+<p>Relevant wird die Rechnung für Sie vor allem in drei Situationen:</p>
+<ul>
+<li><strong>Industrie und Mittelstand:</strong> Prozesswärme aus Wärmepumpen, Biomasse oder Solarthermie über die Bundesförderung für Energie- und Ressourceneffizienz in der Wirtschaft (EEW), insbesondere Modul 4 Premium mit Einsparkonzept.</li>
+<li><strong>Unternehmen mit Gebäudewärme:</strong> Nach den Angaben des <a href="https://www.bafa.de/DE/Energie/Heizen_mit_Erneuerbaren_Energien/Foerderprogramm_im_Ueberblick/foerderprogramm_im_ueberblick.html" rel="nofollow noopener noreferrer" target="_blank">BAFA zum Programm Heizen mit erneuerbaren Energien</a> sind bei Unternehmen, die nach AGVO gefördert werden, nur die Mehrkosten gegenüber einer technisch und wirtschaftlich realistischen Alternative förderfähig.</li>
+<li><strong>Stadtwerke und Kommunen:</strong> Erzeugungsanlagen in Wärmenetzen, bei denen die Mehrkosten der Erzeugung und die Netzkosten getrennt betrachtet werden.</li>
+</ul>
+<p>Welche Kostenpositionen Sie überhaupt ansetzen dürfen, haben wir im Beitrag zu <a href="https://planegy.de/blog/forderfahige-kosten-energieprojekte" target="_blank" rel="noopener">förderfähigen Kosten bei Energieprojekten</a> ausführlich zusammengestellt.</p>
+<h2 id="die-formel-so-rechnen-kfw-und-bafa" tabindex="-1">Die Formel: So rechnen KfW und BAFA</h2>
+<p>Das <a href="https://www.kfw.de/PDF/Download-Center/F%C3%B6rderprogramme-(Inlandsf%C3%B6rderung)/PDF-Dokumente/6000004398_Infoblatt_295_Investitionsmehrkosten.pdf" rel="nofollow noopener noreferrer" target="_blank">KfW-Infoblatt zur Ermittlung der förderfähigen Kosten</a> nennt das Schema:</p>
+<table>
+<thead>
+<tr>
+<th>Position</th>
+<th>Vorzeichen</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Förderfähige Investitionskosten der klimafreundlichen Anlage</td>
+<td>+</td>
+</tr>
+<tr>
+<td>Investitionsnebenkosten (z. B. anteilige Planung)</td>
+<td>+</td>
+</tr>
+<tr>
+<td>Kosten der Referenztechnologie (falls anzusetzen)</td>
+<td>−</td>
+</tr>
+<tr>
+<td>Kosten des Einsparkonzepts (nur EEW Modul 4)</td>
+<td>+</td>
+</tr>
+<tr>
+<td><strong>= Investitionsmehrkosten</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Die <a href="https://www.kfw.de/PDF/Download-Center/F%C3%B6rderprogramme-(Inlandsf%C3%B6rderung)/PDF-Dokumente/6000000218_F_271_281_272_282_Checkliste.pdf" rel="nofollow noopener noreferrer" target="_blank">KfW-Checkliste zu den Investitionsmehrkosten</a> beschreibt zwei Wege, auf denen Sie zum Ergebnis kommen:</p>
+<ol>
+<li><strong>Getrennt ermittelbare Kosten:</strong> Lässt sich das „grüne“ Element innerhalb einer Gesamtinvestition klar abgrenzen, etwa ein Solarfeld neben einer ohnehin geplanten Hallensanierung, sind dessen Kosten die Mehrkosten.</li>
+<li><strong>Differenzmethode:</strong> Sie stellen die geplante Anlage einer technisch vergleichbaren Investition gegenüber, die weniger Umweltschutz oder Energieeffizienz bietet, und ziehen deren Kosten ab.</li>
+</ol>
+<p>In beiden Fällen gilt: Anteilige Planungsmehrkosten gehören in die Mehrkosten. Was nicht hineingehört, sind laufende Ausgaben. Das KfW-Merkblatt 295 schließt Betriebskosten grundsätzlich aus; förderfähig sind die einmaligen Ausgaben für Erwerb und Installation materieller und immaterieller Vermögensgegenstände.</p>
+<h2 id="welche-rechenlogik-fur-welche-anlage-gilt" tabindex="-1">Welche Rechenlogik für welche Anlage gilt</h2>
+<p>Ob Sie überhaupt eine Referenz abziehen müssen, hängt vom Verwendungszweck ab. Die KfW-Checkliste ordnet das je AGVO-Artikel zu:</p>
+<table>
+<thead>
+<tr>
+<th>Anlage</th>
+<th>Rechnung der Investitionsmehrkosten</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Große effiziente Wärmepumpe (Art. 38 AGVO)</td>
+<td>Investitionskosten minus fossil befeuerte Vergleichsanlage</td>
+</tr>
+<tr>
+<td>Biomasseanlage (Art. 41 AGVO)</td>
+<td>Investitionskosten minus fossil befeuerte Vergleichsanlage</td>
+</tr>
+<tr>
+<td>Große Solarkollektoranlage</td>
+<td>Volle Nettoinvestitionskosten inkl. anteiliger Planung</td>
+</tr>
+<tr>
+<td>Wärmespeicher</td>
+<td>Volle Nettoinvestitionskosten inkl. anteiliger Planung</td>
+</tr>
+<tr>
+<td>Biogasleitung</td>
+<td>Volle Nettoinvestitionskosten inkl. anteiliger Planung</td>
+</tr>
+<tr>
+<td>Tiefengeothermie</td>
+<td>Volle Nettoinvestitionskosten inkl. anteiliger Planung</td>
+</tr>
+<tr>
+<td>Erzeugungsanlage im Wärmenetz (Art. 46 AGVO)</td>
+<td>Differenz zur fossil befeuerten Vergleichsanlage</td>
+</tr>
+<tr>
+<td>Verteilnetz (Art. 46 AGVO)</td>
+<td>Gesamte Netzkosten, begrenzt auf Netzkosten minus erwarteten Betriebsgewinn</td>
+</tr>
+</tbody>
+</table>
+<p>Ein Sonderfall aus der Praxis: Ergänzt ein Unternehmen eine bestehende Heizung um eine Solarthermieanlage, die nur den Brennstoffbedarf senkt, sind laut BAFA die Investitionskosten in vollem Umfang als Mehrkosten förderfähig. Es gibt hier schlicht keine Alternative, die man hätte bauen müssen.</p>
+<h2 id="die-referenzinvestition-hier-entscheidet-sich-die-forderhohe" tabindex="-1">Die Referenzinvestition: Hier entscheidet sich die Förderhöhe</h2>
+<p>Jeder Euro, den die Referenz günstiger ist, erhöht die Mehrkosten und damit den Zuschuss. Deshalb prüfen die Förderstellen die Vergleichsanlage genau. Das <a href="https://fs.egov.sachsen.de/formserv/findform?areashortname=sab&amp;shortname=sab62240" rel="nofollow noopener noreferrer" target="_blank">Merkblatt der Sächsischen Aufbaubank zum Vergleichsszenario</a> fasst die Anforderungen zusammen. Das sogenannte kontrafaktische Szenario, also die Investition, die Sie ohne Förderung getätigt hätten, muss:</p>
+<ul>
+<li>eine vergleichbare Produktionskapazität und Lebensdauer haben,</li>
+<li>dem geltenden Recht entsprechen,</li>
+<li>glaubwürdig und realistisch für genau Ihr Unternehmen sein, auch mit Blick auf Marktbedingungen und Anreize aus dem EU-Emissionshandel,</li>
+<li>sich auf ein konkretes Vergleichsangebot oder ein vergleichbares Vorhaben stützen.</li>
+</ul>
+<p>Für die EEW Modul 4 legt die <a href="https://www.kfw.de/PDF/Download-Center/F%C3%B6rderprogramme-(Inlandsf%C3%B6rderung)/PDF-Dokumente/6000004471_M_295_Anlage_TMA_Modul4.pdf" rel="nofollow noopener noreferrer" target="_blank">KfW-Anlage zum Merkblatt 295</a> (Stand 12/2025) drei Regeln fest, die in der Praxis oft übersehen werden:</p>
+<ul>
+<li>Der maximale Systemnutzen Ihrer Anlage darf um höchstens 10 % von dem der Referenzanlage abweichen. Eine 1-MW-Wärmepumpe lässt sich also nicht mit einem 600-kW-Kessel vergleichen.</li>
+<li>Für die Berechnung der Treibhausgaseinsparung ist dieselbe Referenz heranzuziehen wie für die Mehrkosten. Wer eine besonders günstige, aber emissionsarme Referenz wählt, schmälert damit seine CO₂-Bilanz.</li>
+<li>Ein Bestandsvergleich, etwa mit der Generalüberholung der alten Anlage, ist bei IMK-Förderung nicht zulässig.</li>
+</ul>
+<p>Und wenn es gar keine vernünftige Alternative gibt? Das <a href="https://urteile.ai/e/d_a4chyw3nd9/vg-frankfurt-am-main-11-k-742-18-f" rel="nofollow noopener noreferrer" target="_blank">VG Frankfurt am Main</a> hat entschieden, dass die Referenzinvestition betriebswirtschaftlich überzeugend sein muss und, wenn sie fehlt, mit 0 anzusetzen ist. Das muss allerdings gut begründet sein, denn die Behörde trägt diese Begründung nicht für Sie vor.</p>
+<h2 id="rechenbeispiel-grosswarmepumpe-fur-prozesswarme" tabindex="-1">Rechenbeispiel: Großwärmepumpe für Prozesswärme</h2>
+<p>Ein mittelständischer Lebensmittelhersteller will seinen Prozesswärmebedarf künftig mit einer Großwärmepumpe von 600 kW decken. Die Zahlen sind ein vereinfachtes, angenommenes Beispiel:</p>
+<table>
+<thead>
+<tr>
+<th>Position</th>
+<th>Betrag</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wärmepumpe inkl. Installation und Einbindung</td>
+<td>780.000 €</td>
+</tr>
+<tr>
+<td>Anteilige Planungskosten</td>
+<td>45.000 €</td>
+</tr>
+<tr>
+<td>Kosten des Einsparkonzepts</td>
+<td>15.000 €</td>
+</tr>
+<tr>
+<td><strong>Summe faktisches Szenario</strong></td>
+<td><strong>840.000 €</strong></td>
+</tr>
+<tr>
+<td>Referenz: Erdgaskessel 600 kW laut Vergleichsangebot, inkl. Installation</td>
+<td>110.000 €</td>
+</tr>
+<tr>
+<td>Anteilige Planung der Referenz</td>
+<td>10.000 €</td>
+</tr>
+<tr>
+<td><strong>Summe Referenz</strong></td>
+<td><strong>120.000 €</strong></td>
+</tr>
+<tr>
+<td><strong>Investitionsmehrkosten</strong></td>
+<td><strong>720.000 €</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Auf diese 720.000 € wird der Fördersatz angewendet, der nach Unternehmensgröße gestaffelt ist und im jeweils gültigen Merkblatt steht. Bei angenommenen 35 % ergibt das einen Zuschuss von 252.000 €.</p>
+<p>Zwei Stellschrauben zeigen, wie empfindlich die Rechnung ist:</p>
+<ul>
+<li><strong>Referenz zu hoch angesetzt:</strong> Hätte der Betrieb statt des einfachen Kessels einen Brennwertkessel mit aufwendiger Abgasanlage für 200.000 € angenommen, sänken die Mehrkosten auf 640.000 € und der Zuschuss bei 35 % auf 224.000 €. Das sind 28.000 € weniger, nur durch die Wahl der Vergleichsanlage.</li>
+<li><strong>Planung vergessen:</strong> Ohne die anteiligen 45.000 € Planungskosten fehlen bei 35 % weitere 15.750 € Zuschuss.</li>
+</ul>
+<p>In manchen Programmlinien können Sie wählen, ob Sie auf die Mehrkosten mit voller Quote oder auf die Gesamtkosten mit reduzierter Quote fördern lassen. Rechnen Sie beide Wege mit den aktuellen Sätzen durch, bevor Sie den Antrag stellen. Laut KfW-Merkblatt 295 ist bei IMK-Förderung ein Referenzangebot für jede Maßnahme Pflicht, bei Förderung der Gesamtkosten verlangt es das BAFA nur auf Anfrage. Wie sich solche Anlagen über die Laufzeit rechnen, zeigen wir am Beispiel der <a href="https://planegy.de/blog/power-to-heat-wirtschaftlichkeit" target="_blank" rel="noopener">Power-to-Heat-Wirtschaftlichkeit</a>.</p>
+<h2 id="warmenetze-mehrkosten-und-wirtschaftlichkeitslucke" tabindex="-1">Wärmenetze: Mehrkosten und Wirtschaftlichkeitslücke</h2>
+<p>Für Stadtwerke und Kommunen kommt eine zweite Grenze hinzu. In der Bundesförderung für effiziente Wärmenetze (BEW) beträgt die Förderquote nach dem <a href="https://www.bafa.de/SharedDocs/Downloads/DE/Energie/bew_merkblatt_antragstellung_m3.pdf?__blob=publicationFile&amp;v=2" rel="nofollow noopener noreferrer" target="_blank">BAFA-Merkblatt zur BEW-Antragstellung</a> 40 % der förderfähigen Ausgaben, höchstens 100 Mio. € pro Antrag, und ist auf die Wirtschaftlichkeitslücke begrenzt. Die Wirtschaftlichkeitslücke ist der Betrag, um den das Projekt über seine Laufzeit schlechter abschneidet als eine fossile Versorgung.</p>
+<p>Auch die KfW-Checkliste trennt bei Wärmenetzen nach Art. 46 AGVO: Für die Erzeugungsanlage zählt die Differenz zur fossilen Vergleichsanlage. Das Verteilnetz ist voll beihilfefähig, aber nur bis zur Höhe der Netzkosten abzüglich des erwarteten Betriebsgewinns, also der abgezinsten Einnahmen minus abgezinster Betriebskosten ohne Abschreibung und Finanzierung.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-20616/1796207667709_Kostengrenzen-fur-Erzeugungsanlage-und-Verteilnetz.jpeg" alt="Kostengrenzen für Erzeugungsanlage und Verteilnetz"></p>
+<p>Wer hier sauber rechnen will, braucht realistische Wärmepreise, Anschlussquoten und Verlustannahmen. Die Grundlagen dazu finden Sie in unseren Beiträgen zu <a href="https://planegy.de/blog/nahwarmenetz-kosten" target="_blank" rel="noopener">Kosten von Nahwärmenetzen</a> und zu <a href="https://planegy.de/blog/nahwaermenetze-planung-wirtschaftlichkeit" target="_blank" rel="noopener">Planung und Wirtschaftlichkeit von Nahwärmenetzen</a>.</p>
+<h2 id="nachweise-und-ablauf-schritt-fur-schritt" tabindex="-1">Nachweise und Ablauf: Schritt für Schritt</h2>
+<ol>
+<li><strong>Bedarf und Systemgrenze festlegen.</strong> Leistung, Temperaturniveau und Laufzeit definieren, welche Referenz überhaupt vergleichbar ist. Hier entsteht der häufigste Fehler: eine Referenz, die mehr als 10 % vom Systemnutzen abweicht.</li>
+<li><strong>Angebote für beide Szenarien einholen.</strong> Für die geplante Anlage und für die Referenz brauchen Sie konkrete Angebote mit gleichem Leistungsumfang. Pauschalwerte aus dem Internet reichen der Förderstelle nicht.</li>
+<li><strong>Kosten zuordnen.</strong> Investition, Installation und anteilige Planung hinein, Betrieb, Wartung und Brennstoff hinaus. Das sächsische Merkblatt zeigt, dass manche Landesprogramme indirekte Kosten als Pauschale von 7 % der direkten Kosten zulassen.</li>
+<li><strong>Einsparkonzept erstellen.</strong> In EEW Modul 4 Premium mit IMK ist das fertige Einsparkonzept Teil des Antrags, und die CO₂-Einsparung wird gegen dieselbe Referenz gerechnet.</li>
+<li><strong>Antrag vor Vorhabenbeginn stellen.</strong> Kalkulieren Sie Puffer ein: Das BAFA berücksichtigt keine Kostensteigerungen nach Antragstellung.</li>
+<li><strong>Umsetzung bestätigen lassen.</strong> Das <a href="https://www.kfw.de/PDF/Download-Center/F%C3%B6rderprogramme-(Inlandsf%C3%B6rderung)/PDF-Dokumente/6000004392_F_295_BnD_EEP.pdf" rel="nofollow noopener noreferrer" target="_blank">KfW-Formular Bestätigung nach Durchführung</a> verlangt bei Modul 4 die Unterschrift eines Sachverständigen aus der Expertenliste des Bundes in der Kategorie Energieaudit nach DIN EN 16247. Eine nachträgliche Erhöhung des Tilgungszuschusses ist bei Mehrkosten ausgeschlossen.</li>
+</ol>
+<h2 id="so-unterstutzt-planegy-ihre-forderrechnung" tabindex="-1">So unterstützt PLANEGY Ihre Förderrechnung</h2>
+<p>PLANEGY begleitet Industrie, Mittelstand, Stadtwerke und Kommunen von der Anlagenkonzeption über den Förderantrag bis zur Umsetzung. Unser Förderservice identifiziert passende Programme aus BEW, KfW, BAFA und EU-Mitteln und akquiriert Fördermittel bis 1,2 Mio. €. Weil wir keine eigenen Anlagen verkaufen, bewerten wir Wärmepumpe, Biomasse, BHKW oder BioLPG neutral und wählen die Referenz, die technisch trägt und im Antrag Bestand hat.</p>
+<p><img src="https://csuxjmfbwmkxiegfpljm.supabase.co/storage/v1/object/public/blog-images/organization-20616/1783501985791_planegy.jpg" alt="PLANEGY"></p>
+<p>Für Unternehmen haben wir dazu ein Angebot zu <a href="https://planegy.de/industrie" target="_blank" rel="noopener">Energieberatung und Energieaudit für die Industrie</a>, für Versorger <a href="https://planegy.de/stadtwerke" target="_blank" rel="noopener">Lösungen für Stadtwerke</a>. Alle Leistungsbereiche finden Sie in unserer <a href="https://planegy.de/leistungen" target="_blank" rel="noopener">Leistungsübersicht</a>.</p>
+<h2 id="unsere-sicht-die-referenz-ist-eine-technische-entscheidung-keine-formalie" tabindex="-1">Unsere Sicht: Die Referenz ist eine technische Entscheidung, keine Formalie</h2>
+<blockquote>
+<p>Viele Projekte behandeln die Investitionsmehrkosten als Rechenschritt am Ende der Planung. Wir sehen das umgekehrt: Wer die Referenzanlage erst beim Ausfüllen des Antrags bestimmt, hat die wichtigste Förderentscheidung bereits aus der Hand gegeben.</p>
+<p>Die Vergleichsanlage muss zur Leistung, zur Lebensdauer und zur Rechtslage Ihres Standorts passen. Gleichzeitig bestimmt sie Ihre CO₂-Einsparung und damit oft, ob ein Projekt die Programmschwelle überhaupt erreicht. Das lässt sich nur zusammen mit der Anlagenkonzeption sauber lösen.</p>
+<p>Deshalb arbeiten wir technologieoffen: Wir prüfen alle realistischen Optionen nebeneinander, ohne Herstellerinteresse, und verbinden die technische Auslegung mit der wirtschaftlichen und regulatorischen Bewertung. So entsteht eine Referenz, die der Prüfung durch KfW oder BAFA standhält, und ein Förderbetrag, den Sie in Ihre Investitionsentscheidung einplanen können.</p>
+<p><em>Alexios Donas</em></p>
+</blockquote>
+<h2 id="haufige-fragen-zu-investitionsmehrkosten" tabindex="-1">Häufige Fragen zu Investitionsmehrkosten</h2>
+<h3 id="was-ist-der-unterschied-zwischen-investitionsmehrkosten-und-investitionsgesamtkosten" tabindex="-1">Was ist der Unterschied zwischen Investitionsmehrkosten und Investitionsgesamtkosten?</h3>
+<p>Investitionsgesamtkosten (IGK) umfassen alle förderfähigen Kosten Ihrer Anlage. Investitionsmehrkosten (IMK) sind nur der Anteil, der über eine weniger klimafreundliche Referenz hinausgeht. Wo beide Wege offen stehen, gilt auf die Mehrkosten in der Regel eine höhere Quote, auf die Gesamtkosten eine niedrigere.</p>
+<h3 id="muss-ich-immer-eine-referenzanlage-abziehen" tabindex="-1">Muss ich immer eine Referenzanlage abziehen?</h3>
+<p>Nein. Bei großen Solarkollektoranlagen, Wärmespeichern, Biogasleitungen und Tiefengeothermie gelten laut KfW-Checkliste die vollen Nettokosten als Mehrkosten. Bei Wärmepumpen und Biomasse ist dagegen eine fossile Vergleichsanlage abzuziehen.</p>
+<h3 id="gehoren-planungskosten-in-die-berechnung" tabindex="-1">Gehören Planungskosten in die Berechnung?</h3>
+<p>Ja, anteilige Planungskosten sind laut KfW in den Mehrkosten zu berücksichtigen. Sinnvoll ist es, auch die Planungskosten der Referenz anteilig anzusetzen, damit der Vergleich in sich stimmig bleibt. Betriebs- und Wartungskosten bleiben außen vor.</p>
+<h3 id="was-passiert-wenn-die-anlage-teurer-wird-als-beantragt" tabindex="-1">Was passiert, wenn die Anlage teurer wird als beantragt?</h3>
+<p>Der Zuschuss steigt nicht mit. Das BAFA berücksichtigt Kostensteigerungen nach Antragstellung nicht, und die KfW schließt eine nachträgliche Erhöhung des Tilgungszuschusses aus. Belastbare Angebote vor dem Antrag sind deshalb Ihr bester Schutz.</p>
+<h3 id="gilt-die-rechnung-auch-fur-kommunale-warmenetze" tabindex="-1">Gilt die Rechnung auch für kommunale Wärmenetze?</h3>
+<p>Ja, für die Erzeugungsanlagen im Netz. Bei der BEW kommt die Wirtschaftlichkeitslücke als Obergrenze hinzu, die über die gesamte Laufzeit berechnet wird. Wie Kommunen Netzprojekte aus der Wärmeplanung heraus entwickeln, lesen Sie auf unserer Seite zur <a href="https://planegy.de/kommunen" target="_blank" rel="noopener">kommunalen Wärmeplanung</a>.</p>
+<h2 id="quellen" tabindex="-1">Quellen</h2>
+<p><a href="https://www.bafa.de/SharedDocs/Downloads/DE/Energie/eew_infoblatt_investitionsmehrkosten_2021.pdf?__blob=publicationFile&amp;v=3" rel="nofollow noopener noreferrer" target="_blank">BAFA: Informationsblatt Investitionsmehrkosten</a>
+<a href="https://www.bafa.de/DE/Energie/Heizen_mit_Erneuerbaren_Energien/Foerderprogramm_im_Ueberblick/foerderprogramm_im_ueberblick.html" rel="nofollow noopener noreferrer" target="_blank">BAFA: Heizen mit erneuerbaren Energien, Förderprogramm im Überblick</a>
+<a href="https://www.bafa.de/SharedDocs/Downloads/DE/Energie/bew_merkblatt_antragstellung_m3.pdf?__blob=publicationFile&amp;v=2" rel="nofollow noopener noreferrer" target="_blank">BAFA: Merkblatt Antragstellung BEW</a>
+<a href="https://www.kfw.de/PDF/Download-Center/F%C3%B6rderprogramme-(Inlandsf%C3%B6rderung)/PDF-Dokumente/6000004389_M_295_EE_Prozessw%C3%A4rme.pdf" rel="nofollow noopener noreferrer" target="_blank">KfW: Merkblatt Kredit 295, Stand 12/2025</a>
+<a href="https://www.kfw.de/PDF/Download-Center/F%C3%B6rderprogramme-(Inlandsf%C3%B6rderung)/PDF-Dokumente/6000004398_Infoblatt_295_Investitionsmehrkosten.pdf" rel="nofollow noopener noreferrer" target="_blank">KfW: Infoblatt Ermittlung der förderfähigen Kosten</a>
+<a href="https://www.kfw.de/PDF/Download-Center/F%C3%B6rderprogramme-(Inlandsf%C3%B6rderung)/PDF-Dokumente/6000000218_F_271_281_272_282_Checkliste.pdf" rel="nofollow noopener noreferrer" target="_blank">KfW: Checkliste Investitionsmehrkosten</a>
+<a href="https://www.kfw.de/PDF/Download-Center/F%C3%B6rderprogramme-(Inlandsf%C3%B6rderung)/PDF-Dokumente/6000004471_M_295_Anlage_TMA_Modul4.pdf" rel="nofollow noopener noreferrer" target="_blank">KfW: Anlage zum Merkblatt 295, Modul 4</a>
+<a href="https://www.kfw.de/PDF/Download-Center/F%C3%B6rderprogramme-(Inlandsf%C3%B6rderung)/PDF-Dokumente/6000004392_F_295_BnD_EEP.pdf" rel="nofollow noopener noreferrer" target="_blank">KfW: Bestätigung nach Durchführung, Kredit 295</a>
+<a href="https://fs.egov.sachsen.de/formserv/findform?areashortname=sab&amp;shortname=sab62240" rel="nofollow noopener noreferrer" target="_blank">Sächsische Aufbaubank: Merkblatt zum Vergleichsszenario</a>
+<a href="https://urteile.ai/e/d_a4chyw3nd9/vg-frankfurt-am-main-11-k-742-18-f" rel="nofollow noopener noreferrer" target="_blank">VG Frankfurt am Main, 11 K 742/18.F</a></p>
+<h2 id="empfehlungen" tabindex="-1">Empfehlungen</h2>
+<ul>
+<li><a href="https://planegy.de/blog/nahwarmenetz-kosten" target="_blank" rel="noopener">Nahwärmenetz Kosten: Investitionen, Förderung und Wirtschaftlichkeit</a></li>
+<li><a href="https://planegy.de/blog/power-to-heat-wirtschaftlichkeit" target="_blank" rel="noopener">Power-to-Heat-Wirtschaftlichkeit: Wann sich die Anlage rechnet</a></li>
+<li><a href="https://planegy.de/blog/forderfahige-kosten-energieprojekte" target="_blank" rel="noopener">Förderfähige Kosten bei Energieprojekten: Was Sie 2026 ansetzen können</a></li>
+<li><a href="https://planegy.de/blog/biomasse-heizkraftwerk-planung-und-nutzen-fur-kommunen" target="_blank" rel="noopener">Biomasse-Heizkraftwerk: Planung und Nutzen für Kommunen</a></li>
+</ul>
+    </div>
+    <div class="cta-banner">
+      <h3>Sie haben ein Energieprojekt?</h3>
+      <p>Beschreiben Sie uns kurz Ihre Ausgangssituation. Wir prüfen gemeinsam, ob und wie PLANEGY unterstützen kann.</p>
+      <a href="/kontakt">Projekt besprechen →</a>
+    </div>
+  </article>
+  <aside class="sidebar">
+    <div class="sidebar-card author-card">
+      <div class="author-avatar"><img src="alexios-donas.jpg" alt="Alexios Donas" style="width:100%;height:100%;border-radius:50%;object-fit:cover"></div>
+      <div class="author-name">Alexios Donas</div>
+      <div class="author-role">Energieberater & Gründer PLANEGY<br/>Zertifizierter Kommunaler Wärmemanager & European Energy Manager (EUREM)</div>
+      <a href="/kontakt" class="author-cta">Projekt besprechen</a>
+    </div>
+    <div class="sidebar-card">
+      <h3>📌 Leistungen</h3>
+      <a href="/leistungen" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Alle Leistungen</a>
+      <a href="/kommunen" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Für Kommunen</a>
+      <a href="/stadtwerke" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Für Stadtwerke</a>
+      <a href="/industrie" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Für Industrie &amp; Gewerbe</a>
+    </div>
+    <div class="sidebar-card">
+      <h3>📚 Mehr entdecken</h3>
+      <p style="font-size:.82rem;color:var(--slate);line-height:1.6">Weitere Fachartikel zu Energie, Wärmeplanung und Nachhaltigkeit im PLANEGY Blog.</p>
+      <a href="/blog" style="display:block;margin-top:.8rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Alle Artikel</a>
+    </div>
+  </aside>
+</div>
+
+<footer>
+  <p>
+    <a href="/">Startseite</a>
+    <a href="/leistungen">Leistungen</a>
+    <a href="/projekte">Projekte</a>
+    <a href="/blog">Blog</a>
+    <a href="/impressum">Impressum</a>
+    <a href="/datenschutz">Datenschutz</a>
+    <a href="#cookie-einstellungen" data-consent-settings>Cookie-Einstellungen</a>
+  </p>
+  <p style="margin-top:.8rem">© 2026 PLANEGY – Alexios Donas · Waiblingen</p>
+</footer>
+
+</body>
+</html>
