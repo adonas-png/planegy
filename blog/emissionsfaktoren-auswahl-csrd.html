@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Emissionsfaktoren für die CSRD richtig auswählen und belegen – PLANEGY</title>
+  <meta name="description" content="Welche Emissionsfaktoren für Scope 1, 2 und 3 nach CSRD und ESRS? Rangfolge, UBA-Liste, Strommix und prüfungssichere Dokumentation im Überblick." />
+  <meta name="author" content="Alexios Donas, PLANEGY" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Emissionsfaktoren für die CSRD richtig auswählen und belegen" />
+  <meta property="og:description" content="Welche Emissionsfaktoren für Scope 1, 2 und 3 nach CSRD und ESRS? Rangfolge, UBA-Liste, Strommix und prüfungssichere Dokumentation im Überblick." />
+  <meta property="og:image" content="https://planegy.de/assets/og-planegy.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="PLANEGY, Ingenieurbüro für Energieplanung" />
+  <meta property="og:url" content="https://planegy.de/blog/emissionsfaktoren-auswahl-csrd" />
+  <meta property="og:site_name" content="PLANEGY" />
+  <meta property="og:locale" content="de_DE" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://planegy.de/assets/og-planegy.png" />
+  <link rel="canonical" href="https://planegy.de/blog/emissionsfaktoren-auswahl-csrd" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "mainEntityOfPage": { "@type": "WebPage", "@id": "https://planegy.de/blog/emissionsfaktoren-auswahl-csrd" },
+    "headline": "Emissionsfaktoren für die CSRD richtig auswählen und belegen",
+    "author": { "@type": "Person", "name": "Alexios Donas" },
+    "publisher": { "@type": "Organization", "name": "PLANEGY", "url": "https://planegy.de" },
+    "datePublished": "2026-12-06",
+    "dateModified": "2026-12-06",
+    "description": "Welche Emissionsfaktoren für Scope 1, 2 und 3 nach CSRD und ESRS? Rangfolge, UBA-Liste, Strommix und prüfungssichere Dokumentation im Überblick."
+  }
+  </script>
+  <script src="/assets/consent.js" defer></script>
+  <link rel="stylesheet" href="/assets/fonts.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%231a7fd4'/><text y='.9em' font-size='75' x='12'>⚡</text></svg>" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --blue:#1a7fd4; --blue-l:#3b9ae1; --blue-d:#1565b0; --navy:#0d2b5e; --slate:#64748b; --border:#e2e8f0; --off:#f8fafc; }
+    html { scroll-behavior: smooth; }
+    body { font-family:'Inter',sans-serif; color:var(--navy); background:#fff; -webkit-font-smoothing:antialiased; }
+    nav { background:var(--navy); padding:0 5%; display:flex; align-items:center; justify-content:space-between; height:70px; position:sticky; top:0; z-index:100; }
+    .nav-logo { font-family:'DM Sans',sans-serif; font-size:1.4rem; font-weight:800; color:#fff; text-decoration:none; letter-spacing:-.5px; }
+    .nav-logo span { color:var(--blue-l); }
+    .nav-back { font-size:.85rem; color:rgba(255,255,255,.6); text-decoration:none; display:flex; align-items:center; gap:.4rem; transition:color .2s; }
+    .nav-back:hover { color:#fff; }
+    .article-hero { background:linear-gradient(135deg,#3b0764,#7c3aed); padding:70px 5% 60px; position:relative; overflow:hidden; }
+    .article-hero::before { content:"📊"; position:absolute; right:8%; top:50%; transform:translateY(-50%); font-size:14rem; opacity:.07; line-height:1; pointer-events:none; }
+    .hero-inner { max-width:860px; margin:0 auto; position:relative; z-index:1; }
+    .breadcrumb { display:flex; align-items:center; gap:.5rem; margin-bottom:1.5rem; font-size:.8rem; }
+    .breadcrumb a { color:rgba(255,255,255,.5); text-decoration:none; }
+    .breadcrumb a:hover { color:rgba(255,255,255,.9); }
+    .breadcrumb span { color:rgba(255,255,255,.3); }
+    .article-cat { display:inline-block; background:#7c3aed; color:#fff; font-size:.72rem; font-weight:700; padding:.3rem .8rem; border-radius:4px; text-transform:uppercase; letter-spacing:.06em; margin-bottom:1rem; }
+    .article-hero h1 { font-family:'DM Sans',sans-serif; font-size:clamp(1.6rem,3.5vw,2.4rem); font-weight:800; color:#fff; line-height:1.15; letter-spacing:-.02em; margin-bottom:1rem; }
+    .article-meta { display:flex; align-items:center; gap:1.5rem; flex-wrap:wrap; }
+    .article-meta span { font-size:.82rem; color:rgba(255,255,255,.55); }
+    .article-meta strong { color:rgba(255,255,255,.8); }
+    .article-layout { max-width:1100px; margin:0 auto; padding:60px 5% 80px; display:grid; grid-template-columns:1fr 280px; gap:4rem; align-items:start; }
+    .article-body { min-width:0; }
+    .prose h2 { font-family:'DM Sans',sans-serif; font-size:1.4rem; font-weight:800; color:var(--navy); margin:2.5rem 0 .8rem; padding-bottom:.5rem; border-bottom:2px solid var(--blue); display:inline-block; }
+    .prose h3 { font-size:1.05rem; font-weight:700; color:var(--navy); margin:1.5rem 0 .5rem; }
+    .prose p { font-size:.97rem; color:#374151; line-height:1.85; margin-bottom:1rem; }
+    .prose ul,.prose ol { padding-left:1.5rem; margin-bottom:1rem; }
+    .prose li { font-size:.95rem; color:#374151; line-height:1.75; margin-bottom:.4rem; }
+    .prose strong { color:var(--navy); font-weight:700; }
+    .prose a { color:var(--blue); text-decoration:none; }
+    .prose a:hover { text-decoration:underline; }
+    .prose table { width:100%; border-collapse:collapse; margin:1.5rem 0; font-size:.88rem; }
+    .prose th { background:var(--navy); color:#fff; padding:.75rem 1rem; text-align:left; font-weight:600; }
+    .prose td { padding:.65rem 1rem; border-bottom:1px solid var(--border); color:#374151; }
+    .prose tr:nth-child(even) td { background:var(--off); }
+    .sidebar { position:sticky; top:90px; }
+    .sidebar-card { background:var(--off); border:1px solid var(--border); border-radius:14px; padding:1.5rem; margin-bottom:1.2rem; }
+    .sidebar-card h3 { font-family:'DM Sans',sans-serif; font-size:.95rem; font-weight:800; color:var(--navy); margin-bottom:1rem; }
+    .author-card { text-align:center; }
+    .author-avatar { width:70px; height:70px; border-radius:50%; background:linear-gradient(135deg,var(--navy),var(--blue)); display:flex; align-items:center; justify-content:center; font-size:2rem; margin:0 auto 1rem; }
+    .author-name { font-weight:700; font-size:.92rem; color:var(--navy); }
+    .author-role { font-size:.78rem; color:var(--slate); margin-top:.2rem; }
+    .author-cta { display:block; margin-top:1rem; background:var(--blue); color:#fff; text-decoration:none; padding:.6rem; border-radius:8px; font-size:.82rem; font-weight:700; text-align:center; transition:background .2s; }
+    .author-cta:hover { background:var(--blue-d); }
+    .cta-banner { background:linear-gradient(135deg,var(--navy),#1a4a8a); border-radius:16px; padding:2.5rem; margin-top:3rem; text-align:center; }
+    .cta-banner h3 { font-family:'DM Sans',sans-serif; font-size:1.2rem; font-weight:800; color:#fff; margin-bottom:.5rem; }
+    .cta-banner p { color:rgba(255,255,255,.6); font-size:.88rem; margin-bottom:1.2rem; }
+    .cta-banner a { background:var(--blue); color:#fff; text-decoration:none; padding:.75rem 1.5rem; border-radius:10px; font-weight:700; font-size:.9rem; display:inline-block; transition:background .2s; }
+    .cta-banner a:hover { background:var(--blue-d); }
+    footer { background:var(--navy); padding:30px 5%; text-align:center; }
+    footer p { font-size:.82rem; color:rgba(255,255,255,.4); }
+    footer a { color:rgba(255,255,255,.5); text-decoration:none; margin:0 .7rem; }
+    footer a:hover { color:var(--blue-l); }
+    @media(max-width:900px) { .article-layout { grid-template-columns:1fr; } .sidebar { position:static; } }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="/" class="nav-logo">PLAN<span>EGY</span></a>
+  <a href="/blog" class="nav-back">← Zurück zum Blog</a>
+</nav>
+
+<div class="article-hero">
+  <div class="hero-inner">
+    <div class="breadcrumb">
+      <a href="/">Startseite</a>
+      <span>/</span>
+      <a href="/blog">Blog</a>
+      <span>/</span>
+      <span style="color:rgba(255,255,255,.7)">Emissionsfaktoren für die CSRD richtig auswählen und belegen</span>
+    </div>
+    <div class="article-cat">ESG / CSRD</div>
+    <h1>Emissionsfaktoren für die CSRD richtig auswählen und belegen</h1>
+    <div class="article-meta">
+      <span>📅 <strong>Dezember 2026</strong></span>
+      <span>⏱ <strong>13 Min. Lesezeit</strong></span>
+      <span>👤 <strong>Alexios Donas</strong>, PLANEGY</span>
+    </div>
+  </div>
+</div>
+
+<div class="article-layout">
+  <article class="article-body">
+    <div class="prose">
+      
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-20616/1796376784682_Energiecontroller-gleicht-Faktorquelle-und-Verbrauchsdaten-ab.jpeg" alt="Der Energiecontroller gleicht die Quelle der Faktoren mit den Verbrauchsdaten ab."></p>
+<p>Ein Prüfer will selten nur wissen, wie viel Strom Sie verbraucht haben. Ihn interessiert, warum Sie diese Kilowattstunden mit 353 g CO₂ bewertet haben: aus welcher Quelle, in welcher Version, für welches Bezugsjahr und mit welcher Systemgrenze. Wer Emissionsfaktoren für die CSRD auswählt, trifft eine Reihe methodischer Entscheidungen, die später belegbar sein müssen. Spezifische Daten gehen vor Durchschnittswerten. Für Deutschland ist die qualitätsgesicherte Liste des Umweltbundesamts die Basis. Scope 2 rechnen Sie immer standort- und marktbezogen, und zu jedem Faktor gehört ein Datenblatt mit Quelle, Bezugsjahr und Datenqualität. Fast alle diese Entscheidungen hängen an der Energieversorgung eines Betriebs, also an Brennstoffen, Anlagen und Strombezug. Deshalb verbinden wir bei PLANEGY technologieoffene Energieberatung mit automatisiertem ESG- und CSRD-Reporting.</p>
+<div data-blg-cta="after_tldr" data-blg-cta-layout="split" style="margin:28px 0;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;box-sizing:border-box;"><div style="border-radius:26px;padding:min(22px,3.2vw);background:radial-gradient(circle at 100% 0%,#d6e8f7 0 150px,rgba(255,255,255,0) 151px),radial-gradient(circle at 0% 100%,#d6e8f7 0 130px,rgba(255,255,255,0) 131px),linear-gradient(180deg,#e4f0fa 0%,#f1f7fc 100%);"><div style="background:#ffffff;border-radius:18px;box-shadow:0 12px 34px rgba(0,0,0,0.13);overflow:hidden;"><div style="display:flex;flex-wrap:wrap;"><div style="flex:1 0 36%;min-width:220px;box-sizing:border-box;padding:30px 76px 30px 26px;color:#ffffff;background:linear-gradient(104deg,#0c3c65 0%,#07233a 82%,rgba(0,0,0,0) 82.15%);"><div style="margin:0 0 14px;"><span style="display:inline-block;max-width:100%;box-sizing:border-box;border-radius:999px;padding:6px 13px;font-size:12px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;line-height:1.3;background:#ffffff;color:#0f4b7e;">PLANEGY</span></div><div style="font-size:12px;opacity:0.75;">planegy.de</div></div><div style="flex:999 1 300px;min-width:0;padding:30px 28px;"><div style="font-size:23px;font-weight:800;line-height:1.2;letter-spacing:-0.01em;color:#1f2937;margin:0;">ESG-Reporting mit Energiedaten verbinden</div><div style="font-size:15px;line-height:1.55;color:#64748b;margin:0 0 22px;">PLANEGY verbindet technologieoffene Energieberatung mit automatisiertem ESG- und CSRD-Reporting, von der Analyse bis zur Umsetzung.</div><a href="https://planegy.de/leistungen" style="display:inline-flex;align-items:center;gap:9px;border-radius:10px;font-weight:700;font-size:15px;text-decoration:none;padding:13px 22px 13px 26px;background:#1A7FD4;color:#ffffff;">ESG &amp; Nachhaltigkeit<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="display:block;flex:0 0 auto;"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></div></div></div></div></div>
+<h2 id="kurz-gesagt" tabindex="-1">Kurz gesagt</h2>
+<ul>
+<li>Die Emissionen ergeben sich aus Aktivitätsdaten mal Emissionsfaktor. Ein veralteter oder unpassender Faktor verfälscht die Bilanz, auch wenn jede Kilowattstunde richtig erfasst ist.</li>
+<li>Für deutsche Standorte ist die kostenfreie Emissionsfaktorenliste des Umweltbundesamts (UBA) der erste Griff bei Scope 1 und 2. Spezifische Lieferanten- oder Anlagendaten sind noch genauer.</li>
+<li>Der deutsche Strommix lag laut UBA 2024 vorläufig bei 353 g CO₂/kWh, für 2025 wird er auf 344 g CO₂/kWh hochgerechnet. Scope 2 weisen Sie immer nach beiden Methoden aus.</li>
+<li>Bei Scope 3 sind Ausgaben-basierte Faktoren ein zulässiger Einstieg. Für die wesentlichen Kategorien sollten Sie schrittweise auf physische Mengen und Lieferantendaten umstellen.</li>
+<li>Prüfungssicher wird die Auswahl erst durch Dokumentation: Wert, Einheit, Bezugsjahr, Systemgrenze, Quelle mit Version und eine Einstufung der Datenqualität.</li>
+</ul>
+<h2 id="inhaltsverzeichnis" tabindex="-1">Inhaltsverzeichnis</h2>
+<ul>
+<li><a href="#warum-der-faktor-uber-die-qualitat-der-bilanz-entscheidet">Warum der Faktor über die Qualität der Bilanz entscheidet</a></li>
+<li><a href="#wer-berichten-muss-und-welche-methoden-die-esrs-vorgeben">Wer berichten muss und welche Methoden die ESRS vorgeben</a></li>
+<li><a href="#die-rangfolge-von-spezifisch-bis-pauschal">Die Rangfolge: von spezifisch bis pauschal</a></li>
+<li><a href="#scope-fur-scope-welche-quelle-wohin-passt">Scope für Scope: welche Quelle wohin passt</a></li>
+<li><a href="#funf-prufkriterien-bevor-sie-einen-faktor-ubernehmen">Fünf Prüfkriterien, bevor Sie einen Faktor übernehmen</a></li>
+<li><a href="#so-dokumentieren-sie-die-auswahl-prufungssicher">So dokumentieren Sie die Auswahl prüfungssicher</a></li>
+<li><a href="#emissionsfaktoren-im-reporting-system-statt-in-der-tabelle">Emissionsfaktoren im Reporting-System statt in der Tabelle</a></li>
+<li><a href="#unsere-sicht-der-faktor-ist-eine-energiefrage">Unsere Sicht: Der Faktor ist eine Energiefrage</a></li>
+<li><a href="#haufige-fragen">Häufige Fragen</a></li>
+<li><a href="#quellen">Quellen</a></li>
+</ul>
+<h2 id="warum-der-faktor-uber-die-qualitat-der-bilanz-entscheidet" tabindex="-1">Warum der Faktor über die Qualität der Bilanz entscheidet</h2>
+<p>Ein Emissionsfaktor übersetzt eine messbare Aktivität in Treibhausgase, etwa Kilogramm CO₂-Äquivalente pro Kilowattstunde Strom, pro Liter Diesel oder pro Tonne Stahl. CO₂-Äquivalente (CO₂e) fassen dabei alle Treibhausgase, also auch Methan und Lachgas, in einer Zahl zusammen. Die Faktoren sind das <a href="https://www.haufe.de/id/beitrag/5-energie-und-treibhausgasemissionen-vsb3-und-vsc3-125-emissionsfaktoren-hierarchie-und-datenqualitaetsstufen-HI17025136.html" rel="nofollow noopener noreferrer" target="_blank">zentrale Bindeglied zwischen Aktivitätsdaten und Emissionen</a>. Eine Treibhausgasbilanz ist deshalb nie besser als die Faktoren, die in ihr stecken.</p>
+<p>Wie stark das ins Gewicht fällt, zeigt ein Betrieb mit 800.000 kWh Strombezug im Jahr. Mit dem UBA-Wert für den Strommix 2023 von 379 g CO₂/kWh ergeben sich 303,2 t CO₂. Mit dem vorläufigen Wert für 2024 von 353 g CO₂/kWh sind es 282,4 t. Allein die Wahl des Bezugsjahres verschiebt die Bilanz um 20,8 t, ohne dass im Betrieb eine einzige Maßnahme umgesetzt wurde. Steht im Bericht dann eine “Reduktion”, die in Wahrheit aus einem Faktorwechsel stammt, ist das genau die Stelle, an der ein Prüfer nachhakt.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-20616/1796376834664_Bilanzwirkung-der-Stromfaktoren-2023-und-2024.jpeg" alt="Bilanzwirkung der Stromfaktoren 2023 und 2024"></p>
+<p>Das Umweltbundesamt hat das Problem selbst benannt. Vorhandene Quellen sind <a href="https://www.umweltbundesamt.de/themen/wirtschaft-konsum/wirtschaft-umwelt/umwelt-energiemanagement/emissionsfaktoren-zur-treibhausgasbilanzierung-von" rel="nofollow noopener noreferrer" target="_blank">meist nicht zentral zugänglich, oft für andere Länder gedacht und methodisch dünn dokumentiert</a>. Das führt zu Bilanzen sehr unterschiedlicher Qualität. Die eigene Faktorenliste des UBA soll die methodische Basis vereinheitlichen, und auch Bilanzierungstools sollen darauf aufsetzen.</p>
+<h2 id="wer-berichten-muss-und-welche-methoden-die-esrs-vorgeben" tabindex="-1">Wer berichten muss und welche Methoden die ESRS vorgeben</h2>
+<p>Der Kreis der Berichtspflichtigen ist deutlich kleiner geworden. Mit dem Omnibus-I-Paket, das das EU-Parlament am 16. Dezember 2025 final angenommen hat, gilt die CSRD künftig nur noch für Unternehmen mit <a href="https://www.drsc.de/app/uploads/2025/12/251217_DRSC_Briefing_Paper_Omnibus_I-Paket.pdf" rel="nofollow noopener noreferrer" target="_blank">mehr als 1.000 Beschäftigten und mehr als 450 Mio. € Nettoumsatz</a>. Die EU-Kommission schätzt, dass damit statt rund 49.000 nur noch etwa 7.000 Unternehmen berichten. Welle 2 beginnt mit Geschäftsjahren ab dem 1. Januar 2027, Welle 3 ab dem 1. Januar 2028. Wie die Pflicht in Deutschland gesetzlich verankert wird, prüfen Sie am besten im aktuellen Stand des Umsetzungsgesetzes. Die Unterschiede zwischen Pflichtbericht und freiwilliger ESG-Kommunikation haben wir in <a href="https://planegy.de/blog/csrd-vs-esg" target="_blank" rel="noopener">CSRD und ESG im Vergleich</a> zusammengefasst.</p>
+<p>Für Mittelständler, Stadtwerke und kommunale Gesellschaften unter den Schwellen ist das Thema damit nicht erledigt. Großkunden brauchen für ihre eigene Scope-3-Bilanz Zahlen aus der Lieferkette, und Banken fragen Klimadaten in der Kreditprüfung ab. Für solche Fälle gibt es den freiwilligen Standard für KMU (VSME), dessen <a href="https://www.haufe.de/id/beitrag/5-energie-und-treibhausgasemissionen-vsb3-und-vsc3-125-emissionsfaktoren-hierarchie-und-datenqualitaetsstufen-HI17025136.html" rel="nofollow noopener noreferrer" target="_blank">Module B3 und C3 Energie und Treibhausgasemissionen</a> abdecken. Die Logik der Faktorauswahl ist dort dieselbe.</p>
+<p>Methodisch verweisen die ESRS in der Angabepflicht E1-6 ausdrücklich auf den <a href="https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Publikationen/Wirtschaft/emissionserfassung-und-berichterstattung-von-unternehmen.pdf?__blob=publicationFile&amp;v=1" rel="nofollow noopener noreferrer" target="_blank">GHG Protocol Corporate Standard und ISO 14064-1:2018</a>. Als Quellen für Emissionsfaktoren nennen sie unter anderem den Weltklimarat IPCC, das World Resources Institute und The Climate Registry. Welcher der beiden Rahmen für Ihr Unternehmen besser passt, zeigt unser <a href="https://planegy.de/blog/ghg-protocol-vs-iso-14064" target="_blank" rel="noopener">Praxisvergleich GHG Protocol und ISO 14064</a>. Was E1 insgesamt verlangt, steht in unserem Beitrag zu den <a href="https://planegy.de/blog/esrs-e1-anforderungen" target="_blank" rel="noopener">ESRS-E1-Anforderungen</a>.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-20616/1796376859323_Wer-berichten-muss-und-welche-Methoden-die-ESRS-vorgeben.jpeg" alt="Wer berichten muss und welche Methoden die ESRS vorgeben"></p>
+<h2 id="die-rangfolge-von-spezifisch-bis-pauschal" tabindex="-1">Die Rangfolge: von spezifisch bis pauschal</h2>
+<p>Die ESRS schreiben keine Primärdaten vor. Sie akzeptieren <a href="https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Publikationen/Wirtschaft/emissionserfassung-und-berichterstattung-von-unternehmen.pdf?__blob=publicationFile&amp;v=1" rel="nofollow noopener noreferrer" target="_blank">Durchschnittsdaten, monetäre Ausgaben und hybride Methoden</a> und referenzieren über 80 Datenquellen für Sekundärfaktoren. Gerade diese Freiheit macht die Auswahl anspruchsvoll. Primärdaten empfehlen sich dort, wo eine Emissionsquelle wesentlich ist, Lieferanten mitarbeiten und physische Mengen in brauchbarer Qualität vorliegen. Unser Urteil fällt klar aus: Nehmen Sie für jede Quelle den spezifischsten Faktor, den Sie belegen können, und investieren Sie Aufwand nur dort, wo die Tonnen liegen.</p>
+<p>Bewährt hat sich eine Rangfolge nach Datenqualität, wie sie sich am GHG Protocol orientiert:</p>
+<table>
+<thead>
+<tr>
+<th>Stufe</th>
+<th>Art des Faktors</th>
+<th>Typische Quelle</th>
+<th>Unsicherheit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>anlagen- oder lieferantenspezifisch</td>
+<td>kontinuierliche Emissionsmessung (CEMS), verifizierte Product Carbon Footprints</td>
+<td>unter ±5 % (CEMS), ±10–15 % (verifizierte PCF)</td>
+</tr>
+<tr>
+<td>B</td>
+<td>technologie- und materialspezifisch</td>
+<td>IPCC-Standardfaktoren, Ecoinvent, GEMIS, UBA-Liste</td>
+<td>±10–20 %</td>
+</tr>
+<tr>
+<td>C</td>
+<td>Durchschnittsdaten</td>
+<td>Masse × sekundärer Cradle-to-Gate-Faktor</td>
+<td>höher, je nach Kategorie</td>
+</tr>
+<tr>
+<td>D</td>
+<td>ausgabenbasiert</td>
+<td>Einkaufswert × sekundärer Faktor</td>
+<td>grobe Erstabschätzung</td>
+</tr>
+</tbody>
+</table>
+<p>Die Unsicherheitsspannen der Stufen A und B stammen aus der <a href="https://www.haufe.de/id/beitrag/5-energie-und-treibhausgasemissionen-vsb3-und-vsc3-125-emissionsfaktoren-hierarchie-und-datenqualitaetsstufen-HI17025136.html" rel="nofollow noopener noreferrer" target="_blank">Datenqualitätshierarchie bei Haufe</a>. Die Stufen C und D entsprechen den Methoden, die das Bayerische Landesamt für Umwelt für Scope 3 beschreibt (dazu unten mehr). Dieselbe Quelle nennt einen realistischen Zeitplan: Die Hauptkategorien mit physischen Mengendaten kommen typischerweise im zweiten Berichtsjahr, Top-Lieferanten mit eigenen Daten ab dem dritten. Kein Prüfer erwartet im ersten Jahr Stufe A für alles. Er erwartet aber einen Plan, wie Sie die Datenqualität dort verbessern, wo es zählt.</p>
+<h2 id="scope-fur-scope-welche-quelle-wohin-passt" tabindex="-1">Scope für Scope: welche Quelle wohin passt</h2>
+<p>Die drei Scopes unterscheiden, wo eine Emission entsteht: im eigenen Betrieb (Scope 1), bei der Erzeugung eingekaufter Energie (Scope 2) oder in der übrigen Wertschöpfungskette (Scope 3). Eine ausführliche Einführung finden Sie in unserem Beitrag zu <a href="https://planegy.de/blog/scope-1-2-3" target="_blank" rel="noopener">Scope 1, 2 und 3</a>.</p>
+<h3 id="scope-1-brennstoffe-und-eigene-anlagen" tabindex="-1">Scope 1: Brennstoffe und eigene Anlagen</h3>
+<p>Für Erdgas, Heizöl, Flüssiggas oder Diesel in eigenen Kesseln, BHKW, Dampferzeugern und Fahrzeugen ist die <a href="https://www.umweltbundesamt.de/themen/wirtschaft-konsum/wirtschaft-umwelt/umwelt-energiemanagement/emissionsfaktoren-zur-treibhausgasbilanzierung-von" rel="nofollow noopener noreferrer" target="_blank">UBA-Emissionsfaktorenliste</a> die erste Wahl. Sie deckt alle gängigen Brennstoffe und wesentliche klimaschädliche Prozesse ab, ist kostenfrei nutzbar und folgt dem GHG Protocol. Version 2.1 stammt vom 28. Februar 2026 und hat das Bezugsjahr 2024. Laut dem <a href="https://www.umweltbundesamt.de/system/files/medien/479/publikationen/2026-05/UBA_Leitfaden%20fuer%20Klimamanagement%20in%20Unternehmen_0.pdf" rel="nofollow noopener noreferrer" target="_blank">UBA-Leitfaden Klimamanagement</a> wird die Liste jeweils im Dezember aktualisiert. Prüfen Sie also vor jedem Bilanzabschluss, welche Version gerade gilt.</p>
+<p>Der häufigste Fehler bei Scope 1 liegt im Zusammenspiel von Faktor und Messwert. Ein Gaszähler liefert Kubikmeter, die Rechnung des Versorgers Kilowattstunden auf Brennwertbasis, und viele Faktoren beziehen sich auf den Heizwert. Passt die Bezugsgröße des Faktors nicht zur Einheit Ihrer Aktivitätsdaten, liegt das Ergebnis um rund ein Zehntel daneben, und das fällt in keiner Plausibilitätsprüfung auf. Bei Anlagen mit Biogas, Biomethan oder BioLPG muss der Faktor zum tatsächlich eingesetzten Energieträger passen, und der biogene Anteil wird nach GHG Protocol gesondert ausgewiesen.</p>
+<h3 id="scope-2-strom-und-warme-von-aussen" tabindex="-1">Scope 2: Strom und Wärme von außen</h3>
+<p>Scope 2 rechnen Sie immer doppelt. Die <a href="https://www.helmholtz-nachhaltigkeit.de/assets/nachhaltigkeit/Downloads/Downloadbereich/HKB_Leitfaden_01_THG_Bilanzierung_in_Helmholtz-Zentren.pdf" rel="nofollow noopener noreferrer" target="_blank">standortbezogene und die marktbezogene Methode</a> sind beide Pflicht. Standortbezogen bewerten Sie Ihren Verbrauch mit dem durchschnittlichen Netzstrom. Marktbezogen nehmen Sie den Faktor Ihres tatsächlichen Liefervertrags. Ökostrom mit Herkunftsnachweis darf in der marktbezogenen Rechnung nach einer Stellungnahme des UBA mit 0 kg CO₂/kWh angesetzt werden. Der standortbezogene Wert bleibt davon unberührt.</p>
+<p>Für die standortbezogene Rechnung veröffentlicht das UBA jährlich den Faktor des deutschen Strommix. In der Veröffentlichung vom März 2026 lag der direkte CO₂-Emissionsfaktor für <a href="https://epflicht-api.bibliothek.uni-halle.de/server/api/core/bitstreams/19a10fea-406c-4cb2-b695-df0a5632e97c/content" rel="nofollow noopener noreferrer" target="_blank">2024 vorläufig bei 353 g CO₂/kWh</a>, für 2025 hochgerechnet bei 344 g CO₂/kWh und für 2023 bei 379 g CO₂/kWh. Rechnet man alle Treibhausgase ein, aber ohne Vorketten, sind es 361 g CO₂e/kWh für 2024 und 352 g CO₂e/kWh für 2025. Die Werte sinken mit dem Ausbau der Erneuerbaren und werden mit jeder neuen Veröffentlichung fortgeschrieben, vorläufige Zahlen werden später durch endgültige ersetzt. Nehmen Sie deshalb den Wert für Ihr Berichtsjahr aus der jeweils neuesten Ausgabe und halten Sie fest, ob er vorläufig war.</p>
+<p>Im Beispielbetrieb mit 800.000 kWh macht schon die Wahl zwischen CO₂ und CO₂e einen Unterschied: 282,4 t gegenüber 288,8 t. Weil die ESRS Treibhausgase in CO₂-Äquivalenten verlangen, ist für die Bilanz der CO₂e-Wert der richtige.</p>
+<h3 id="scope-3-die-lieferkette" tabindex="-1">Scope 3: die Lieferkette</h3>
+<p>Für Scope 3 beschreibt die <a href="https://www.lfu.bayern.de/publikationen/get_pdf.htm?art_nr=lfu_agd_00100" rel="nofollow noopener noreferrer" target="_blank">Handlungshilfe Scope 3 des LfU Bayern</a> drei Wege. Mit lieferantenspezifischen Daten arbeiten Sie mit den Cradle-to-Gate-Inventardaten Ihrer Lieferanten auf Produktebene. Cradle-to-Gate heißt: alle Emissionen von der Rohstoffgewinnung bis zum Werkstor des Lieferanten. Das ist am genauesten, scheitert aber oft an tiefen Lieferketten und fehlender Expertise beim Lieferanten. Bei der Durchschnittsmethode multiplizieren Sie eingekaufte Massen mit sekundären Faktoren und rechnen von gut erfassten 90 % auf 100 % hoch. Die ausgabenbasierte Methode setzt Einkaufswerte in Euro an und taugt als erste Abschätzung, um die wesentlichen Kategorien zu finden.</p>
+<p>Für einen Industriebetrieb heißt das konkret: Starten Sie mit Euro-Werten aus dem ERP, sortieren Sie die Kategorien nach Tonnen und stellen Sie die zwei oder drei größten im Folgejahr auf Massen um. Bei eingekauftem Stahl, Kunststoff oder Zement liegt der Unterschied zwischen Euro und Tonne oft darin, ob eine Preissteigerung in der Bilanz als Emissionsanstieg erscheint.</p>
+<h2 id="funf-prufkriterien-bevor-sie-einen-faktor-ubernehmen" tabindex="-1">Fünf Prüfkriterien, bevor Sie einen Faktor übernehmen</h2>
+<p>Der UBA-Leitfaden <a href="https://www.umweltbundesamt.de/system/files/medien/479/publikationen/2026-05/UBA_Leitfaden%20fuer%20Klimamanagement%20in%20Unternehmen_0.pdf" rel="nofollow noopener noreferrer" target="_blank">Klimamanagement in Unternehmen</a> nennt fünf Kriterien, die jeder Faktor erfüllen sollte, gleich in welchem Scope:</p>
+<ol>
+<li>Spezifisch: Er passt genau zu Energieträger, Material oder Transportart, also Erdgas H statt “Gas” und Sattelzug statt “Lkw”.</li>
+<li>Regional passend: Ein deutscher Strommix gilt nicht für das Werk in Polen. Ausländische Standorte brauchen Faktoren für das jeweilige Land.</li>
+<li>Aktuell: Das Bezugsjahr liegt möglichst nah am Berichtsjahr, und die Version ist die gültige.</li>
+<li>Vertrauenswürdig: Die Quelle ist transparent dokumentiert und nachvollziehbar.</li>
+<li>Vollständig: Er umfasst alle Treibhausgase und hat eine Systemgrenze, die zu Ihrem Bilanzrahmen passt.</li>
+</ol>
+<p>Das fünfte Kriterium wird am häufigsten übersehen. Die Systemgrenze legt fest, ob ein Faktor nur die direkte Verbrennung erfasst oder auch die Vorkette, also Förderung, Aufbereitung und Transport des Brennstoffs. Direkte Emissionen gehören in Scope 1. Die Vorkette eingekaufter Brennstoffe und Energie gehört in Scope 3, Kategorie 3. Wer einen Faktor “inklusive Vorkette” in Scope 1 einsetzt, zählt doppelt.</p>
+<p>Dazu kommt das Treibhauspotenzial (GWP), mit dem Methan und Lachgas in CO₂e umgerechnet werden. Der Weltklimarat aktualisiert diese Werte mit jedem Sachstandsbericht. Mischen Sie in einer Bilanz Faktoren mit unterschiedlichen GWP-Grundlagen, sind die Summen nicht mehr konsistent. Halten Sie also für jede Quelle fest, auf welchem Sachstandsbericht sie beruht.</p>
+<h2 id="so-dokumentieren-sie-die-auswahl-prufungssicher" tabindex="-1">So dokumentieren Sie die Auswahl prüfungssicher</h2>
+<p>Eine CSRD-Prüfung beginnt mit begrenzter Sicherheit. Der Prüfer bestätigt dabei nur, dass ihm nichts aufgefallen ist, was gegen die Angaben spricht. Dafür muss er jeden Wert bis zur Quelle zurückverfolgen können. Der <a href="https://www.klimaschutzstiftung-bw.de/fileadmin/bw-stiftung/Publikationen/Klimaschutzstiftung/BM_BWzero/BWzero_BM1_Leitfaden_THG-Bilanzierung.pdf" rel="nofollow noopener noreferrer" target="_blank">BWzero-Leitfaden der Klimaschutzstiftung Baden-Württemberg</a> zählt auf, was zu jedem Emissionsfaktor festgehalten werden sollte: Wert, Einheit, Bezugsjahr, Systemgrenze (direkt, Vorkette oder beides), Quelle mit Versionsnummer und die genaue Bezeichnung des Datensatzes in der Quelle. Die Datenqualität wird nach GHG Protocol dokumentiert, Unsicherheiten werden offen benannt. Eine Einstufung in hoch, mittel und gering hat sich bewährt.</p>
+<p>Im Faktorenregister des Beispielbetriebs sieht ein Eintrag so aus:</p>
+<table>
+<thead>
+<tr>
+<th>Feld</th>
+<th>Eintrag</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Emissionsquelle</td>
+<td>Strombezug Netz, Standort Hauptwerk</td>
+</tr>
+<tr>
+<td>Scope und Methode</td>
+<td>Scope 2, standortbezogen</td>
+</tr>
+<tr>
+<td>Wert und Einheit</td>
+<td>361 g CO₂e/kWh</td>
+</tr>
+<tr>
+<td>Bezugsjahr</td>
+<td>2024 (vorläufiger Wert)</td>
+</tr>
+<tr>
+<td>Systemgrenze</td>
+<td>direkt, ohne Vorketten</td>
+</tr>
+<tr>
+<td>Quelle</td>
+<td>UBA, Entwicklung der spezifischen Treibhausgas-Emissionen des deutschen Strommix 1990–2025, März 2026</td>
+</tr>
+<tr>
+<td>Datenqualität</td>
+<td>hoch</td>
+</tr>
+<tr>
+<td>Begründung</td>
+<td>nationaler Durchschnitt, Standort in Deutschland, kein abweichender Netzfaktor verfügbar</td>
+</tr>
+</tbody>
+</table>
+<p>Zwei Gewohnheiten ersparen Ihnen später viel Ärger. Halten Sie erstens jeden Faktorwechsel fest, mit altem und neuem Wert und der Auswirkung auf die Bilanz in Tonnen. Nur so lässt sich eine echte Reduktion von einem Effekt der neuen UBA-Version trennen. Und zweitens: Speichern Sie die Quelldatei in der verwendeten Version. Eine Liste, die im Dezember aktualisiert wird, zeigt im Frühjahr der Prüfung andere Werte als zum Zeitpunkt Ihrer Rechnung.</p>
+<p>In der Praxis bricht diese Dokumentation fast immer an derselben Stelle: Verbrauchsdaten liegen im ERP und in Zählerablesungen, Faktoren in einer Tabelle auf einem Laufwerk, und jede Aktualisierung wird von Hand übertragen. Wenn Faktorenregister, Verbrauchsdaten und Bericht in einem System zusammenlaufen, sind die Wege für den Prüfer kurz.</p>
+<h2 id="emissionsfaktoren-im-reporting-system-statt-in-der-tabelle" tabindex="-1">Emissionsfaktoren im Reporting-System statt in der Tabelle</h2>
+<p>Genau diese Verbindung bieten wir unter <a href="https://planegy.de/leistungen" target="_blank" rel="noopener">ESG &amp; Nachhaltigkeit</a> an: automatisiertes ESG- und CSRD-Reporting mit KPI-Dashboards, Berichterstellung und Anbindung an Ihr ERP-System. Weil wir aus der Energieberatung kommen, kennen wir die Anlagen, Brennstoffe und Lieferverträge, aus denen Ihre Scope-1- und Scope-2-Werte entstehen. Mit dem Energieaudit nach EN 16247 und der Begleitung zu ISO 50001 oder EMAS kommen die Verbrauchsdaten in einer Qualität, die in der Bilanz trägt.</p>
+<p><img src="https://csuxjmfbwmkxiegfpljm.supabase.co/storage/v1/object/public/blog-images/organization-20616/1783501985791_planegy.jpg" alt="PLANEGY"></p>
+<p>Wer Klimabilanz und Maßnahmen nicht jedes Jahr neu aufsetzen will, kann das laufend an uns abgeben: mit dem <a href="https://planegy.de/klimamanager-service" target="_blank" rel="noopener">Klimaschutzmanagement im Abo</a>. Für Industriebetriebe mit BImSchG-Anlagen und Energieaudit-Pflicht finden Sie unser Angebot auf der Seite <a href="https://planegy.de/industrie" target="_blank" rel="noopener">Energieberatung für die Industrie</a>.</p>
+<h2 id="unsere-sicht-der-faktor-ist-eine-energiefrage" tabindex="-1">Unsere Sicht: Der Faktor ist eine Energiefrage</h2>
+<blockquote>
+<p>Wir erleben die Faktorauswahl oft als Aufgabe, die irgendwo zwischen Nachhaltigkeitsabteilung und Controlling liegt. Dabei entscheidet sie sich an den Anlagen: welcher Brennstoff im Kessel brennt, ob das BHKW Erdgas oder Biomethan bekommt, welcher Stromliefervertrag tatsächlich gilt. Wer diese Technik nicht kennt, greift zum nächstbesten Durchschnittswert und verschenkt Genauigkeit genau dort, wo die meisten Tonnen liegen.</p>
+<p>Deshalb arbeiten wir technologieoffen und ohne Herstellerinteressen. Wir bewerten jede Option neutral, auch die Energieträger selbst. Bei BioLPG haben wir CO₂-Reduktionen von bis zu 90 % erreicht, und solche Effekte zeigen sich in der Bilanz nur dann korrekt, wenn der Faktor zum eingesetzten Energieträger passt.</p>
+<p>Eine saubere Bilanz ist für uns der Anfang. Aus ihr folgen Maßnahmen, für die es oft Fördermittel gibt, von BEW über KfW und BAFA bis zu EU-Programmen. Wer seine Emissionen belastbar kennt, kann Investitionen begründen, und genau so begleiten wir Projekte: von der Analyse über den Förderantrag bis zur Umsetzung.</p>
+<p><em>Alexios Donas</em></p>
+</blockquote>
+<h2 id="haufige-fragen" tabindex="-1">Häufige Fragen</h2>
+<h3 id="darf-ich-okostrom-mit-null-emissionen-ansetzen" tabindex="-1">Darf ich Ökostrom mit null Emissionen ansetzen?</h3>
+<p>Ja, in der marktbezogenen Scope-2-Rechnung, wenn Sie Herkunftsnachweise für den Strom haben. In der standortbezogenen Rechnung bleibt der Strommix-Faktor stehen. Weil die ESRS beide Werte verlangen, erscheint Ihr Ökostrombezug im Bericht als Unterschied zwischen den beiden Zahlen.</p>
+<h3 id="welche-version-der-uba-liste-muss-ich-verwenden" tabindex="-1">Welche Version der UBA-Liste muss ich verwenden?</h3>
+<p>Nehmen Sie die Version, deren Bezugsjahr Ihrem Berichtsjahr am nächsten liegt, und halten Sie die Versionsnummer fest. Die Liste wird jährlich im Dezember aktualisiert. Wechseln Sie im Folgejahr die Version, dokumentieren Sie, wie sich das auf die Vorjahreswerte auswirkt.</p>
+<h3 id="muss-ich-fur-scope-3-daten-von-meinen-lieferanten-einholen" tabindex="-1">Muss ich für Scope 3 Daten von meinen Lieferanten einholen?</h3>
+<p>Die ESRS verlangen keine Primärdaten. Durchschnitts- und ausgabenbasierte Faktoren sind zulässig. Für die wesentlichen Kategorien lohnt sich der Umstieg auf physische Mengen und bei Ihren wichtigsten Lieferanten auf deren eigene Daten, typischerweise im zweiten und dritten Berichtsjahr.</p>
+<h3 id="unser-unternehmen-fallt-nicht-unter-die-csrd-brauchen-wir-trotzdem-belastbare-faktoren" tabindex="-1">Unser Unternehmen fällt nicht unter die CSRD. Brauchen wir trotzdem belastbare Faktoren?</h3>
+<p>In der Regel ja, sobald Kunden, Banken oder Förderprogramme Klimadaten verlangen. Der freiwillige VSME-Standard für KMU fragt Energie und Treibhausgase ab und folgt derselben Logik bei der Faktorauswahl. Eine sauber dokumentierte Bilanz können Sie für alle diese Anfragen verwenden.</p>
+<h3 id="was-ist-der-unterschied-zwischen-co-und-coe-beim-strommix" tabindex="-1">Was ist der Unterschied zwischen CO₂ und CO₂e beim Strommix?</h3>
+<p>CO₂ erfasst nur Kohlendioxid. CO₂e rechnet Methan und Lachgas über ihr Treibhauspotenzial mit ein. Für 2024 liegt der UBA-Wert bei 353 g CO₂/kWh beziehungsweise 361 g CO₂e/kWh, und für die ESRS-Bilanz ist der CO₂e-Wert maßgeblich.</p>
+<h2 id="quellen" tabindex="-1">Quellen</h2>
+<ul>
+<li><a href="https://www.umweltbundesamt.de/themen/wirtschaft-konsum/wirtschaft-umwelt/umwelt-energiemanagement/emissionsfaktoren-zur-treibhausgasbilanzierung-von" rel="nofollow noopener noreferrer" target="_blank">Umweltbundesamt: Emissionsfaktoren zur Treibhausgasbilanzierung von Unternehmen</a></li>
+<li><a href="https://www.umweltbundesamt.de/system/files/medien/479/publikationen/2026-05/UBA_Leitfaden%20fuer%20Klimamanagement%20in%20Unternehmen_0.pdf" rel="nofollow noopener noreferrer" target="_blank">Umweltbundesamt: Klimamanagement in Unternehmen. Leitfaden für die Praxis</a></li>
+<li><a href="https://epflicht-api.bibliothek.uni-halle.de/server/api/core/bitstreams/19a10fea-406c-4cb2-b695-df0a5632e97c/content" rel="nofollow noopener noreferrer" target="_blank">Umweltbundesamt: Entwicklung der spezifischen Treibhausgas-Emissionen des deutschen Strommix 1990–2025</a></li>
+<li><a href="https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Publikationen/Wirtschaft/emissionserfassung-und-berichterstattung-von-unternehmen.pdf?__blob=publicationFile&amp;v=1" rel="nofollow noopener noreferrer" target="_blank">Bundeswirtschaftsministerium: Emissionserfassung und -berichterstattung von Unternehmen</a></li>
+<li><a href="https://www.drsc.de/app/uploads/2025/12/251217_DRSC_Briefing_Paper_Omnibus_I-Paket.pdf" rel="nofollow noopener noreferrer" target="_blank">DRSC: Briefing Paper zum Omnibus-I-Paket</a></li>
+<li><a href="https://www.haufe.de/id/beitrag/5-energie-und-treibhausgasemissionen-vsb3-und-vsc3-125-emissionsfaktoren-hierarchie-und-datenqualitaetsstufen-HI17025136.html" rel="nofollow noopener noreferrer" target="_blank">Haufe: Emissionsfaktoren, Hierarchie und Datenqualitätsstufen</a></li>
+<li><a href="https://www.lfu.bayern.de/publikationen/get_pdf.htm?art_nr=lfu_agd_00100" rel="nofollow noopener noreferrer" target="_blank">Bayerisches Landesamt für Umwelt: Handlungshilfe Spezial Scope 3</a></li>
+<li><a href="https://www.helmholtz-nachhaltigkeit.de/assets/nachhaltigkeit/Downloads/Downloadbereich/HKB_Leitfaden_01_THG_Bilanzierung_in_Helmholtz-Zentren.pdf" rel="nofollow noopener noreferrer" target="_blank">Helmholtz: Leitfaden THG-Bilanzierung</a></li>
+<li><a href="https://www.klimaschutzstiftung-bw.de/fileadmin/bw-stiftung/Publikationen/Klimaschutzstiftung/BM_BWzero/BWzero_BM1_Leitfaden_THG-Bilanzierung.pdf" rel="nofollow noopener noreferrer" target="_blank">Klimaschutzstiftung Baden-Württemberg: BWzero Modul 1, Emissionen messen</a></li>
+</ul>
+<h2 id="empfehlungen" tabindex="-1">Empfehlungen</h2>
+<ul>
+<li><a href="https://planegy.de/blog/csrd-vs-esg" target="_blank" rel="noopener">CSRD vs. ESG: Was Entscheider in Deutschland wissen müssen</a></li>
+<li><a href="https://planegy.de/blog/csrd-umsetzung-schritte" target="_blank" rel="noopener">CSRD-Umsetzung: Schritte, die Sie jetzt priorisieren sollten</a></li>
+<li><a href="https://planegy.de/blog/materialitatsanalyse-csrd-vorlage" target="_blank" rel="noopener">Materialitätsanalyse nach CSRD: Vorlage, Ablauf und Matrix 2026</a></li>
+<li><a href="https://planegy.de/blog/csrd-datenpunkte" target="_blank" rel="noopener">CSRD Datenpunkte: Praxis-Roadmap für Fach- und Führungskräfte</a></li>
+</ul>
+    </div>
+    <div class="cta-banner">
+      <h3>Sie haben ein Energieprojekt?</h3>
+      <p>Beschreiben Sie uns kurz Ihre Ausgangssituation. Wir prüfen gemeinsam, ob und wie PLANEGY unterstützen kann.</p>
+      <a href="/kontakt">Projekt besprechen →</a>
+    </div>
+  </article>
+  <aside class="sidebar">
+    <div class="sidebar-card author-card">
+      <div class="author-avatar"><img src="alexios-donas.jpg" alt="Alexios Donas" style="width:100%;height:100%;border-radius:50%;object-fit:cover"></div>
+      <div class="author-name">Alexios Donas</div>
+      <div class="author-role">Energieberater & Gründer PLANEGY<br/>Zertifizierter Kommunaler Wärmemanager & European Energy Manager (EUREM)</div>
+      <a href="/kontakt" class="author-cta">Projekt besprechen</a>
+    </div>
+    <div class="sidebar-card">
+      <h3>📌 Leistungen</h3>
+      <a href="/leistungen" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Alle Leistungen</a>
+      <a href="/kommunen" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Für Kommunen</a>
+      <a href="/stadtwerke" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Für Stadtwerke</a>
+      <a href="/industrie" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Für Industrie &amp; Gewerbe</a>
+    </div>
+    <div class="sidebar-card">
+      <h3>📚 Mehr entdecken</h3>
+      <p style="font-size:.82rem;color:var(--slate);line-height:1.6">Weitere Fachartikel zu Energie, Wärmeplanung und Nachhaltigkeit im PLANEGY Blog.</p>
+      <a href="/blog" style="display:block;margin-top:.8rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Alle Artikel</a>
+    </div>
+  </aside>
+</div>
+
+<footer>
+  <p>
+    <a href="/">Startseite</a>
+    <a href="/leistungen">Leistungen</a>
+    <a href="/projekte">Projekte</a>
+    <a href="/blog">Blog</a>
+    <a href="/impressum">Impressum</a>
+    <a href="/datenschutz">Datenschutz</a>
+    <a href="#cookie-einstellungen" data-consent-settings>Cookie-Einstellungen</a>
+  </p>
+  <p style="margin-top:.8rem">© 2026 PLANEGY – Alexios Donas · Waiblingen</p>
+</footer>
+
+</body>
+</html>
