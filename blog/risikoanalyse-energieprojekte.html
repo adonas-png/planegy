@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Risikoanalyse für Energieprojekte: Ablauf, Methoden, Beispiel – PLANEGY</title>
+  <meta name="description" content="Risikoanalyse für Energieprojekte in fünf Schritten: Genehmigung, Netzanschluss, Förderung und Wirtschaftlichkeit bewerten, mit Risikoregister und Rechenbeispiel." />
+  <meta name="author" content="Alexios Donas, PLANEGY" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Risikoanalyse für Energieprojekte: Ablauf, Methoden, Beispiel" />
+  <meta property="og:description" content="Risikoanalyse für Energieprojekte in fünf Schritten: Genehmigung, Netzanschluss, Förderung und Wirtschaftlichkeit bewerten, mit Risikoregister und Rechenbeispiel." />
+  <meta property="og:image" content="https://planegy.de/assets/og-planegy.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="PLANEGY, Ingenieurbüro für Energieplanung" />
+  <meta property="og:url" content="https://planegy.de/blog/risikoanalyse-energieprojekte" />
+  <meta property="og:site_name" content="PLANEGY" />
+  <meta property="og:locale" content="de_DE" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://planegy.de/assets/og-planegy.png" />
+  <link rel="canonical" href="https://planegy.de/blog/risikoanalyse-energieprojekte" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "mainEntityOfPage": { "@type": "WebPage", "@id": "https://planegy.de/blog/risikoanalyse-energieprojekte" },
+    "headline": "Risikoanalyse für Energieprojekte: Ablauf, Methoden, Beispiel",
+    "author": { "@type": "Person", "name": "Alexios Donas" },
+    "publisher": { "@type": "Organization", "name": "PLANEGY", "url": "https://planegy.de" },
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08",
+    "description": "Risikoanalyse für Energieprojekte in fünf Schritten: Genehmigung, Netzanschluss, Förderung und Wirtschaftlichkeit bewerten, mit Risikoregister und Rechenbeispiel."
+  }
+  </script>
+  <script src="/assets/consent.js" defer></script>
+  <link rel="stylesheet" href="/assets/fonts.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%231a7fd4'/><text y='.9em' font-size='75' x='12'>⚡</text></svg>" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --blue:#1a7fd4; --blue-l:#3b9ae1; --blue-d:#1565b0; --navy:#0d2b5e; --slate:#64748b; --border:#e2e8f0; --off:#f8fafc; }
+    html { scroll-behavior: smooth; }
+    body { font-family:'Inter',sans-serif; color:var(--navy); background:#fff; -webkit-font-smoothing:antialiased; }
+    nav { background:var(--navy); padding:0 5%; display:flex; align-items:center; justify-content:space-between; height:70px; position:sticky; top:0; z-index:100; }
+    .nav-logo { font-family:'DM Sans',sans-serif; font-size:1.4rem; font-weight:800; color:#fff; text-decoration:none; letter-spacing:-.5px; }
+    .nav-logo span { color:var(--blue-l); }
+    .nav-back { font-size:.85rem; color:rgba(255,255,255,.6); text-decoration:none; display:flex; align-items:center; gap:.4rem; transition:color .2s; }
+    .nav-back:hover { color:#fff; }
+    .article-hero { background:linear-gradient(135deg,#0d2b5e,#1a7fd4); padding:70px 5% 60px; position:relative; overflow:hidden; }
+    .article-hero::before { content:"⚡"; position:absolute; right:8%; top:50%; transform:translateY(-50%); font-size:14rem; opacity:.07; line-height:1; pointer-events:none; }
+    .hero-inner { max-width:860px; margin:0 auto; position:relative; z-index:1; }
+    .breadcrumb { display:flex; align-items:center; gap:.5rem; margin-bottom:1.5rem; font-size:.8rem; }
+    .breadcrumb a { color:rgba(255,255,255,.5); text-decoration:none; }
+    .breadcrumb a:hover { color:rgba(255,255,255,.9); }
+    .breadcrumb span { color:rgba(255,255,255,.3); }
+    .article-cat { display:inline-block; background:#1a7fd4; color:#fff; font-size:.72rem; font-weight:700; padding:.3rem .8rem; border-radius:4px; text-transform:uppercase; letter-spacing:.06em; margin-bottom:1rem; }
+    .article-hero h1 { font-family:'DM Sans',sans-serif; font-size:clamp(1.6rem,3.5vw,2.4rem); font-weight:800; color:#fff; line-height:1.15; letter-spacing:-.02em; margin-bottom:1rem; }
+    .article-meta { display:flex; align-items:center; gap:1.5rem; flex-wrap:wrap; }
+    .article-meta span { font-size:.82rem; color:rgba(255,255,255,.55); }
+    .article-meta strong { color:rgba(255,255,255,.8); }
+    .article-layout { max-width:1100px; margin:0 auto; padding:60px 5% 80px; display:grid; grid-template-columns:1fr 280px; gap:4rem; align-items:start; }
+    .article-body { min-width:0; }
+    .prose h2 { font-family:'DM Sans',sans-serif; font-size:1.4rem; font-weight:800; color:var(--navy); margin:2.5rem 0 .8rem; padding-bottom:.5rem; border-bottom:2px solid var(--blue); display:inline-block; }
+    .prose h3 { font-size:1.05rem; font-weight:700; color:var(--navy); margin:1.5rem 0 .5rem; }
+    .prose p { font-size:.97rem; color:#374151; line-height:1.85; margin-bottom:1rem; }
+    .prose ul,.prose ol { padding-left:1.5rem; margin-bottom:1rem; }
+    .prose li { font-size:.95rem; color:#374151; line-height:1.75; margin-bottom:.4rem; }
+    .prose strong { color:var(--navy); font-weight:700; }
+    .prose a { color:var(--blue); text-decoration:none; }
+    .prose a:hover { text-decoration:underline; }
+    .prose table { width:100%; border-collapse:collapse; margin:1.5rem 0; font-size:.88rem; }
+    .prose th { background:var(--navy); color:#fff; padding:.75rem 1rem; text-align:left; font-weight:600; }
+    .prose td { padding:.65rem 1rem; border-bottom:1px solid var(--border); color:#374151; }
+    .prose tr:nth-child(even) td { background:var(--off); }
+    .sidebar { position:sticky; top:90px; }
+    .sidebar-card { background:var(--off); border:1px solid var(--border); border-radius:14px; padding:1.5rem; margin-bottom:1.2rem; }
+    .sidebar-card h3 { font-family:'DM Sans',sans-serif; font-size:.95rem; font-weight:800; color:var(--navy); margin-bottom:1rem; }
+    .author-card { text-align:center; }
+    .author-avatar { width:70px; height:70px; border-radius:50%; background:linear-gradient(135deg,var(--navy),var(--blue)); display:flex; align-items:center; justify-content:center; font-size:2rem; margin:0 auto 1rem; }
+    .author-name { font-weight:700; font-size:.92rem; color:var(--navy); }
+    .author-role { font-size:.78rem; color:var(--slate); margin-top:.2rem; }
+    .author-cta { display:block; margin-top:1rem; background:var(--blue); color:#fff; text-decoration:none; padding:.6rem; border-radius:8px; font-size:.82rem; font-weight:700; text-align:center; transition:background .2s; }
+    .author-cta:hover { background:var(--blue-d); }
+    .cta-banner { background:linear-gradient(135deg,var(--navy),#1a4a8a); border-radius:16px; padding:2.5rem; margin-top:3rem; text-align:center; }
+    .cta-banner h3 { font-family:'DM Sans',sans-serif; font-size:1.2rem; font-weight:800; color:#fff; margin-bottom:.5rem; }
+    .cta-banner p { color:rgba(255,255,255,.6); font-size:.88rem; margin-bottom:1.2rem; }
+    .cta-banner a { background:var(--blue); color:#fff; text-decoration:none; padding:.75rem 1.5rem; border-radius:10px; font-weight:700; font-size:.9rem; display:inline-block; transition:background .2s; }
+    .cta-banner a:hover { background:var(--blue-d); }
+    footer { background:var(--navy); padding:30px 5%; text-align:center; }
+    footer p { font-size:.82rem; color:rgba(255,255,255,.4); }
+    footer a { color:rgba(255,255,255,.5); text-decoration:none; margin:0 .7rem; }
+    footer a:hover { color:var(--blue-l); }
+    @media(max-width:900px) { .article-layout { grid-template-columns:1fr; } .sidebar { position:static; } }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="/" class="nav-logo">PLAN<span>EGY</span></a>
+  <a href="/blog" class="nav-back">← Zurück zum Blog</a>
+</nav>
+
+<div class="article-hero">
+  <div class="hero-inner">
+    <div class="breadcrumb">
+      <a href="/">Startseite</a>
+      <span>/</span>
+      <a href="/blog">Blog</a>
+      <span>/</span>
+      <span style="color:rgba(255,255,255,.7)">Risikoanalyse für Energieprojekte: Ablauf, Methoden, Beispiel</span>
+    </div>
+    <div class="article-cat">Energie</div>
+    <h1>Risikoanalyse für Energieprojekte: Ablauf, Methoden, Beispiel</h1>
+    <div class="article-meta">
+      <span>📅 <strong>Dezember 2026</strong></span>
+      <span>⏱ <strong>14 Min. Lesezeit</strong></span>
+      <span>👤 <strong>Alexios Donas</strong>, PLANEGY</span>
+    </div>
+  </div>
+</div>
+
+<div class="article-layout">
+  <article class="article-body">
+    <div class="prose">
+      
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-20616/1796551444804_Projektteam-pruft-Risiken-eines-Nahwarmenetzes.jpeg" alt="Projektteam prüft die Risiken eines Nahwärmenetzes"></p>
+<p>Ein Nahwärmenetz, ein BHKW oder eine neue Dampferzeugung scheitert selten an der Technik allein. Meistens kippt ein Projekt, weil die Genehmigung länger dauert als eingeplant, der Netzbetreiber keinen Anschlusspunkt zusagt oder eine Förderung ausbleibt, mit der die Wirtschaftlichkeit gerechnet war. Eine Risikoanalyse für Energieprojekte macht genau diese Punkte vor der Investitionsentscheidung sichtbar, bewertet sie nach Eintrittswahrscheinlichkeit und Schaden und legt fest, wer was dagegen tut. Belastbar wird sie dann, wenn Technik, Wirtschaftlichkeit, Genehmigungsrecht und Förderung in einer Analyse zusammenlaufen und keine Technologie von vornherein gesetzt ist. So arbeiten wir bei PLANEGY: technologieoffen, ohne eigene Produkte oder Herstellerinteressen und mit über 20 Jahren Erfahrung im Energiesektor.</p>
+<div data-blg-cta="after_tldr" data-blg-cta-layout="banner" style="margin:28px 0;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;box-sizing:border-box;"><div style="border-radius:26px;padding:min(22px,3.2vw);background:radial-gradient(circle at 100% 0%,#d6e8f7 0 150px,rgba(255,255,255,0) 151px),radial-gradient(circle at 0% 100%,#d6e8f7 0 130px,rgba(255,255,255,0) 131px),linear-gradient(180deg,#e4f0fa 0%,#f1f7fc 100%);"><div style="background:#ffffff;border-radius:18px;box-shadow:0 12px 34px rgba(0,0,0,0.13);overflow:hidden;"><div style="padding:34px 30px;text-align:center;"><div style="margin:0 0 18px;"><span style="display:inline-block;max-width:100%;box-sizing:border-box;border-radius:999px;padding:6px 13px;font-size:12px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;line-height:1.3;background:#1A7FD4;color:#ffffff;">PLANEGY</span></div><div style="font-size:26px;font-weight:800;line-height:1.2;letter-spacing:-0.01em;color:#1f2937;margin:0;">Energieprojekte fundiert absichern</div><div style="font-size:15px;line-height:1.55;color:#64748b;margin:0 0 24px;max-width:44em;margin-left:auto;margin-right:auto;">PLANEGY verbindet technologieoffene Energieberatung mit Unterstützung bei Genehmigungsverfahren und Fördermitteln, von der Analyse bis zur Umsetzung.</div><a href="https://planegy.de/" style="display:inline-flex;align-items:center;gap:9px;border-radius:10px;font-weight:700;font-size:15px;text-decoration:none;padding:13px 22px 13px 26px;background:#1A7FD4;color:#ffffff;">Besuchen<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="display:block;flex:0 0 auto;"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></div></div></div></div>
+<h2 id="kurz-gesagt" tabindex="-1">Kurz gesagt</h2>
+<ul>
+<li>Die größten Risiken liegen bei Energieprojekten meist außerhalb der Anlage: Genehmigung, Netzanschluss, Förderbedingungen, Absatz und Preise.</li>
+<li>Eine Risikoanalyse läuft in fünf Schritten: Kontext festlegen, Risiken identifizieren, bewerten, priorisieren mit Maßnahmen, im Risikoregister dokumentieren und überwachen.</li>
+<li>Bewertet wird mit Eintrittswahrscheinlichkeit mal Auswirkung, wirtschaftlich mit mehreren Szenarien statt einer einzigen Rechnung.</li>
+<li>Die Analyse wird an jedem Projektmeilenstein wiederholt und vertieft, vom Standortcheck bis zur Investitionsentscheidung.</li>
+<li>Wer Technologien neutral vergleicht und Genehmigung sowie Förderung gleich mitdenkt, senkt die teuersten Risiken, bevor das erste Geld gebunden ist.</li>
+</ul>
+<h2 id="inhaltsverzeichnis" tabindex="-1">Inhaltsverzeichnis</h2>
+<ul>
+<li><a href="#wo-energieprojekte-tatsachlich-ins-rutschen-geraten">Wo Energieprojekte tatsächlich ins Rutschen geraten</a></li>
+<li><a href="#der-ablauf-einer-risikoanalyse-in-funf-schritten">Der Ablauf einer Risikoanalyse in fünf Schritten</a></li>
+<li><a href="#ein-beispiel-risikoregister-fur-ein-kommunales-nahwarmenetz">Ein Beispiel: Risikoregister für ein kommunales Nahwärmenetz</a></li>
+<li><a href="#genehmigung-und-netzanschluss-die-beiden-grossen-zeitrisiken">Genehmigung und Netzanschluss: die beiden großen Zeitrisiken</a></li>
+<li><a href="#wirtschaftliche-risiken-szenarien-statt-einer-einzigen-zahl">Wirtschaftliche Risiken: Szenarien statt einer einzigen Zahl</a></li>
+<li><a href="#forderung-und-kommunale-pflichten-als-teil-der-analyse">Förderung und kommunale Pflichten als Teil der Analyse</a></li>
+<li><a href="#risikoanalyse-mit-planegy">Risikoanalyse mit PLANEGY</a></li>
+<li><a href="#unsere-sicht-technologieoffenheit-ist-die-wirksamste-risikominderung">Unsere Sicht: Technologieoffenheit ist die wirksamste Risikominderung</a></li>
+<li><a href="#haufige-fragen-zur-risikoanalyse-von-energieprojekten">Häufige Fragen zur Risikoanalyse von Energieprojekten</a></li>
+<li><a href="#quellen">Quellen</a></li>
+</ul>
+<h2 id="wo-energieprojekte-tatsachlich-ins-rutschen-geraten" tabindex="-1">Wo Energieprojekte tatsächlich ins Rutschen geraten</h2>
+<p>Die typische Ausgangslage sieht so aus: Ein Geschäftsführer hat das Angebot eines Anlagenbauers auf dem Tisch, mit sauberer Amortisationsrechnung über sechs oder acht Jahre. Die Rechnung stimmt, solange alles so kommt wie angenommen. Sie sagt aber nichts darüber, was passiert, wenn die Inbetriebnahme ein Jahr später kommt, der Gaspreis für die Spitzenlast steigt oder die Behörde ein zusätzliches Gutachten verlangt. Genau das ist der Unterschied zwischen einer Kalkulation und einer Risikoanalyse.</p>
+<p>Die Forschung zu Energieinvestitionen trennt dabei zwei Gruppen. Eine Analyse zu <a href="https://www.wirtschaftsdienst.eu/inhalt/jahr/2014/heft/1/beitrag/risikobewertung-bei-offshore-wind-investitionen.html" rel="nofollow noopener noreferrer" target="_blank">Offshore-Wind-Investitionen im Wirtschaftsdienst</a> unterscheidet endogene Risiken, die im Projekt selbst entstehen (Betrieb und Management, Technologie, Markt und Absatz, Haftung), von exogenen politischen und regulativen Risiken wie geänderten Rahmenbedingungen oder Verzögerungen im Genehmigungsverfahren. Diese Einteilung lässt sich auf jedes Energieprojekt übertragen, vom Blockheizkraftwerk im Mittelstand bis zum kommunalen Wärmenetz.</p>
+<p>Für Projekte mit Tiefbau, Gasen oder Druckbehältern kommen weitere Kategorien hinzu. Die <a href="https://www.bveg.de/wp-content/uploads/2025/12/Guideline_RiskManagement-during-drillingphase-deep-geothermal.pdf" rel="nofollow noopener noreferrer" target="_blank">BVEG-Richtlinie zum Risikomanagement in der Bohrphase</a> nennt geologische, technische, organisatorische, logistische, ökologische, sicherheitsbezogene und vertragliche Risiken. Für einen Industriebetrieb, der eine Flüssiggas- oder LNG-Versorgung plant, ist die sicherheitsbezogene Kategorie zentral: Explosionsschutz, Gefährdungsbeurteilungen und Prüfpflichten gehören von Anfang an in die Analyse, weil sie Kosten und Zeitplan direkt beeinflussen.</p>
+<p>Ein Punkt wird oft übersehen: Wer nur eine Technologie anbietet, bewertet zwangsläufig die Risiken dieser Technologie. Die Frage, ob ein Wärmenetz mit Großwärmepumpe, ein BHKW, BioLPG in der Bestandsanlage oder eine Kombination das geringere Gesamtrisiko trägt, stellt sich dann gar nicht. Eine Risikoanalyse, die diese Frage auslässt, ist bereits an der wichtigsten Stelle unvollständig.</p>
+<h2 id="der-ablauf-einer-risikoanalyse-in-funf-schritten" tabindex="-1">Der Ablauf einer Risikoanalyse in fünf Schritten</h2>
+<p>Der Ablauf folgt dem klassischen Risikomanagementzyklus aus Identifikation, Bewertung, Minderung und Überwachung, wie ihn auch die <a href="https://www.bveg.de/wp-content/uploads/2025/12/Guideline_RiskManagement-during-drillingphase-deep-geothermal.pdf" rel="nofollow noopener noreferrer" target="_blank">BVEG-Richtlinie</a> beschreibt. Davor steht ein Schritt, den viele überspringen und später bereuen.</p>
+<h3 id="ziel-und-bewertungsmassstab-festlegen" tabindex="-1">1. Ziel und Bewertungsmaßstab festlegen</h3>
+<p>Bevor ein einziges Risiko notiert wird, muss klar sein, woran das Projekt gemessen wird: niedrigere Energiekosten, weniger CO₂, Versorgungssicherheit oder die Erfüllung einer gesetzlichen Pflicht. Daraus folgt, was ein „schwerer“ Schaden ist. Für einen Mittelständler kann das eine Mehrinvestition von über zehn Prozent sein, für eine Kommune ein Verzug, der den Beschluss des Gemeinderats in die nächste Haushaltsperiode schiebt. Ohne diesen Maßstab bewertet jeder Beteiligte nach Bauchgefühl.</p>
+<p>Außerdem wird festgelegt, in welcher Projektphase man steht. Der <a href="https://www.bveg.de/wp-content/uploads/2024/12/2024-12-13%5FBVEG%5FDGMK%5FLeitfaden-Wirtschaftliche-Bewertung-geologischer-Risiken-von-tiefengeothermischen-Projekten.pdf" rel="nofollow noopener noreferrer" target="_blank">BVEG/DGMK-Leitfaden zur Bewertung geologischer Risiken</a> beschreibt einen Stage-Gate-Prozess: Screening und Standortcheck, Machbarkeitsstudie und Konzept, Detailplanung bis zur endgültigen Investitionsentscheidung. Das Prinzip passt auf jedes Energieprojekt. Die Risikoanalyse beginnt grob beim Standortcheck und wird an jedem Gate schärfer.</p>
+<h3 id="risiken-identifizieren" tabindex="-1">2. Risiken identifizieren</h3>
+<p>Hier zählt Breite. Bewährt haben sich eine SWOT-Analyse, Checklisten aus früheren Projekten, Gespräche mit Betreibern, Behörden und Netzbetreiber sowie ein Perspektivwechsel im Workshop: Woran könnte dieses Projekt in drei Jahren gescheitert sein? Diese Frage bringt Risiken auf den Tisch, die in einer optimistischen Projektplanung keinen Platz finden, etwa eine Anschlussquote im Wärmenetz, die hinter den Absichtserklärungen zurückbleibt.</p>
+<p>Wichtig ist die Mischung im Raum. Ein Techniker sieht die Verfügbarkeit der Anlage, ein Kämmerer die Haushaltsbindung, ein Genehmigungsexperte die Auflagen. Fehlt eine dieser Perspektiven, fehlt ihre Risikokategorie.</p>
+<h3 id="wahrscheinlichkeit-und-auswirkung-getrennt-bewerten" tabindex="-1">3. Wahrscheinlichkeit und Auswirkung getrennt bewerten</h3>
+<p>Jedes Risiko bekommt zwei Werte. Die <a href="https://www.bveg.de/wp-content/uploads/2025/12/Guideline_RiskManagement-during-drillingphase-deep-geothermal.pdf" rel="nofollow noopener noreferrer" target="_blank">BVEG-Richtlinie</a> arbeitet mit fünf Stufen der Eintrittswahrscheinlichkeit, von „sehr unwahrscheinlich“ unter 5 % bis „sehr wahrscheinlich“ über 80 %, und einer Schadenshöhe von gering bis schwer. Multipliziert ergibt sich auf einer Skala von 1 bis 5 eine Risikoprioritätszahl zwischen 1 und 25. Die Trennung ist kein Formalismus: Ein seltenes, aber existenzbedrohendes Risiko braucht eine andere Antwort als ein häufiges Ärgernis mit kleinem Schaden.</p>
+<h3 id="priorisieren-und-massnahmen-festlegen" tabindex="-1">4. Priorisieren und Maßnahmen festlegen</h3>
+<p>In der Risikomatrix landen die Risiken in Ampelfeldern. Für jedes rote oder orange Feld gibt es vier Antworten, die man in dieser Reihenfolge prüft: vermeiden, reduzieren, versichern oder bewusst akzeptieren. Dazu kommt die Frage, wer das Risiko trägt. In einer Broschüre zu <a href="https://www.hlc.com/~/media/germany_folder-for-german-team/broschueren/broschuere_investitionen-energie-infrastrukturprojekte_januar2018.pdf" rel="nofollow noopener noreferrer" target="_blank">Investitionen in Energie- und Infrastrukturprojekte</a> gilt als Grundsatz, dass derjenige Beteiligte ein Risiko tragen sollte, der es am besten mildern oder beseitigen kann. Das Lieferrisiko für einen Transformator gehört also in den Vertrag mit dem Lieferanten, nicht in die Reserve des Bauherrn.</p>
+<h3 id="dokumentieren-und-uberwachen" tabindex="-1">5. Dokumentieren und überwachen</h3>
+<p>Das Ergebnis ist ein Risikoregister: jedes Risiko mit ID, Beschreibung, Kategorie, Bewertung, Maßnahme, verantwortlicher Person und Status. Es ist ein lebendes Dokument. Wir empfehlen, es an jedem Projektmeilenstein neu zu bewerten und in der Bauphase in festen Abständen durchzugehen. Ein Register, das nach der Investitionsentscheidung in der Schublade verschwindet, hat seinen halben Wert verloren.</p>
+<h2 id="ein-beispiel-risikoregister-fur-ein-kommunales-nahwarmenetz" tabindex="-1">Ein Beispiel: Risikoregister für ein kommunales Nahwärmenetz</h2>
+<p>Wie das konkret aussieht, zeigt ein vereinfachtes, ausgedachtes Beispiel: Eine Gemeinde plant ein Nahwärmenetz mit Großwärmepumpe und Spitzenlastkessel für ein Neubau- und ein Bestandsquartier. Wahrscheinlichkeit (W) und Auswirkung (A) sind auf einer Skala von 1 bis 5 bewertet.</p>
+<table>
+<thead>
+<tr>
+<th>Risiko</th>
+<th>Kategorie</th>
+<th>W</th>
+<th>A</th>
+<th>RPZ</th>
+<th>Maßnahme</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Anschlussquote im Bestand bleibt unter Planwert</td>
+<td>Markt/Absatz</td>
+<td>4</td>
+<td>5</td>
+<td>20</td>
+<td>Vorverträge vor Investitionsentscheidung, Szenario mit niedriger Quote rechnen</td>
+</tr>
+<tr>
+<td>Förderung wird nicht oder verspätet bewilligt</td>
+<td>Förderung/Regulatorik</td>
+<td>3</td>
+<td>5</td>
+<td>15</td>
+<td>Antrag vor Auftragsvergabe, Bauzeitplan an Bewilligung koppeln</td>
+</tr>
+<tr>
+<td>Genehmigung der Heizzentrale verzögert sich</td>
+<td>Genehmigung</td>
+<td>3</td>
+<td>4</td>
+<td>12</td>
+<td>Frühe Abstimmung mit der Behörde, vollständige Antragsunterlagen</td>
+</tr>
+<tr>
+<td>Lieferverzug bei Großkomponenten</td>
+<td>Bau/Lieferkette</td>
+<td>3</td>
+<td>3</td>
+<td>9</td>
+<td>Zeitpuffer, Liefertermine mit Vertragsstrafe</td>
+</tr>
+<tr>
+<td>Wärmepumpe verfehlt im Winter die geplante Effizienz</td>
+<td>Technik</td>
+<td>2</td>
+<td>4</td>
+<td>8</td>
+<td>Auslegung auf Kältetage, bivalenter Betrieb mit Spitzenlastkessel</td>
+</tr>
+<tr>
+<td>Brennstoffpreis für Spitzenlast steigt</td>
+<td>Markt/Preis</td>
+<td>3</td>
+<td>2</td>
+<td>6</td>
+<td>Preisgleitklausel im Wärmeliefervertrag</td>
+</tr>
+</tbody>
+</table>
+<p>Das Ergebnis überrascht viele Gemeinderäte: Die beiden größten Risiken haben mit der Anlagentechnik nichts zu tun. Die Anschlussquote entscheidet, ob das Netz die geplanten Erlöse bringt, und die Förderung entscheidet, ob die Rechnung überhaupt aufgeht. Beide lassen sich vor dem Baubeschluss stark senken, wenn die Kommune Vorverträge sammelt und den Förderantrag zeitlich vor jede Vergabe legt. Wie die Bedarfsseite belastbar ermittelt wird, beschreiben wir in unserem Beitrag zur <a href="https://planegy.de/blog/warmenetz-potenzialanalyse" target="_blank" rel="noopener">Potenzialanalyse für Wärmenetze</a>.</p>
+<p>Das technische Risiko in Zeile fünf wirkt klein, weil es gut beherrschbar ist. Es bleibt nur klein, wenn die Auslegung die kalten Wochen ernst nimmt: Wie sich <a href="https://voltmacher.de/blog/warmepumpe-im-winter" target="_blank" rel="noopener">Wärmepumpen bei Frost</a> verhalten, bestimmt, wie oft der Spitzenlastkessel anspringt und damit, wie stark Zeile sechs auf die Wärmekosten durchschlägt. Gerade in Netzen mit niedrigen Vorlauftemperaturen hängen diese beiden Zeilen zusammen; mehr dazu in unserem Beitrag zur <a href="https://planegy.de/blog/niedertemperatur-fernwarme" target="_blank" rel="noopener">Niedertemperatur-Fernwärme</a>.</p>
+<h2 id="genehmigung-und-netzanschluss-die-beiden-grossen-zeitrisiken" tabindex="-1">Genehmigung und Netzanschluss: die beiden großen Zeitrisiken</h2>
+<p>Zeit ist bei Energieprojekten Geld, weil Finanzierung, Förderbewilligung und Lieferverträge an Termine gebunden sind. Zwei Stellen verschieben diese Termine besonders häufig.</p>
+<p>Die erste ist die Genehmigung. Für Anlagen, die unter das Bundes-Immissionsschutzgesetz fallen, gelten gesetzliche Entscheidungsfristen: Im <a href="https://www.berlin.de/lagetsi/technik/anlagen/immissionsschutz/artikel.336488.php" rel="nofollow noopener noreferrer" target="_blank">förmlichen Verfahren sieben Monate, im vereinfachten drei Monate</a>, in begründeten Fällen jeweils um drei Monate verlängerbar. Die Frist beginnt erst mit vollständigen Unterlagen. Jede Nachforderung der Behörde verschiebt also den Start. Dazu kommt, dass die Behörde nicht nur das Immissionsschutzrecht prüft: Nach § 6 BImSchG erstreckt sich der Prüfumfang laut <a href="https://www.stmb.bayern.de/assets/stmi/buw/baurechtundtechnik/24_bay_verfahrenshandbuch_erneuerbare_energien.pdf" rel="nofollow noopener noreferrer" target="_blank">Bayerischem Verfahrenshandbuch Erneuerbare Energien</a> immer auch auf Bauplanungs-, Bau-, Wasser-, Bodenschutz- und Naturschutzrecht. Ein Antrag, der eines dieser Felder vernachlässigt, kommt zurück.</p>
+<p>In der Risikoanalyse heißt das: Die Frage, welches Verfahren greift, gehört in Schritt 2 und nicht in die Detailplanung. Ob eine Anlage nach der 4. BImSchV genehmigungsbedürftig ist und ob eine Umweltverträglichkeitsprüfung droht, entscheidet über Monate. Die Grundlagen dazu finden Sie in unseren Beiträgen zum <a href="https://planegy.de/blog/genehmigungsprozess-energieanlagen" target="_blank" rel="noopener">Genehmigungsprozess für Energieanlagen</a> und zur <a href="https://planegy.de/blog/uvp-pflicht-energieanlagen" target="_blank" rel="noopener">UVP-Pflicht für Energieanlagen</a>. Genau diese Verfahren führen und begleiten wir für unsere Kunden, einschließlich Anlagen mit LNG und Flüssiggas.</p>
+<p>Die zweite Stelle ist der Netzanschluss, vor allem bei Eigenerzeugung mit PV, Wind oder BHKW. Auf den <a href="https://windenergietage.de/2025/wp-content/uploads/sites/10/2025/10/Block1_Vortrag2_Von-der-Idee-zum-Projekt_Wirtschaftliche-Bewertung-unter-technischer-Sicht.pdf" rel="nofollow noopener noreferrer" target="_blank">Windenergietagen 2025</a> wurden lange Wartezeiten auf Antworten der Netzbetreiber, Verteilnetze an der Kapazitätsgrenze und Anschlusszusagen erst für „in 5–10 Jahren“ als aktuelle Herausforderungen benannt. Der <a href="https://www.vbw-bayern.de/Redaktion/Frei-zugaengliche-Medien/Abteilungen-GS/Wirtschaftspolitik/2026/Downloads/vbw-Leitfaden-Eigenenergieerzeugung-in-Unternehmen.pdf" rel="nofollow noopener noreferrer" target="_blank">vbw-Leitfaden zur Eigenenergieerzeugung</a> weist darauf hin, dass freistehende Windanlagen über 1 MW häufig Netzverstärkungen, neue Leitungen oder Übergabestationen brauchen, deren Kosten und Zeitbedarf die Wirtschaftlichkeit erheblich verändern können. Die Konsequenz für die Analyse ist einfach: Die Netzabfrage beim Verteilnetzbetreiber kommt so früh wie möglich, und das Ergebnis geht als eigenes Risiko mit Zeit- und Kostenpuffer ins Register.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-20616/1796551523222_Genehmigung-und-Netzanschluss-die-beiden-gro-en-Zeitrisiken.jpeg" alt="Genehmigung und Netzanschluss: die beiden großen Zeitrisiken"></p>
+<h2 id="wirtschaftliche-risiken-szenarien-statt-einer-einzigen-zahl" tabindex="-1">Wirtschaftliche Risiken: Szenarien statt einer einzigen Zahl</h2>
+<p>Eine einzelne Amortisationszeit suggeriert eine Sicherheit, die es bei Energieprojekten nicht gibt. Besser ist eine Rechnung mit mehreren Szenarien. Der <a href="https://www.bveg.de/wp-content/uploads/2024/12/2024-12-13%5FBVEG%5FDGMK%5FLeitfaden-Wirtschaftliche-Bewertung-geologischer-Risiken-von-tiefengeothermischen-Projekten.pdf" rel="nofollow noopener noreferrer" target="_blank">BVEG/DGMK-Leitfaden</a> empfiehlt drei vollständige Kapitalwertberechnungen: einen konservativen Fall (P90), einen Basisfall (P50) und einen optimistischen Fall (P10). P90 bedeutet, dass das Ergebnis mit 90 % Wahrscheinlichkeit mindestens erreicht wird. Zusammengeführt werden die drei Werte mit der Gewichtung 0,3 × P10 + 0,4 × P50 + 0,3 × P90, in der Fachwelt als Swanson’s Mean bekannt.</p>
+<p>Die Methode stammt aus der Geothermie, funktioniert aber für jedes Projekt mit unsicheren Eingangsgrößen. Ein Rechenbeispiel für ein Wärmeprojekt: Im optimistischen Fall liegt der Kapitalwert bei 4,0 Mio. €, im Basisfall bei 2,0 Mio. €, im konservativen Fall bei −0,5 Mio. €. Gewichtet ergibt das 0,3 × 4,0 + 0,4 × 2,0 + 0,3 × (−0,5) = 1,85 Mio. €. Das Projekt lohnt sich im Mittel klar. Der negative konservative Fall zeigt aber, welches Risiko man aktiv absichern muss: Liegt er an einer niedrigen Anschlussquote, helfen Vorverträge, liegt er an den Energiepreisen, helfen Preisklauseln oder ein anderer Energieträger in der Spitzenlast.</p>
+<p>Ergänzend gehört eine Sensitivitätsanalyse dazu, die auch der <a href="https://www.vbw-bayern.de/Redaktion/Frei-zugaengliche-Medien/Abteilungen-GS/Wirtschaftspolitik/2026/Downloads/vbw-Leitfaden-Eigenenergieerzeugung-in-Unternehmen.pdf" rel="nofollow noopener noreferrer" target="_blank">vbw-Leitfaden</a> neben Netzabfrage, Prüfung des Genehmigungsstatus und Zeitpuffern empfiehlt. Man verändert jeweils eine Größe, etwa Investitionskosten, Energiepreis oder Volllaststunden, und schaut, wie stark der Kapitalwert reagiert. Wie groß die Spannen sein können, zeigt derselbe Leitfaden für Onshore-Windanlagen: Er nennt Gesamtinvestitionen von etwa 1.300 bis 1.900 € pro kW und eine typische Amortisationszeit von 5 bis 15 Jahren. Für eine 2-MW-Anlage liegt die Investition damit irgendwo zwischen 2,6 und 3,8 Mio. €. Wer nur mit dem Mittelwert rechnet, sieht diese Spanne nicht.</p>
+<p>Der größte Hebel in der Wirtschaftlichkeit ist dabei oft die Wahl des Konzepts selbst. Ein Industriebetrieb, der seine CO₂-Emissionen senken will, kann eine bestehende Flüssiggasanlage auf BioLPG umstellen und damit nach unseren Projektergebnissen bis zu 90 % CO₂ einsparen, ohne die Anlage zu ersetzen. Das verschiebt das Risikoprofil grundlegend gegenüber einem Neubau mit Genehmigung und Netzanschluss. Was dabei zur <a href="https://planegy.de/blog/biolpg-verfugbarkeit-deutschland" target="_blank" rel="noopener">Verfügbarkeit von BioLPG</a> zu beachten ist, haben wir gesondert aufbereitet.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-20616/1796551493893_Wirtschaftliche-Risiken-Szenarien-statt-einer-einzigen-Zahl.jpeg" alt="Wirtschaftliche Risiken: Szenarien statt einer einzigen Zahl"></p>
+<h2 id="forderung-und-kommunale-pflichten-als-teil-der-analyse" tabindex="-1">Förderung und kommunale Pflichten als Teil der Analyse</h2>
+<p>Fördermittel senken die Investition, bringen aber eigene Risiken mit: Antragsfristen, Bewilligungszeiträume, Auflagen zum Vorhabenbeginn und Nachweispflichten. Bei der Bundesförderung für effiziente Wärmenetze (BEW) beträgt der Bewilligungszeitraum laut <a href="https://www.bafa.de/DE/Energie/Energieeffizienz/Waermenetze/Effiziente_Waermenetze/effiziente_waermenetze_node.html" rel="nofollow noopener noreferrer" target="_blank">BAFA</a> zwölf Monate ab Zuwendungsbescheid, einmalig um bis zu zwölf Monate verlängerbar. Wer diesen Zeitraum nicht mit dem Genehmigungs- und Lieferplan abgleicht, riskiert die Förderung genau dann, wenn das Projekt ohnehin unter Druck steht. Prüfen Sie deshalb vor jeder Auftragsvergabe, was das jeweilige Programm zum Vorhabenbeginn verlangt.</p>
+<p>Zugleich finanziert die Förderung die Risikoanalyse oft mit. In Modul 1 der BEW werden Machbarkeitsstudien mit <a href="https://www.bafa.de/DE/Energie/Energieeffizienz/Waermenetze/Effiziente_Waermenetze/effiziente_waermenetze_node.html" rel="nofollow noopener noreferrer" target="_blank">50 Prozent der förderfähigen Kosten</a> gefördert. Eine gründliche Analyse von Bedarf, Technik, Genehmigung und Wirtschaftlichkeit kostet die Kommune oder den Stadtwerkebetrieb damit nur einen Teil dessen, was sie ohne Förderung kosten würde. Neben der BEW kommen je nach Projekt Programme von KfW, BAFA oder der EU in Frage.</p>
+<p>Für Kommunen hängt die Risikoanalyse einzelner Projekte eng mit der kommunalen Wärmeplanung nach dem Wärmeplanungsgesetz zusammen. Der Wärmeplan zeigt, welche Gebiete sich für Wärmenetze eignen, und liefert damit die Datengrundlage, auf der Absatzrisiken überhaupt erst bewertet werden können; unser <a href="https://planegy.de/blog/kommunale-warmeplanung-leitfaden-fur-kommunen-2026" target="_blank" rel="noopener">Leitfaden zur kommunalen Wärmeplanung</a> erklärt den Ablauf. Bei Windprojekten kommt ein weiterer Punkt hinzu: Laut <a href="https://www.vbw-bayern.de/Redaktion/Frei-zugaengliche-Medien/Abteilungen-GS/Wirtschaftspolitik/2026/Downloads/vbw-Leitfaden-Eigenenergieerzeugung-in-Unternehmen.pdf" rel="nofollow noopener noreferrer" target="_blank">vbw-Leitfaden</a> wirken sich kommunale Beteiligungsmodelle unmittelbar auf Finanzierungsstruktur, Erlöserwartung und Wirtschaftlichkeit aus und gehören deshalb früh in die Projektkalkulation. Wer sie erst nach der Investitionsentscheidung verhandelt, rechnet mit falschen Zahlen.</p>
+<h2 id="risikoanalyse-mit-planegy" tabindex="-1">Risikoanalyse mit PLANEGY</h2>
+<p>Wir erstellen Risikoanalysen als Teil unserer Projektbegleitung, von der ersten Analyse über die Anlagenkonzeption bis zur Umsetzung. Dabei bewerten wir alle technischen Optionen neutral, von Nahwärmesystemen über BHKW, Gasturbinen und Dampferzeuger bis zu BioLPG, und verbinden die technische Bewertung mit Genehmigung und Förderung. Für unsere Kunden haben wir Förderungen von bis zu 1,2 Mio. € gesichert.</p>
+<p><img src="https://csuxjmfbwmkxiegfpljm.supabase.co/storage/v1/object/public/blog-images/organization-20616/1783501985791_planegy.jpg" alt="PLANEGY"></p>
+<p>Ob Sie als Kommune ein Wärmenetz prüfen, als Industriebetrieb eine genehmigungsbedürftige Anlage nach der 4. BImSchV planen oder als Stadtwerk Erzeugungsoptionen vergleichen: Einen Überblick über unsere <a href="https://planegy.de/leistungen" target="_blank" rel="noopener">Leistungen für Energieprojekte</a> finden Sie auf unserer Leistungsseite, die Angebote für Industriebetriebe auf der Seite zu <a href="https://planegy.de/industrie" target="_blank" rel="noopener">Energieberatung und BImSchG für die Industrie</a>.</p>
+<h2 id="unsere-sicht-technologieoffenheit-ist-die-wirksamste-risikominderung" tabindex="-1">Unsere Sicht: Technologieoffenheit ist die wirksamste Risikominderung</h2>
+<blockquote>
+<p>Die meisten Risikoanalysen, die wir in Projekten vorfinden, bewerten eine Lösung, die schon feststeht. Dann geht es nur noch darum, wie wahrscheinlich die Lieferverzögerung ist oder wie hoch die Wartungskosten ausfallen. Die eigentlich teure Frage wurde vorher entschieden, oft ohne dass jemand sie gestellt hat: Ist das überhaupt das Konzept mit dem geringsten Gesamtrisiko?</p>
+<p>Wir beginnen deshalb eine Stufe früher. Wir vergleichen die Optionen technologieoffen und neutral, weil wir keine eigenen Anlagen verkaufen. Ein Wärmenetz mit Großwärmepumpe, ein BHKW, eine Umstellung der Bestandsanlage auf BioLPG oder eine Kombination haben völlig unterschiedliche Profile bei Genehmigung, Netzanschluss, Förderung und Preisrisiko. Manchmal ist die Lösung mit der etwas schlechteren Rendite im Basisfall die bessere, weil ihr konservativer Fall nicht ins Minus rutscht.</p>
+<p>Der zweite Punkt ist die Verbindung der Disziplinen. Genehmigungsrecht, Fördermittel und Technik werden in vielen Projekten von verschiedenen Beteiligten nacheinander bearbeitet. Die Risiken entstehen genau an den Übergängen: Der Förderzeitraum läuft, während die Behörde Unterlagen nachfordert. Wenn eine Hand alle drei Felder im Blick hat, fallen solche Konflikte in der Analyse auf und nicht auf der Baustelle.</p>
+<p><em>Alexios Donas</em></p>
+</blockquote>
+<h2 id="haufige-fragen-zur-risikoanalyse-von-energieprojekten" tabindex="-1">Häufige Fragen zur Risikoanalyse von Energieprojekten</h2>
+<h3 id="wann-sollte-die-risikoanalyse-beginnen" tabindex="-1">Wann sollte die Risikoanalyse beginnen?</h3>
+<p>So früh wie möglich, spätestens beim Standortcheck oder bei der ersten Konzeptidee. In dieser Phase ist sie grob, aber sie verhindert, dass Geld in ein Konzept fließt, das an Netzanschluss oder Genehmigung scheitert. Danach wird sie an jedem Meilenstein vertieft, bis zur Investitionsentscheidung und weiter in der Bauphase.</p>
+<h3 id="was-unterscheidet-eine-risikoanalyse-von-einer-machbarkeitsstudie" tabindex="-1">Was unterscheidet eine Risikoanalyse von einer Machbarkeitsstudie?</h3>
+<p>Die Machbarkeitsstudie prüft, ob ein Projekt technisch, rechtlich und wirtschaftlich umsetzbar ist. Die Risikoanalyse ist ein Kernbestandteil davon: Sie fragt, was die Umsetzbarkeit gefährdet, wie wahrscheinlich das ist und was dagegen hilft. Eine Machbarkeitsstudie ohne Szenarien und Risikoregister liefert nur den Basisfall.</p>
+<h3 id="welche-methoden-eignen-sich-fur-kleinere-projekte-im-mittelstand" tabindex="-1">Welche Methoden eignen sich für kleinere Projekte im Mittelstand?</h3>
+<p>Für ein BHKW oder eine PV-Anlage auf dem Betriebsdach reichen meist eine strukturierte Risikoliste, die Bewertung nach Wahrscheinlichkeit mal Auswirkung und eine Sensitivitätsanalyse der Wirtschaftlichkeit. Aufwendigere Verfahren wie Bow-tie-Analysen lohnen sich bei Anlagen mit Gasen, Druck oder Explosionsschutz. Entscheidend ist, dass Genehmigung, Netzanschluss und Förderung als eigene Risiken auftauchen.</p>
+<h3 id="wie-oft-muss-das-risikoregister-aktualisiert-werden" tabindex="-1">Wie oft muss das Risikoregister aktualisiert werden?</h3>
+<p>An jedem Projektmeilenstein und immer dann, wenn sich eine wesentliche Annahme ändert, etwa eine neue Rückmeldung des Netzbetreibers oder eine Nachforderung der Behörde. In der Bauphase empfehlen wir feste Termine, an denen Verantwortliche den Status ihrer Maßnahmen berichten.</p>
+<h2 id="quellen" tabindex="-1">Quellen</h2>
+<ul>
+<li><a href="https://www.bveg.de/wp-content/uploads/2024/12/2024-12-13%5FBVEG%5FDGMK%5FLeitfaden-Wirtschaftliche-Bewertung-geologischer-Risiken-von-tiefengeothermischen-Projekten.pdf" rel="nofollow noopener noreferrer" target="_blank">BVEG/DGMK: Leitfaden zur wirtschaftlichen Bewertung geologischer Risiken tiefengeothermischer Projekte (2024)</a></li>
+<li><a href="https://www.bveg.de/wp-content/uploads/2025/12/Guideline_RiskManagement-during-drillingphase-deep-geothermal.pdf" rel="nofollow noopener noreferrer" target="_blank">BVEG: Guideline Risk Management during the Drilling Phase, Deep Geothermal (2025)</a></li>
+<li><a href="https://www.wirtschaftsdienst.eu/inhalt/jahr/2014/heft/1/beitrag/risikobewertung-bei-offshore-wind-investitionen.html" rel="nofollow noopener noreferrer" target="_blank">Wirtschaftsdienst: Risikobewertung bei Offshore-Wind-Investitionen (2014)</a></li>
+<li><a href="https://www.hlc.com/~/media/germany_folder-for-german-team/broschueren/broschuere_investitionen-energie-infrastrukturprojekte_januar2018.pdf" rel="nofollow noopener noreferrer" target="_blank">Investitionen in Energie- und Infrastrukturprojekte (2018)</a></li>
+<li><a href="https://www.berlin.de/lagetsi/technik/anlagen/immissionsschutz/artikel.336488.php" rel="nofollow noopener noreferrer" target="_blank">Berlin.de: Das Genehmigungsverfahren gemäß BImSchG</a></li>
+<li><a href="https://www.stmb.bayern.de/assets/stmi/buw/baurechtundtechnik/24_bay_verfahrenshandbuch_erneuerbare_energien.pdf" rel="nofollow noopener noreferrer" target="_blank">Bayerisches Verfahrenshandbuch Erneuerbare Energien (2025)</a></li>
+<li><a href="https://windenergietage.de/2025/wp-content/uploads/sites/10/2025/10/Block1_Vortrag2_Von-der-Idee-zum-Projekt_Wirtschaftliche-Bewertung-unter-technischer-Sicht.pdf" rel="nofollow noopener noreferrer" target="_blank">Windenergietage 2025: Von der Idee zum Projekt, wirtschaftliche Bewertung unter technischer Sicht</a></li>
+<li><a href="https://www.vbw-bayern.de/Redaktion/Frei-zugaengliche-Medien/Abteilungen-GS/Wirtschaftspolitik/2026/Downloads/vbw-Leitfaden-Eigenenergieerzeugung-in-Unternehmen.pdf" rel="nofollow noopener noreferrer" target="_blank">vbw: Leitfaden Eigenenergieerzeugung in Unternehmen (2026)</a></li>
+<li><a href="https://www.bafa.de/DE/Energie/Energieeffizienz/Waermenetze/Effiziente_Waermenetze/effiziente_waermenetze_node.html" rel="nofollow noopener noreferrer" target="_blank">BAFA: Bundesförderung für effiziente Wärmenetze (BEW)</a></li>
+</ul>
+<h2 id="empfehlungen" tabindex="-1">Empfehlungen</h2>
+<ul>
+<li><a href="https://planegy.de/blog/forderfahige-kosten-energieprojekte" target="_blank" rel="noopener">Förderfähige Kosten bei Energieprojekten: Was Sie 2026 ansetzen können</a></li>
+<li><a href="https://planegy.de/blog/warmenetz-potenzialanalyse" target="_blank" rel="noopener">Wärmenetz Potenzialanalyse: Rechtliche Pflichten und Praxisschritte</a></li>
+</ul>
+    </div>
+    <div class="cta-banner">
+      <h3>Sie haben ein Energieprojekt?</h3>
+      <p>Beschreiben Sie uns kurz Ihre Ausgangssituation. Wir prüfen gemeinsam, ob und wie PLANEGY unterstützen kann.</p>
+      <a href="/kontakt">Projekt besprechen →</a>
+    </div>
+  </article>
+  <aside class="sidebar">
+    <div class="sidebar-card author-card">
+      <div class="author-avatar"><img src="alexios-donas.jpg" alt="Alexios Donas" style="width:100%;height:100%;border-radius:50%;object-fit:cover"></div>
+      <div class="author-name">Alexios Donas</div>
+      <div class="author-role">Energieberater & Gründer PLANEGY<br/>Zertifizierter Kommunaler Wärmemanager & European Energy Manager (EUREM)</div>
+      <a href="/kontakt" class="author-cta">Projekt besprechen</a>
+    </div>
+    <div class="sidebar-card">
+      <h3>📌 Leistungen</h3>
+      <a href="/leistungen" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Alle Leistungen</a>
+      <a href="/kommunen" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Für Kommunen</a>
+      <a href="/stadtwerke" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Für Stadtwerke</a>
+      <a href="/industrie" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Für Industrie &amp; Gewerbe</a>
+    </div>
+    <div class="sidebar-card">
+      <h3>📚 Mehr entdecken</h3>
+      <p style="font-size:.82rem;color:var(--slate);line-height:1.6">Weitere Fachartikel zu Energie, Wärmeplanung und Nachhaltigkeit im PLANEGY Blog.</p>
+      <a href="/blog" style="display:block;margin-top:.8rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Alle Artikel</a>
+    </div>
+  </aside>
+</div>
+
+<footer>
+  <p>
+    <a href="/">Startseite</a>
+    <a href="/leistungen">Leistungen</a>
+    <a href="/projekte">Projekte</a>
+    <a href="/blog">Blog</a>
+    <a href="/impressum">Impressum</a>
+    <a href="/datenschutz">Datenschutz</a>
+    <a href="#cookie-einstellungen" data-consent-settings>Cookie-Einstellungen</a>
+  </p>
+  <p style="margin-top:.8rem">© 2026 PLANEGY – Alexios Donas · Waiblingen</p>
+</footer>
+
+</body>
+</html>
