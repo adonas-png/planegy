@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Netzverluste in der Wärmeabrechnung: Wer zahlt, was gilt – PLANEGY</title>
+  <meta name="description" content="Wie Netzverluste in Fernwärme und Gebäudenetzen abgerechnet werden, was AVBFernwärmeV und HeizkostenV verlangen und wie Betreiber die Kosten senken." />
+  <meta name="author" content="Alexios Donas, PLANEGY" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Netzverluste in der Wärmeabrechnung: Wer zahlt, was gilt" />
+  <meta property="og:description" content="Wie Netzverluste in Fernwärme und Gebäudenetzen abgerechnet werden, was AVBFernwärmeV und HeizkostenV verlangen und wie Betreiber die Kosten senken." />
+  <meta property="og:image" content="https://planegy.de/assets/og-planegy.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="PLANEGY, Ingenieurbüro für Energieplanung" />
+  <meta property="og:url" content="https://planegy.de/blog/netzverluste-abrechnung-warme" />
+  <meta property="og:site_name" content="PLANEGY" />
+  <meta property="og:locale" content="de_DE" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://planegy.de/assets/og-planegy.png" />
+  <link rel="canonical" href="https://planegy.de/blog/netzverluste-abrechnung-warme" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "mainEntityOfPage": { "@type": "WebPage", "@id": "https://planegy.de/blog/netzverluste-abrechnung-warme" },
+    "headline": "Netzverluste in der Wärmeabrechnung: Wer zahlt, was gilt",
+    "author": { "@type": "Person", "name": "Alexios Donas" },
+    "publisher": { "@type": "Organization", "name": "PLANEGY", "url": "https://planegy.de" },
+    "datePublished": "2026-12-12",
+    "dateModified": "2026-12-12",
+    "description": "Wie Netzverluste in Fernwärme und Gebäudenetzen abgerechnet werden, was AVBFernwärmeV und HeizkostenV verlangen und wie Betreiber die Kosten senken."
+  }
+  </script>
+  <script src="/assets/consent.js" defer></script>
+  <link rel="stylesheet" href="/assets/fonts.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%231a7fd4'/><text y='.9em' font-size='75' x='12'>⚡</text></svg>" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --blue:#1a7fd4; --blue-l:#3b9ae1; --blue-d:#1565b0; --navy:#0d2b5e; --slate:#64748b; --border:#e2e8f0; --off:#f8fafc; }
+    html { scroll-behavior: smooth; }
+    body { font-family:'Inter',sans-serif; color:var(--navy); background:#fff; -webkit-font-smoothing:antialiased; }
+    nav { background:var(--navy); padding:0 5%; display:flex; align-items:center; justify-content:space-between; height:70px; position:sticky; top:0; z-index:100; }
+    .nav-logo { font-family:'DM Sans',sans-serif; font-size:1.4rem; font-weight:800; color:#fff; text-decoration:none; letter-spacing:-.5px; }
+    .nav-logo span { color:var(--blue-l); }
+    .nav-back { font-size:.85rem; color:rgba(255,255,255,.6); text-decoration:none; display:flex; align-items:center; gap:.4rem; transition:color .2s; }
+    .nav-back:hover { color:#fff; }
+    .article-hero { background:linear-gradient(135deg,#0d2b5e,#1a7fd4); padding:70px 5% 60px; position:relative; overflow:hidden; }
+    .article-hero::before { content:"🌡️"; position:absolute; right:8%; top:50%; transform:translateY(-50%); font-size:14rem; opacity:.07; line-height:1; pointer-events:none; }
+    .hero-inner { max-width:860px; margin:0 auto; position:relative; z-index:1; }
+    .breadcrumb { display:flex; align-items:center; gap:.5rem; margin-bottom:1.5rem; font-size:.8rem; }
+    .breadcrumb a { color:rgba(255,255,255,.5); text-decoration:none; }
+    .breadcrumb a:hover { color:rgba(255,255,255,.9); }
+    .breadcrumb span { color:rgba(255,255,255,.3); }
+    .article-cat { display:inline-block; background:#1a7fd4; color:#fff; font-size:.72rem; font-weight:700; padding:.3rem .8rem; border-radius:4px; text-transform:uppercase; letter-spacing:.06em; margin-bottom:1rem; }
+    .article-hero h1 { font-family:'DM Sans',sans-serif; font-size:clamp(1.6rem,3.5vw,2.4rem); font-weight:800; color:#fff; line-height:1.15; letter-spacing:-.02em; margin-bottom:1rem; }
+    .article-meta { display:flex; align-items:center; gap:1.5rem; flex-wrap:wrap; }
+    .article-meta span { font-size:.82rem; color:rgba(255,255,255,.55); }
+    .article-meta strong { color:rgba(255,255,255,.8); }
+    .article-layout { max-width:1100px; margin:0 auto; padding:60px 5% 80px; display:grid; grid-template-columns:1fr 280px; gap:4rem; align-items:start; }
+    .article-body { min-width:0; }
+    .prose h2 { font-family:'DM Sans',sans-serif; font-size:1.4rem; font-weight:800; color:var(--navy); margin:2.5rem 0 .8rem; padding-bottom:.5rem; border-bottom:2px solid var(--blue); display:inline-block; }
+    .prose h3 { font-size:1.05rem; font-weight:700; color:var(--navy); margin:1.5rem 0 .5rem; }
+    .prose p { font-size:.97rem; color:#374151; line-height:1.85; margin-bottom:1rem; }
+    .prose ul,.prose ol { padding-left:1.5rem; margin-bottom:1rem; }
+    .prose li { font-size:.95rem; color:#374151; line-height:1.75; margin-bottom:.4rem; }
+    .prose strong { color:var(--navy); font-weight:700; }
+    .prose a { color:var(--blue); text-decoration:none; }
+    .prose a:hover { text-decoration:underline; }
+    .prose table { width:100%; border-collapse:collapse; margin:1.5rem 0; font-size:.88rem; }
+    .prose th { background:var(--navy); color:#fff; padding:.75rem 1rem; text-align:left; font-weight:600; }
+    .prose td { padding:.65rem 1rem; border-bottom:1px solid var(--border); color:#374151; }
+    .prose tr:nth-child(even) td { background:var(--off); }
+    .sidebar { position:sticky; top:90px; }
+    .sidebar-card { background:var(--off); border:1px solid var(--border); border-radius:14px; padding:1.5rem; margin-bottom:1.2rem; }
+    .sidebar-card h3 { font-family:'DM Sans',sans-serif; font-size:.95rem; font-weight:800; color:var(--navy); margin-bottom:1rem; }
+    .author-card { text-align:center; }
+    .author-avatar { width:70px; height:70px; border-radius:50%; background:linear-gradient(135deg,var(--navy),var(--blue)); display:flex; align-items:center; justify-content:center; font-size:2rem; margin:0 auto 1rem; }
+    .author-name { font-weight:700; font-size:.92rem; color:var(--navy); }
+    .author-role { font-size:.78rem; color:var(--slate); margin-top:.2rem; }
+    .author-cta { display:block; margin-top:1rem; background:var(--blue); color:#fff; text-decoration:none; padding:.6rem; border-radius:8px; font-size:.82rem; font-weight:700; text-align:center; transition:background .2s; }
+    .author-cta:hover { background:var(--blue-d); }
+    .cta-banner { background:linear-gradient(135deg,var(--navy),#1a4a8a); border-radius:16px; padding:2.5rem; margin-top:3rem; text-align:center; }
+    .cta-banner h3 { font-family:'DM Sans',sans-serif; font-size:1.2rem; font-weight:800; color:#fff; margin-bottom:.5rem; }
+    .cta-banner p { color:rgba(255,255,255,.6); font-size:.88rem; margin-bottom:1.2rem; }
+    .cta-banner a { background:var(--blue); color:#fff; text-decoration:none; padding:.75rem 1.5rem; border-radius:10px; font-weight:700; font-size:.9rem; display:inline-block; transition:background .2s; }
+    .cta-banner a:hover { background:var(--blue-d); }
+    footer { background:var(--navy); padding:30px 5%; text-align:center; }
+    footer p { font-size:.82rem; color:rgba(255,255,255,.4); }
+    footer a { color:rgba(255,255,255,.5); text-decoration:none; margin:0 .7rem; }
+    footer a:hover { color:var(--blue-l); }
+    @media(max-width:900px) { .article-layout { grid-template-columns:1fr; } .sidebar { position:static; } }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="/" class="nav-logo">PLAN<span>EGY</span></a>
+  <a href="/blog" class="nav-back">← Zurück zum Blog</a>
+</nav>
+
+<div class="article-hero">
+  <div class="hero-inner">
+    <div class="breadcrumb">
+      <a href="/">Startseite</a>
+      <span>/</span>
+      <a href="/blog">Blog</a>
+      <span>/</span>
+      <span style="color:rgba(255,255,255,.7)">Netzverluste in der Wärmeabrechnung: Wer zahlt, was gilt</span>
+    </div>
+    <div class="article-cat">Wärmeplanung</div>
+    <h1>Netzverluste in der Wärmeabrechnung: Wer zahlt, was gilt</h1>
+    <div class="article-meta">
+      <span>📅 <strong>Dezember 2026</strong></span>
+      <span>⏱ <strong>13 Min. Lesezeit</strong></span>
+      <span>👤 <strong>Alexios Donas</strong>, PLANEGY</span>
+    </div>
+  </div>
+</div>
+
+<div class="article-layout">
+  <article class="article-body">
+    <div class="prose">
+      
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-20616/1796900531272_Warmezahler-und-Heizungsrohre-im-Gebaudekeller.jpeg" alt="Wärmezähler und Heizungsrohre im Keller eines Gebäudes"></p>
+<p>Auf keiner Wärmerechnung steht eine Zeile „Netzverluste“. Bezahlt werden sie trotzdem. In der Fernwärme stecken sie im Arbeitspreis, weil der Versorger die verlorene Wärme miterzeugen muss. Im Gebäude verteilt die Heizkostenverordnung sie über Grund- und Verbrauchskosten auf alle Nutzer. Für Stadtwerke, Kommunen und Unternehmen mit eigenem Nah- oder Gebäudenetz heißt das: Jede verlorene Megawattstunde erhöht entweder den Preis, den Ihre Kunden zahlen, oder sie schmälert Ihre Marge. Gleichzeitig müssen Sie die Verluste veröffentlichen. Den größten Hebel haben Sie also beim Senken der Verluste, nicht bei der Frage, wie man sie umlegt. Dafür brauchen Sie eine saubere Bilanz, ein technisch neutrales Konzept und die passende Förderung. Genau diese drei Aufgaben bündeln wir bei PLANEGY in unseren <a href="https://planegy.de/stadtwerke" target="_blank" rel="noopener">Leistungen für Stadtwerke und Energieversorger</a>.</p>
+<div data-blg-cta="after_tldr" data-blg-cta-layout="split" style="margin:28px 0;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;box-sizing:border-box;"><div style="border-radius:26px;padding:min(22px,3.2vw);background:radial-gradient(circle at 100% 0%,#d6e8f7 0 150px,rgba(255,255,255,0) 151px),radial-gradient(circle at 0% 100%,#d6e8f7 0 130px,rgba(255,255,255,0) 131px),linear-gradient(180deg,#e4f0fa 0%,#f1f7fc 100%);"><div style="background:#ffffff;border-radius:18px;box-shadow:0 12px 34px rgba(0,0,0,0.13);overflow:hidden;"><div style="display:flex;flex-wrap:wrap;"><div style="flex:1 0 36%;min-width:220px;box-sizing:border-box;padding:30px 76px 30px 26px;color:#ffffff;background:linear-gradient(104deg,#0c3c65 0%,#07233a 82%,rgba(0,0,0,0) 82.15%);"><div style="margin:0 0 14px;"><span style="display:inline-block;max-width:100%;box-sizing:border-box;border-radius:999px;padding:6px 13px;font-size:12px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;line-height:1.3;background:#ffffff;color:#0f4b7e;">PLANEGY</span></div><div style="font-size:12px;opacity:0.75;">planegy.de</div></div><div style="flex:999 1 300px;min-width:0;padding:30px 28px;"><div style="font-size:23px;font-weight:800;line-height:1.2;letter-spacing:-0.01em;color:#1f2937;margin:0;">Netzverluste gezielt senken</div><div style="font-size:15px;line-height:1.55;color:#64748b;margin:0 0 22px;">PLANEGY unterstützt Netzbetreiber und Kommunen mit technologieoffener Energieberatung, von der Analyse bis zur Umsetzung passender Energielösungen.</div><a href="https://planegy.de/" style="display:inline-flex;align-items:center;gap:9px;border-radius:10px;font-weight:700;font-size:15px;text-decoration:none;padding:13px 22px 13px 26px;background:#1A7FD4;color:#ffffff;">Besuchen<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="display:block;flex:0 0 auto;"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></div></div></div></div></div>
+<h2 id="kurz-gesagt" tabindex="-1">Kurz gesagt</h2>
+<ul>
+<li>Fernwärmeversorger müssen ihre Netzverluste nach § 1a Abs. 2 AVBFernwärmeV jährlich in MWh im Internet veröffentlichen, berechnet als Differenz zwischen Netzeinspeisung und nutzbarer Wärmeabgabe.</li>
+<li>Kunden zahlen die Verluste indirekt über den Wärmepreis. In 75 untersuchten deutschen Netzen lag der Median der Verluste bei <a href="https://www.duh.de/fileadmin/user_upload/download/Pressemitteilungen/Energie/Fernw%C3%A4rme/220923_Hintergrundpapier_Netzverluste-W%C3%A4rmenetze_final.pdf" rel="nofollow noopener noreferrer" target="_blank">12,4 Prozent</a>, die Spanne reichte von 1 bis 42,8 Prozent.</li>
+<li>Im Gebäude landen Rohrwärmeverluste über die Verteilung nach § 7 HeizkostenV bei allen Nutzern. Bei überwiegend ungedämmten, freiliegenden Leitungen darf der Verbrauch nach anerkannten Regeln der Technik korrigiert werden.</li>
+<li>Das Wärmenetzpaket der Bundesregierung vom August 2026 kündigt eine verpflichtende Preistransparenzplattform an. Netzkennzahlen werden dadurch noch sichtbarer.</li>
+<li>Verluste zu senken ist förderfähig: Die BEW bezuschusst Investitionen in Bestandsnetze mit 40 Prozent der förderfähigen Ausgaben.</li>
+</ul>
+<h2 id="inhaltsverzeichnis" tabindex="-1">Inhaltsverzeichnis</h2>
+<ul>
+<li><a href="#wo-verluste-entstehen-und-an-welchem-zahler-sie-verschwinden">Wo Verluste entstehen und an welchem Zähler sie verschwinden</a></li>
+<li><a href="#fernwarme-die-verluste-stecken-im-warmepreis">Fernwärme: Die Verluste stecken im Wärmepreis</a></li>
+<li><a href="#im-gebaude-wie-die-heizkostenverordnung-rohrwarme-verteilt">Im Gebäude: Wie die Heizkostenverordnung Rohrwärme verteilt</a></li>
+<li><a href="#netzverluste-ermitteln-der-rechenweg-fur-betreiber">Netzverluste ermitteln: der Rechenweg für Betreiber</a></li>
+<li><a href="#was-verluste-kosten-ein-rechenbeispiel">Was Verluste kosten: ein Rechenbeispiel</a></li>
+<li><a href="#verluste-senken-technik-planung-und-forderung">Verluste senken: Technik, Planung und Förderung</a></li>
+<li><a href="#so-unterstutzt-planegy-netzbetreiber-und-kommunen">So unterstützt PLANEGY Netzbetreiber und Kommunen</a></li>
+<li><a href="#unsere-sicht-auf-netzverluste">Unsere Sicht auf Netzverluste</a></li>
+<li><a href="#haufige-fragen">Häufige Fragen</a></li>
+<li><a href="#quellen">Quellen</a></li>
+</ul>
+<h2 id="wo-verluste-entstehen-und-an-welchem-zahler-sie-verschwinden" tabindex="-1">Wo Verluste entstehen und an welchem Zähler sie verschwinden</h2>
+<p>Wer über die Abrechnung von Netzverlusten spricht, muss zuerst klären, welches Netz gemeint ist. Es gibt zwei Ebenen, und sie folgen unterschiedlichen Regeln.</p>
+<p>Die erste Ebene ist das Wärmenetz selbst, also die Trasse vom Heizwerk oder der Einspeisestelle bis zur Übergabestation im Gebäude. Hier gibt jedes Rohr Wärme an das Erdreich ab. Wie viel, hängt von <a href="https://www.duh.de/fileadmin/user_upload/download/Pressemitteilungen/Energie/Fernw%C3%A4rme/220923_Hintergrundpapier_Netzverluste-W%C3%A4rmenetze_final.pdf" rel="nofollow noopener noreferrer" target="_blank">Material, Dämmung, Rohrdurchmesser, Medientemperatur und Durchfluss</a> ab. Alternde Rohre und durchfeuchtete Dämmung lassen die Verluste wachsen. Ein zweiter Punkt wird in der Planung oft unterschätzt: Je mehr Anschlüsse pro Trassenkilometer, desto kleiner der prozentuale Verlust. Ein lang gezogenes Netz in einem Neubaugebiet mit wenigen Abnehmern verliert anteilig deutlich mehr als ein verdichtetes Netz in der Innenstadt.</p>
+<p>Die zweite Ebene ist die Hausanlage hinter dem Hauptzähler: Heizraum, Verteilleitungen im Keller, Steigstränge, Anbindeleitungen, Warmwasserzirkulation. Der Wärmemengenzähler am Hauseingang erfasst alles, was ins Gebäude geht. Die Heizkostenverteiler oder Wohnungszähler messen nur, was in den Wohnungen ankommt. Die Differenz sind Verteilverluste. Wie groß sie werden können, zeigt eine Fallstudie der TH Köln an einem Mehrfamilienhaus mit Zweileiterinstallation: <a href="https://epb.bibl.th-koeln.de/frontdoor/deliver/index/docId/1644/file/Beckmann_Masterarbeit.pdf" rel="nofollow noopener noreferrer" target="_blank">16,5 kWh pro Quadratmeter und Jahr, das waren 28 Prozent des gesamten Verbrauchs</a>. Bei Vierleiteranlagen mit Warmwasserzirkulation nennt dieselbe Arbeit Verlustanteile von 17 bis 50 Prozent.</p>
+<p>Nicht jeder Verlust ist für den Nutzer verloren. Leitungen in beheizten Räumen heizen diese Räume mit. Nach DIN V 4701-10 gelten Wärmeabgaben von Anbindeleitungen standardmäßig zu <a href="https://www.proklima-hannover.de/infothek/studien-projekte/verteilnetze/proKlima-Verteilnetze-Endbericht.pdf" rel="nofollow noopener noreferrer" target="_blank">90 Prozent, von Steigsträngen und Verteilleitungen im beheizten Bereich zu 85 Prozent als nutzbar</a>. Echter Verlust ist vor allem, was im unbeheizten Keller oder im Erdreich abfließt. Für die Abrechnung ist das wichtig, weil die nutzbare Rohrwärme zwar beim Nutzer ankommt, aber von keinem Gerät erfasst wird.</p>
+<h2 id="fernwarme-die-verluste-stecken-im-warmepreis" tabindex="-1">Fernwärme: Die Verluste stecken im Wärmepreis</h2>
+<p>Im Fernwärmevertrag gibt es keine Position, über die Netzverluste gesondert berechnet werden. Sie wirken über die Erzeugungskosten: Je höher die Verluste, <a href="https://www.verbraucherzentrale-bremen.de/pressemitteilungen/von-der-quelle-bis-zum-haushalt-fernwaerme-im-fokus-104454" rel="nofollow noopener noreferrer" target="_blank">desto mehr Energie muss eingesetzt werden</a>, um dieselbe Wärmemenge beim Kunden abzuliefern. Diese Kosten fließen in den Arbeitspreis und über die Preisänderungsklausel in jede Anpassung ein.</p>
+<p>Dafür gilt eine klare Veröffentlichungspflicht. Nach § 1a Abs. 2 AVBFernwärmeV muss jedes Fernwärmeversorgungsunternehmen die Netzverluste in Megawattstunden pro Jahr im Internet veröffentlichen, leicht zugänglich und allgemein verständlich. Die Rechengröße ist festgelegt: Wärme-Netzeinspeisung minus nutzbare Wärmeabgabe, wobei die Wärmeabgabe die von Kunden und vom Versorger für eigene Einrichtungen entnommene Wärme umfasst.</p>
+<p>Aus Kundensicht hat eine absolute Zahl wenig Aussagekraft. Der Verbraucherzentrale Bundesverband argumentiert in einem <a href="https://www.vzbv.de/sites/default/files/2023-12/23-11-30%20Gutachten%20Preis%C3%A4nderungsklausel%20Fernw%C3%A4rme_final.pdf" rel="nofollow noopener noreferrer" target="_blank">Gutachten vom November 2023</a>, dass Netzverluste nur im Verhältnis zur Netzleistung verständlich werden. Manche Versorger geben deshalb zusätzlich Prozentwerte an. Wir halten das für den richtigen Weg: Wer 1.800 MWh Verlust veröffentlicht, wirkt ohne Bezugsgröße schnell schlechter, als er ist.</p>
+<p>Der Rechtsrahmen ist in Bewegung. Ein Referentenentwurf von 2024 hätte Prozent, kWh und kWh pro Trassenkilometer verlangt, er kam aber <a href="https://www.vbvh.de/news/klappe-die-zweite-das-waermenetzpaket-und-der-neue-anlauf-zur-novellierung-der-avbfernwaermev/" rel="nofollow noopener noreferrer" target="_blank">über das Entwurfsstadium nicht hinaus</a>. Im August 2026 hat das Bundeskabinett <a href="https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/08/20260826-eckpunkte-waermenetzpaket.html" rel="nofollow noopener noreferrer" target="_blank">Eckpunkte zum Wärmenetzpaket</a> beschlossen: AVBFernwärmeV und FFVAV sollen in ein neues Wärmenetzgesetz überführt werden. Dazu kommen eine verpflichtende Preistransparenzplattform bei einer Bundesbehörde, auf der Preise, Tarifstrukturen und Strukturparameter mindestens einmal jährlich aktualisiert werden, und eine Ex-post-Preisaufsicht. Wie die Netzverluste dort genau auszuweisen sind, regelt erst das Gesetz. Absehbar ist aber schon jetzt, dass Netze mit hohen Verlusten im Preisvergleich mit strukturell ähnlichen Versorgern auffallen werden. Für Stadtwerke lohnt sich deshalb eine belastbare Verlustbilanz, bevor die Aufsicht danach fragt.</p>
+<h2 id="im-gebaude-wie-die-heizkostenverordnung-rohrwarme-verteilt" tabindex="-1">Im Gebäude: Wie die Heizkostenverordnung Rohrwärme verteilt</h2>
+<p>Betreibt ein Unternehmen, eine Kommune oder eine Wohnungsgesellschaft eine zentrale Heizung oder bezieht sie Fernwärme für mehrere Nutzer, greift die Heizkostenverordnung. Sie gilt auch für die Weiterverteilung gelieferter Fernwärme. Nach § 7 HeizkostenV werden 50 bis 70 Prozent der Kosten nach erfasstem Verbrauch verteilt, der Rest nach Wohn- oder Nutzfläche oder umbautem Raum. Die Verteilverluste der Hausanlage, die kein Wohnungsgerät erfasst, landen auf diesem Weg anteilig bei allen Nutzern.</p>
+<p>Problematisch wird es bei ungedämmten Leitungen, besonders bei Einrohrheizungen. Dort zeigen Heizkostenverteiler wenig an, obwohl die Wohnung warm ist, und die Kosten verschieben sich zu den Nutzern mit hohem abgelesenem Verbrauch. Für Gebäude, in denen die freiliegenden Leitungen überwiegend ungedämmt sind und deshalb ein wesentlicher Teil des Verbrauchs nicht erfasst wird, erlaubt § 7 Abs. 1 Satz 3 HeizkostenV, den Verbrauch nach anerkannten Regeln der Technik zu bestimmen. Der Bundesgerichtshof sieht diese Wesentlichkeitsgrenze bei <a href="https://www.haufe.de/id/beitrag/heizkv-anwendung-der-verschiedenen-umlageschluessel-2-rohrwaermeabgabe-7-abs-1-satz-3-heizkv-HI14906623.html" rel="nofollow noopener noreferrer" target="_blank">mindestens 20 Prozent nicht erfasstem Verbrauch</a>. Die anerkannte Regel ist die <a href="https://www.vdi.de/fileadmin/pages/vdi_de/redakteure/richtlinien/inhaltsverzeichnisse/2654837.pdf" rel="nofollow noopener noreferrer" target="_blank">VDI 2077 Blatt 3.5</a>. Sie beschreibt Korrekturverfahren und stuft eine Anlage als korrekturbedürftig ein, sobald die größte Mehrbelastung einer Abrechnungseinheit 10 Prozent erreicht.</p>
+<p>Ein Detail aus der Richtlinie überrascht viele Eigentümer: Eine Dämmung der Gebäudehülle kann das Rohrwärmeproblem verschärfen, weil der Anteil der nicht erfassten Rohrwärme am sinkenden Gesamtverbrauch steigt. Die Korrektur ist nach der VDI-Richtlinie auch nicht dafür gedacht, technische Mängel dauerhaft zu überdecken. Auf Dauer hilft nur, die Ursache zu beheben.</p>
+<p>Zwei Fehlerquellen sehen Abrechnungsprüfer immer wieder. Bei Nutzergruppen mit unterschiedlichen Erfassungssystemen, etwa Gewerbe mit Wärmemengenzähler und Wohnungen mit Heizkostenverteilern, ist eine <a href="https://www.verbraucherzentrale.de/sites/default/files/2019-11/marktwaechter-energie-fehler-in-heizkostenabrechnungen-august-2018.pdf" rel="nofollow noopener noreferrer" target="_blank">Vorerfassung mit Wärmemengenzählern Pflicht</a>. Eine pauschale Abzugsrechnung ist unzulässig, weil sonst die gesamten Verteilverluste nur einer Gruppe zugerechnet würden. Und wer nicht verbrauchsabhängig abrechnet, riskiert die Kürzung nach § 12 HeizkostenV: Der Nutzer darf seinen Anteil um 15 Prozent kürzen.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-20616/1796900612694_Im-Gebaude-Wie-die-Heizkostenverordnung-Rohrwarme-verteilt.jpeg" alt="Im Gebäude: Wie die Heizkostenverordnung Rohrwärme verteilt"></p>
+<h2 id="netzverluste-ermitteln-der-rechenweg-fur-betreiber" tabindex="-1">Netzverluste ermitteln: der Rechenweg für Betreiber</h2>
+<p>Die gesetzliche Formel ist einfach, die Praxis nicht. Den Wärmeverlust eines Netzes direkt zu messen, ist <a href="https://www.proklima-hannover.de/infothek/studien-projekte/verteilnetze/proKlima-Verteilnetze-Endbericht.pdf" rel="nofollow noopener noreferrer" target="_blank">in der Realität selten möglich</a>. Man ermittelt ihn als Bilanzdifferenz oder schätzt ihn aus Leitungslängen, Dämmstandard und Netztemperaturen ab. Für eine belastbare Zahl gehen Sie so vor:</p>
+<ol>
+<li>Einspeisung erfassen: Alle Einspeisepunkte gehören in die Bilanz, auch Spitzenlastkessel, Abwärmequellen und Speicherentladung. Fehlt ein Zähler an einer Einspeisestelle, wird die Bilanz zur Schätzung.</li>
+<li>Abgabe vollständig erfassen: Gemeint sind alle Kundenzähler plus der Eigenverbrauch des Versorgers, etwa für Betriebsgebäude oder Frostschutzheizungen. Ungezählte Eigenentnahmen erscheinen sonst als Verlust.</li>
+<li>Zeiträume angleichen: Kundenzähler werden oft zu unterschiedlichen Stichtagen abgelesen, Einspeisezähler dagegen kalenderjährlich. Ohne Abgrenzung auf denselben Zeitraum schwankt die Verlustquote von Jahr zu Jahr, ohne dass sich am Netz etwas geändert hat. Fernablesbare Zähler lösen das Problem weitgehend.</li>
+<li>Plausibilisieren: Die gemessene Differenz wird mit einer Rechnung aus Trassenlänge, Rohrdimension, Dämmserie und Temperaturen verglichen. Liegt die Bilanz deutlich über der Rechnung, deutet das auf Messfehler, nicht erfasste Abnehmer, durchfeuchtete Dämmung oder Leckagen hin. Für den letzten Fall lohnt ein Blick auf die <a href="https://planegy.de/blog/leckageortung-warmenetz-methoden" target="_blank" rel="noopener">Methoden der Leckageortung im Wärmenetz</a>.</li>
+<li>Veröffentlichen und einordnen: Pflicht ist die Angabe in MWh pro Jahr. Ergänzen Sie die Prozentquote und die Netzeinspeisung, damit Kunden und Kommune die Zahl einordnen können.</li>
+</ol>
+<p>Die Bilanz ist unser Ausgangspunkt, wenn wir für Stadtwerke ein Netz bewerten. Hier entscheidet sich auch, ob ein Netz wirklich Verluste hat oder ob nur die Messkette nicht stimmt.</p>
+<h2 id="was-verluste-kosten-ein-rechenbeispiel" tabindex="-1">Was Verluste kosten: ein Rechenbeispiel</h2>
+<p>Nehmen wir ein kommunales Nahwärmenetz mit 20.000 MWh Einspeisung pro Jahr und 25 km Trasse. Für das Beispiel setzen wir Wärmegestehungskosten von 90 € pro MWh an. Diesen Wert müssen Sie durch Ihre eigenen Erzeugungskosten ersetzen.</p>
+<table>
+<thead>
+<tr>
+<th>Verlustquote</th>
+<th>Verlust pro Jahr</th>
+<th>Verlust je km Trasse</th>
+<th>Kosten der verlorenen Wärme</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5 %</td>
+<td>1.000 MWh</td>
+<td>40 MWh/km</td>
+<td>90.000 €</td>
+</tr>
+<tr>
+<td>12,4 % (Median DUH)</td>
+<td>2.480 MWh</td>
+<td>99,2 MWh/km</td>
+<td>223.200 €</td>
+</tr>
+<tr>
+<td>25 %</td>
+<td>5.000 MWh</td>
+<td>200 MWh/km</td>
+<td>450.000 €</td>
+</tr>
+</tbody>
+</table>
+<p>Schon der Schritt vom Median auf 8 Prozent spart 880 MWh und damit rund 79.200 € im Jahr. Mit dem Umstieg auf erneuerbare Quellen wächst dieser Betrag noch. Solange die eingespeiste Wärme ein <a href="https://www.duh.de/fileadmin/user_upload/download/Pressemitteilungen/Energie/Fernw%C3%A4rme/220923_Hintergrundpapier_Netzverluste-W%C3%A4rmenetze_final.pdf" rel="nofollow noopener noreferrer" target="_blank">günstiges Nebenprodukt der Kohleverstromung</a> war, fielen die Verluste kaum ins Gewicht. Wärme aus Wärmepumpe, Biomasse oder Solarthermie kostet pro MWh mehr, und jede verlorene Megawattstunde verlangt zusätzliche Erzeugerleistung.</p>
+<p>Für Gebäudenetze sieht die Rechnung genauso aus, nur kleiner. Ein Gewerbe- oder Wohnkomplex mit 2.000 m² und Verteilverlusten wie im TH-Köln-Fall (16,5 kWh/m²a) verliert 33 MWh im Jahr. Das sind Kosten, die über die Heizkostenabrechnung bei Mietern oder Nutzern landen und bei Leerstand auf den Eigentümer zurückfallen.</p>
+<h2 id="verluste-senken-technik-planung-und-forderung" tabindex="-1">Verluste senken: Technik, Planung und Förderung</h2>
+<p>Die wirksamsten Hebel sind bekannt: Netztemperaturen absenken, Rücklauftemperaturen bei den Kunden in den Griff bekommen, schlecht gedämmte Abschnitte sanieren, überdimensionierte Leitungen beim Ausbau vermeiden und Netze verdichten. Welche Kombination sich rechnet, hängt vom Netz ab. Eine Absenkung der Vorlauftemperatur bringt wenig, wenn einzelne Großkunden hohe Temperaturen brauchen. Eine Teilsanierung lohnt sich nur, wenn die Bilanz zeigt, wo die Wärme tatsächlich verloren geht. Einen Überblick über die Maßnahmen gibt unser Beitrag zu den <a href="https://planegy.de/blog/warmenetz-verluste-reduzieren" target="_blank" rel="noopener">technischen Hebeln gegen Wärmenetzverluste</a>. Wer neu plant, legt die Verluste schon bei der <a href="https://planegy.de/blog/warmenetz-dimensionierung" target="_blank" rel="noopener">Dimensionierung des Wärmenetzes</a> fest.</p>
+<p>Für Kommunen gehört das Thema in die Wärmeplanung. Ob ein Gebiet als Wärmenetzgebiet ausgewiesen wird, hängt wesentlich von der Wärmebedarfsdichte ab, und die bestimmt die spätere Verlustquote mit. Ein Wärmeplan, der Netze in dünn besiedelten Lagen vorsieht, programmiert hohe Verluste und damit hohe Preise vor.</p>
+<p>Bei der Finanzierung hilft die Bundesförderung für effiziente Wärmenetze (BEW), die das BAFA vergibt. In Modul 2 (systemische Transformation oder Neubau) und Modul 3 (Einzelmaßnahmen im Bestand) gibt es 40 Prozent der förderfähigen Ausgaben, begrenzt auf die nachgewiesene Wirtschaftlichkeitslücke. Gefördert werden ausdrücklich auch Optimierungsmaßnahmen, Speicher, intelligente Messtechnik und Maßnahmen beim Endkunden. Machbarkeitsstudien und Planungsleistungen der Leistungsphasen 2 bis 4 fördert Modul 1 mit 50 Prozent, höchstens 2 Mio. € pro Antrag. Seit dem 1. April 2026 fördert die BEW <a href="https://www.kea-bw.de/foerderprogrammsuche/detail/bundesfoerderung-fuer-effiziente-waermenetze-bew" rel="nofollow noopener noreferrer" target="_blank">Transformationspläne nur noch für industrielle Prozesswärmenetze</a>, weil das Wärmeplanungsgesetz Netzbetreiber ohnehin verpflichtet, bis Ende 2026 Ausbau- und Dekarbonisierungsfahrpläne vorzulegen. Einzelmaßnahmen nach Modul 3 sind ohne Transformationsplan nicht förderfähig. Wer also Verluste senken und dafür Zuschüsse nutzen will, braucht einen Plan, der den BEW-Anforderungen genügt. Wie sich BEW mit anderen Programmen verbinden lässt, erklärt unser Beitrag <a href="https://planegy.de/blog/fordermittel-kombinieren" target="_blank" rel="noopener">Fördermittel richtig kombinieren</a>.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-20616/1796900654376_Verluste-senken-Technik-Planung-und-Forderung.jpeg" alt="Verluste senken: Technik, Planung und Förderung"></p>
+<h2 id="so-unterstutzt-planegy-netzbetreiber-und-kommunen" tabindex="-1">So unterstützt PLANEGY Netzbetreiber und Kommunen</h2>
+<p>Wir begleiten Wärmenetzprojekte von der Analyse bis zur Umsetzung: kommunale Wärmeplanung nach WPG, technologieoffene Konzepte für Nahwärmesysteme und Erzeugungsanlagen, Genehmigungsverfahren und den vollständigen Förderservice. Dazu gehört die Suche und Akquise von Mitteln aus BEW, KfW, BAFA und EU-Programmen. So haben wir Förderungen bis zu 1,2 Mio. € gesichert.</p>
+<p><img src="https://csuxjmfbwmkxiegfpljm.supabase.co/storage/v1/object/public/blog-images/organization-20616/1783501985791_planegy.jpg" alt="PLANEGY"></p>
+<p>Für Kommunen, die Netzgebiete in der Wärmeplanung bewerten, ist unsere <a href="https://planegy.de/kommunen" target="_blank" rel="noopener">kommunale Wärmeplanung nach WPG</a> der Einstieg. Stadtwerke und Unternehmen mit eigenem Netz finden alle Bausteine, von der Energieeffizienz bis zum ESG-Reporting, in unseren <a href="https://planegy.de/leistungen" target="_blank" rel="noopener">Leistungen</a>.</p>
+<h2 id="unsere-sicht-auf-netzverluste" tabindex="-1">Unsere Sicht auf Netzverluste</h2>
+<blockquote>
+<p>Wir arbeiten seit über 20 Jahren im Energiesektor, und die Debatte über Netzverluste hat sich in dieser Zeit grundlegend verschoben. Lange galt die Frage, wie man Verluste korrekt umlegt. Heute geht es darum, wie viel Verlust sich ein Netz noch leisten kann, wenn die Wärme aus erneuerbaren Quellen kommt und die Preise öffentlich verglichen werden.</p>
+<p>Deshalb beginnen wir jede Netzbewertung mit einer ehrlichen Bilanz und bewerten danach alle technischen Optionen neutral. Wir haben keine eigenen Produkte und keine Herstellerinteressen. Ob Temperaturabsenkung, Teilsanierung, Speicher, eine andere Erzeugerkombination oder eine Brückenlösung wie BioLPG, mit der sich bis zu 90 % CO₂ einsparen lassen: Empfohlen wird, was sich für dieses Netz rechnet und genehmigungsfähig ist.</p>
+<p>Der zweite Punkt ist die Förderung. Ein gutes Konzept ohne passenden Förderantrag bleibt oft in der Schublade. Wir planen beides zusammen, damit die Maßnahme, die Verluste senkt, auch finanzierbar wird. Für Kommunen gilt das schon in der Wärmeplanung: Wer Netzgebiete mit Blick auf die Wärmebedarfsdichte ausweist, erspart den künftigen Kunden hohe Preise.</p>
+<p><em>Alexios Donas</em></p>
+</blockquote>
+<h2 id="haufige-fragen" tabindex="-1">Häufige Fragen</h2>
+<h3 id="durfen-netzverluste-dem-fernwarmekunden-separat-berechnet-werden" tabindex="-1">Dürfen Netzverluste dem Fernwärmekunden separat berechnet werden?</h3>
+<p>Eine eigene Rechnungsposition für Netzverluste sieht die AVBFernwärmeV nicht vor. Die Verluste fließen über die Erzeugungskosten in den Arbeitspreis und in die Preisänderungsklausel ein. Der Versorger muss sie aber jährlich in MWh veröffentlichen, damit Kunden sie nachvollziehen können.</p>
+<h3 id="wie-hoch-sind-ubliche-netzverluste-in-warmenetzen" tabindex="-1">Wie hoch sind übliche Netzverluste in Wärmenetzen?</h3>
+<p>In einer Auswertung von 75 deutschen Wärmenetzen lag der Median bei 12,4 Prozent, die Werte reichten von 1 bis 42,8 Prozent. Über alle Netze zusammen gingen 16,6 Prozent der eingespeisten Wärme verloren. Kleine, dünn belegte Netze liegen meist über dem Median, dicht bebaute Innenstadtnetze darunter.</p>
+<h3 id="was-ist-der-unterschied-zu-netzverlusten-im-stromnetz" tabindex="-1">Was ist der Unterschied zu Netzverlusten im Stromnetz?</h3>
+<p>Im Stromnetz zahlen Kunden die Verluste über die Netzentgelte, die getrennt vom Energiepreis ausgewiesen werden. In der Fernwärme gibt es diese Trennung meist nicht: Erzeugung und Netz liegen in einer Hand, und die Verluste stecken im Wärmepreis. Deshalb hat der Gesetzgeber für Fernwärme die eigene Veröffentlichungspflicht eingeführt.</p>
+<h3 id="wann-muss-eine-heizkostenabrechnung-wegen-rohrwarme-korrigiert-werden" tabindex="-1">Wann muss eine Heizkostenabrechnung wegen Rohrwärme korrigiert werden?</h3>
+<p>Die Heizkostenverordnung erlaubt die Korrektur, wenn freiliegende Leitungen überwiegend ungedämmt sind und ein wesentlicher Teil des Verbrauchs nicht erfasst wird. Der BGH sieht diese Grenze bei mindestens 20 Prozent. Nach VDI 2077 Blatt 3.5 ist eine Anlage korrekturbedürftig, wenn die größte Mehrbelastung einer Abrechnungseinheit 10 Prozent erreicht. Für die konkrete Abrechnung sollte ein Fachmann für Heizkostenabrechnung oder ein Mietrechtsanwalt den Einzelfall prüfen.</p>
+<h3 id="werden-massnahmen-gegen-netzverluste-gefordert" tabindex="-1">Werden Maßnahmen gegen Netzverluste gefördert?</h3>
+<p>Ja. Die BEW fördert Transformation und Einzelmaßnahmen in Bestandsnetzen mit 40 Prozent der förderfähigen Ausgaben, darunter auch Optimierungsmaßnahmen, Speicher und intelligente Messtechnik. Voraussetzung für Einzelmaßnahmen ist ein Transformationsplan, der den Anforderungen des BAFA-Merkblatts entspricht.</p>
+<h2 id="quellen" tabindex="-1">Quellen</h2>
+<p><a href="https://www.duh.de/fileadmin/user_upload/download/Pressemitteilungen/Energie/Fernw%C3%A4rme/220923_Hintergrundpapier_Netzverluste-W%C3%A4rmenetze_final.pdf" rel="nofollow noopener noreferrer" target="_blank">Deutsche Umwelthilfe: Netzverluste in Wärmenetzen (Hintergrundpapier 2022)</a>
+§ 1a AVBFernwärmeV: Veröffentlichungspflichten
+§ 7 HeizkostenV: Verteilung der Kosten der Versorgung mit Wärme
+<a href="https://www.verbraucherzentrale-bremen.de/pressemitteilungen/von-der-quelle-bis-zum-haushalt-fernwaerme-im-fokus-104454" rel="nofollow noopener noreferrer" target="_blank">Verbraucherzentrale Bremen: Fernwärme im Fokus</a>
+<a href="https://www.vzbv.de/sites/default/files/2023-12/23-11-30%20Gutachten%20Preis%C3%A4nderungsklausel%20Fernw%C3%A4rme_final.pdf" rel="nofollow noopener noreferrer" target="_blank">vzbv: Gutachten zu Preisänderungsklauseln in der Fernwärme (2023)</a>
+<a href="https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/08/20260826-eckpunkte-waermenetzpaket.html" rel="nofollow noopener noreferrer" target="_blank">BMWE: Eckpunkte zum Wärmenetzpaket (August 2026)</a>
+<a href="https://www.vbvh.de/news/klappe-die-zweite-das-waermenetzpaket-und-der-neue-anlauf-zur-novellierung-der-avbfernwaermev/" rel="nofollow noopener noreferrer" target="_blank">von Bredow Valentin Herz: Wärmenetzpaket und Novellierung der AVBFernwärmeV</a>
+<a href="https://www.proklima-hannover.de/infothek/studien-projekte/verteilnetze/proKlima-Verteilnetze-Endbericht.pdf" rel="nofollow noopener noreferrer" target="_blank">proKlima Hannover: Projektbericht Verteilnetze</a>
+<a href="https://epb.bibl.th-koeln.de/frontdoor/deliver/index/docId/1644/file/Beckmann_Masterarbeit.pdf" rel="nofollow noopener noreferrer" target="_blank">TH Köln: Analyse und Reduktion von Verteilverlusten (Masterarbeit 2020)</a>
+<a href="https://www.vdi.de/fileadmin/pages/vdi_de/redakteure/richtlinien/inhaltsverzeichnisse/2654837.pdf" rel="nofollow noopener noreferrer" target="_blank">VDI 2077 Blatt 3.5: Rohrwärme (Inhaltsverzeichnis)</a>
+<a href="https://www.haufe.de/id/beitrag/heizkv-anwendung-der-verschiedenen-umlageschluessel-2-rohrwaermeabgabe-7-abs-1-satz-3-heizkv-HI14906623.html" rel="nofollow noopener noreferrer" target="_blank">Haufe: Rohrwärmeabgabe nach § 7 Abs. 1 Satz 3 HeizKV</a>
+<a href="https://www.verbraucherzentrale.de/sites/default/files/2019-11/marktwaechter-energie-fehler-in-heizkostenabrechnungen-august-2018.pdf" rel="nofollow noopener noreferrer" target="_blank">Verbraucherzentrale: Fehler in Heizkostenabrechnungen (2018)</a>
+BAFA: Bundesförderung für effiziente Wärmenetze, Fördergegenstand
+<a href="https://www.kea-bw.de/foerderprogrammsuche/detail/bundesfoerderung-fuer-effiziente-waermenetze-bew" rel="nofollow noopener noreferrer" target="_blank">KEA-BW: Bundesförderung für effiziente Wärmenetze (BEW)</a></p>
+<h2 id="empfehlungen" tabindex="-1">Empfehlungen</h2>
+<ul>
+<li><a href="https://planegy.de/blog/warmenetz-verluste-reduzieren" target="_blank" rel="noopener">Wärmenetz Verluste reduzieren: Die wirksamsten technischen Hebel</a></li>
+<li><a href="https://planegy.de/blog/leckageortung-warmenetz-methoden" target="_blank" rel="noopener">Leckageortung im Wärmenetz: Methoden, Ablauf und Grenzen</a></li>
+<li><a href="https://planegy.de/blog/nahwaermenetze-planung-wirtschaftlichkeit" target="_blank" rel="noopener">Nahwärmenetze: Planung und Wirtschaftlichkeit</a></li>
+<li><a href="https://planegy.de/blog/nahwarmenetz-kosten" target="_blank" rel="noopener">Nahwärmenetz Kosten: Investitionen, Förderung und Wirtschaftlichkeit</a></li>
+</ul>
+    </div>
+    <div class="cta-banner">
+      <h3>Sie haben ein Energieprojekt?</h3>
+      <p>Beschreiben Sie uns kurz Ihre Ausgangssituation. Wir prüfen gemeinsam, ob und wie PLANEGY unterstützen kann.</p>
+      <a href="/kontakt">Projekt besprechen →</a>
+    </div>
+  </article>
+  <aside class="sidebar">
+    <div class="sidebar-card author-card">
+      <div class="author-avatar"><img src="alexios-donas.jpg" alt="Alexios Donas" style="width:100%;height:100%;border-radius:50%;object-fit:cover"></div>
+      <div class="author-name">Alexios Donas</div>
+      <div class="author-role">Energieberater & Gründer PLANEGY<br/>Zertifizierter Kommunaler Wärmemanager & European Energy Manager (EUREM)</div>
+      <a href="/kontakt" class="author-cta">Projekt besprechen</a>
+    </div>
+    <div class="sidebar-card">
+      <h3>📌 Leistungen</h3>
+      <a href="/leistungen" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Alle Leistungen</a>
+      <a href="/kommunen" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Für Kommunen</a>
+      <a href="/stadtwerke" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Für Stadtwerke</a>
+      <a href="/industrie" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Für Industrie &amp; Gewerbe</a>
+    </div>
+    <div class="sidebar-card">
+      <h3>📚 Mehr entdecken</h3>
+      <p style="font-size:.82rem;color:var(--slate);line-height:1.6">Weitere Fachartikel zu Energie, Wärmeplanung und Nachhaltigkeit im PLANEGY Blog.</p>
+      <a href="/blog" style="display:block;margin-top:.8rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Alle Artikel</a>
+    </div>
+  </aside>
+</div>
+
+<footer>
+  <p>
+    <a href="/">Startseite</a>
+    <a href="/leistungen">Leistungen</a>
+    <a href="/projekte">Projekte</a>
+    <a href="/blog">Blog</a>
+    <a href="/impressum">Impressum</a>
+    <a href="/datenschutz">Datenschutz</a>
+    <a href="#cookie-einstellungen" data-consent-settings>Cookie-Einstellungen</a>
+  </p>
+  <p style="margin-top:.8rem">© 2026 PLANEGY – Alexios Donas · Waiblingen</p>
+</footer>
+
+</body>
+</html>
