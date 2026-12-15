@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wasserqualität im Wärmenetz: Grenzwerte, Aufbereitung, Betrieb – PLANEGY</title>
+  <meta name="description" content="Welche Werte das Kreislaufwasser im Wärmenetz einhalten muss, wie Sie salzarm oder salzhaltig fahren und warum die Weichen dafür schon bei der Planung fallen." />
+  <meta name="author" content="Alexios Donas, PLANEGY" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Wasserqualität im Wärmenetz: Grenzwerte, Aufbereitung, Betrieb" />
+  <meta property="og:description" content="Welche Werte das Kreislaufwasser im Wärmenetz einhalten muss, wie Sie salzarm oder salzhaltig fahren und warum die Weichen dafür schon bei der Planung fallen." />
+  <meta property="og:image" content="https://planegy.de/assets/og-planegy.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="PLANEGY, Ingenieurbüro für Energieplanung" />
+  <meta property="og:url" content="https://planegy.de/blog/wasserqualitat-warmenetz" />
+  <meta property="og:site_name" content="PLANEGY" />
+  <meta property="og:locale" content="de_DE" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://planegy.de/assets/og-planegy.png" />
+  <link rel="canonical" href="https://planegy.de/blog/wasserqualitat-warmenetz" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "mainEntityOfPage": { "@type": "WebPage", "@id": "https://planegy.de/blog/wasserqualitat-warmenetz" },
+    "headline": "Wasserqualität im Wärmenetz: Grenzwerte, Aufbereitung, Betrieb",
+    "author": { "@type": "Person", "name": "Alexios Donas" },
+    "publisher": { "@type": "Organization", "name": "PLANEGY", "url": "https://planegy.de" },
+    "datePublished": "2026-12-15",
+    "dateModified": "2026-12-15",
+    "description": "Welche Werte das Kreislaufwasser im Wärmenetz einhalten muss, wie Sie salzarm oder salzhaltig fahren und warum die Weichen dafür schon bei der Planung fallen."
+  }
+  </script>
+  <script src="/assets/consent.js" defer></script>
+  <link rel="stylesheet" href="/assets/fonts.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%231a7fd4'/><text y='.9em' font-size='75' x='12'>⚡</text></svg>" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --blue:#1a7fd4; --blue-l:#3b9ae1; --blue-d:#1565b0; --navy:#0d2b5e; --slate:#64748b; --border:#e2e8f0; --off:#f8fafc; }
+    html { scroll-behavior: smooth; }
+    body { font-family:'Inter',sans-serif; color:var(--navy); background:#fff; -webkit-font-smoothing:antialiased; }
+    nav { background:var(--navy); padding:0 5%; display:flex; align-items:center; justify-content:space-between; height:70px; position:sticky; top:0; z-index:100; }
+    .nav-logo { font-family:'DM Sans',sans-serif; font-size:1.4rem; font-weight:800; color:#fff; text-decoration:none; letter-spacing:-.5px; }
+    .nav-logo span { color:var(--blue-l); }
+    .nav-back { font-size:.85rem; color:rgba(255,255,255,.6); text-decoration:none; display:flex; align-items:center; gap:.4rem; transition:color .2s; }
+    .nav-back:hover { color:#fff; }
+    .article-hero { background:linear-gradient(135deg,#0d2b5e,#1a7fd4); padding:70px 5% 60px; position:relative; overflow:hidden; }
+    .article-hero::before { content:"🌡️"; position:absolute; right:8%; top:50%; transform:translateY(-50%); font-size:14rem; opacity:.07; line-height:1; pointer-events:none; }
+    .hero-inner { max-width:860px; margin:0 auto; position:relative; z-index:1; }
+    .breadcrumb { display:flex; align-items:center; gap:.5rem; margin-bottom:1.5rem; font-size:.8rem; }
+    .breadcrumb a { color:rgba(255,255,255,.5); text-decoration:none; }
+    .breadcrumb a:hover { color:rgba(255,255,255,.9); }
+    .breadcrumb span { color:rgba(255,255,255,.3); }
+    .article-cat { display:inline-block; background:#1a7fd4; color:#fff; font-size:.72rem; font-weight:700; padding:.3rem .8rem; border-radius:4px; text-transform:uppercase; letter-spacing:.06em; margin-bottom:1rem; }
+    .article-hero h1 { font-family:'DM Sans',sans-serif; font-size:clamp(1.6rem,3.5vw,2.4rem); font-weight:800; color:#fff; line-height:1.15; letter-spacing:-.02em; margin-bottom:1rem; }
+    .article-meta { display:flex; align-items:center; gap:1.5rem; flex-wrap:wrap; }
+    .article-meta span { font-size:.82rem; color:rgba(255,255,255,.55); }
+    .article-meta strong { color:rgba(255,255,255,.8); }
+    .article-layout { max-width:1100px; margin:0 auto; padding:60px 5% 80px; display:grid; grid-template-columns:1fr 280px; gap:4rem; align-items:start; }
+    .article-body { min-width:0; }
+    .prose h2 { font-family:'DM Sans',sans-serif; font-size:1.4rem; font-weight:800; color:var(--navy); margin:2.5rem 0 .8rem; padding-bottom:.5rem; border-bottom:2px solid var(--blue); display:inline-block; }
+    .prose h3 { font-size:1.05rem; font-weight:700; color:var(--navy); margin:1.5rem 0 .5rem; }
+    .prose p { font-size:.97rem; color:#374151; line-height:1.85; margin-bottom:1rem; }
+    .prose ul,.prose ol { padding-left:1.5rem; margin-bottom:1rem; }
+    .prose li { font-size:.95rem; color:#374151; line-height:1.75; margin-bottom:.4rem; }
+    .prose strong { color:var(--navy); font-weight:700; }
+    .prose a { color:var(--blue); text-decoration:none; }
+    .prose a:hover { text-decoration:underline; }
+    .prose table { width:100%; border-collapse:collapse; margin:1.5rem 0; font-size:.88rem; }
+    .prose th { background:var(--navy); color:#fff; padding:.75rem 1rem; text-align:left; font-weight:600; }
+    .prose td { padding:.65rem 1rem; border-bottom:1px solid var(--border); color:#374151; }
+    .prose tr:nth-child(even) td { background:var(--off); }
+    .sidebar { position:sticky; top:90px; }
+    .sidebar-card { background:var(--off); border:1px solid var(--border); border-radius:14px; padding:1.5rem; margin-bottom:1.2rem; }
+    .sidebar-card h3 { font-family:'DM Sans',sans-serif; font-size:.95rem; font-weight:800; color:var(--navy); margin-bottom:1rem; }
+    .author-card { text-align:center; }
+    .author-avatar { width:70px; height:70px; border-radius:50%; background:linear-gradient(135deg,var(--navy),var(--blue)); display:flex; align-items:center; justify-content:center; font-size:2rem; margin:0 auto 1rem; }
+    .author-name { font-weight:700; font-size:.92rem; color:var(--navy); }
+    .author-role { font-size:.78rem; color:var(--slate); margin-top:.2rem; }
+    .author-cta { display:block; margin-top:1rem; background:var(--blue); color:#fff; text-decoration:none; padding:.6rem; border-radius:8px; font-size:.82rem; font-weight:700; text-align:center; transition:background .2s; }
+    .author-cta:hover { background:var(--blue-d); }
+    .cta-banner { background:linear-gradient(135deg,var(--navy),#1a4a8a); border-radius:16px; padding:2.5rem; margin-top:3rem; text-align:center; }
+    .cta-banner h3 { font-family:'DM Sans',sans-serif; font-size:1.2rem; font-weight:800; color:#fff; margin-bottom:.5rem; }
+    .cta-banner p { color:rgba(255,255,255,.6); font-size:.88rem; margin-bottom:1.2rem; }
+    .cta-banner a { background:var(--blue); color:#fff; text-decoration:none; padding:.75rem 1.5rem; border-radius:10px; font-weight:700; font-size:.9rem; display:inline-block; transition:background .2s; }
+    .cta-banner a:hover { background:var(--blue-d); }
+    footer { background:var(--navy); padding:30px 5%; text-align:center; }
+    footer p { font-size:.82rem; color:rgba(255,255,255,.4); }
+    footer a { color:rgba(255,255,255,.5); text-decoration:none; margin:0 .7rem; }
+    footer a:hover { color:var(--blue-l); }
+    @media(max-width:900px) { .article-layout { grid-template-columns:1fr; } .sidebar { position:static; } }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="/" class="nav-logo">PLAN<span>EGY</span></a>
+  <a href="/blog" class="nav-back">← Zurück zum Blog</a>
+</nav>
+
+<div class="article-hero">
+  <div class="hero-inner">
+    <div class="breadcrumb">
+      <a href="/">Startseite</a>
+      <span>/</span>
+      <a href="/blog">Blog</a>
+      <span>/</span>
+      <span style="color:rgba(255,255,255,.7)">Wasserqualität im Wärmenetz: Grenzwerte, Aufbereitung, Betrieb</span>
+    </div>
+    <div class="article-cat">Wärmeplanung</div>
+    <h1>Wasserqualität im Wärmenetz: Grenzwerte, Aufbereitung, Betrieb</h1>
+    <div class="article-meta">
+      <span>📅 <strong>Dezember 2026</strong></span>
+      <span>⏱ <strong>14 Min. Lesezeit</strong></span>
+      <span>👤 <strong>Alexios Donas</strong>, PLANEGY</span>
+    </div>
+  </div>
+</div>
+
+<div class="article-layout">
+  <article class="article-body">
+    <div class="prose">
+      
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-20616/1797179458578_Wasseraufbereitungsanlage-in-einem-deutschen-Warmenetz.jpeg" alt="Wasseraufbereitungsanlage in einem deutschen Wärmenetz"></p>
+<p>Das Wasser in einem Wärmenetz muss nahezu frei von Härtebildnern sein, darf fast keinen Sauerstoff enthalten und braucht einen leicht alkalischen pH-Wert. In deutschen Fernwärmenetzen gilt dafür das AGFW-Arbeitsblatt FW 510, das je nach Betriebsweise klare Richtwerte für Leitfähigkeit, pH-Wert, Sauerstoff und Härte setzt. Ob ein Netz diese Werte über Jahrzehnte hält, entscheidet sich aber selten im laufenden Betrieb. Es entscheidet sich bei der Planung: bei der Wahl der Fahrweise, der Werkstoffe, der Druckhaltung, der Entgasung und der Nachspeisung. Deshalb gehört die Wasserchemie in jedes Netzkonzept, das wir bei PLANEGY technologieoffen entwickeln, von der kommunalen Wärmeplanung bis zur Anlagenkonzeption für ein Nahwärmesystem.</p>
+<div data-blg-cta="after_tldr" data-blg-cta-layout="split" style="margin:28px 0;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;box-sizing:border-box;"><div style="border-radius:26px;padding:min(22px,3.2vw);background:radial-gradient(circle at 100% 0%,#d6e8f7 0 150px,rgba(255,255,255,0) 151px),radial-gradient(circle at 0% 100%,#d6e8f7 0 130px,rgba(255,255,255,0) 131px),linear-gradient(180deg,#e4f0fa 0%,#f1f7fc 100%);"><div style="background:#ffffff;border-radius:18px;box-shadow:0 12px 34px rgba(0,0,0,0.13);overflow:hidden;"><div style="display:flex;flex-wrap:wrap;"><div style="flex:1 0 36%;min-width:220px;box-sizing:border-box;padding:30px 76px 30px 26px;color:#ffffff;background:linear-gradient(104deg,#0c3c65 0%,#07233a 82%,rgba(0,0,0,0) 82.15%);"><div style="margin:0 0 14px;"><span style="display:inline-block;max-width:100%;box-sizing:border-box;border-radius:999px;padding:6px 13px;font-size:12px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;line-height:1.3;background:#ffffff;color:#0f4b7e;">PLANEGY</span></div><div style="font-size:12px;opacity:0.75;">planegy.de</div></div><div style="flex:999 1 300px;min-width:0;padding:30px 28px;"><div style="font-size:23px;font-weight:800;line-height:1.2;letter-spacing:-0.01em;color:#1f2937;margin:0;">Wärmenetze zuverlässig planen</div><div style="font-size:15px;line-height:1.55;color:#64748b;margin:0 0 22px;">PLANEGY entwickelt technologieoffene Energielösungen für Kommunen und Unternehmen, von der Wärmeplanung bis zur Anlagenkonzeption.</div><a href="https://planegy.de/leistungen" style="display:inline-flex;align-items:center;gap:9px;border-radius:10px;font-weight:700;font-size:15px;text-decoration:none;padding:13px 22px 13px 26px;background:#1A7FD4;color:#ffffff;">Kommunale Wärmeplanung<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="display:block;flex:0 0 auto;"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></div></div></div></div></div>
+<h2 id="kurz-gesagt" tabindex="-1">Kurz gesagt</h2>
+<ul>
+<li>Maßgeblich für Fernwärme- und Industrienetze ist das AGFW-Arbeitsblatt FW 510, aktuell in der Ausgabe von Juli 2022. Hausinterne Heizanlagen folgen der VDI 2035.</li>
+<li>Die Härte im Kreislaufwasser soll in jeder Betriebsweise unter 0,02 mmol/l liegen, der pH-Wert bei 9,0 bis 10,5, der Sauerstoff je nach Fahrweise unter 0,1 bis 0,02 mg/l.</li>
+<li>Salzarm (unter 100 µS/cm) oder salzhaltig: Diese Entscheidung prägt Aufbereitung, Überwachung und Werkstoffwahl für die gesamte Lebensdauer des Netzes.</li>
+<li>Schlechte Wasserqualität kostet Leistung (Kesselstein), verursacht Wanddurchbrüche (Korrosion) und legt Pumpen, Ventile und Wärmetauscher lahm (Schlamm, Magnetit).</li>
+<li>Kalte Nahwärmenetze mit Glykol-Wasser-Gemisch fallen zusätzlich unter die AwSV, die Verordnung für Anlagen mit wassergefährdenden Stoffen.</li>
+</ul>
+<h2 id="inhaltsverzeichnis" tabindex="-1">Inhaltsverzeichnis</h2>
+<ul>
+<li><a href="#welche-regeln-fur-das-netzwasser-gelten">Welche Regeln für das Netzwasser gelten</a></li>
+<li><a href="#die-richtwerte-im-uberblick">Die Richtwerte im Überblick</a></li>
+<li><a href="#salzarm-oder-salzhaltig-die-entscheidung-fallt-bei-der-planung">Salzarm oder salzhaltig: Die Entscheidung fällt bei der Planung</a></li>
+<li><a href="#was-schlechte-wasserqualitat-im-netz-anrichtet">Was schlechte Wasserqualität im Netz anrichtet</a></li>
+<li><a href="#aufbereitung-und-uberwachung-im-betrieb">Aufbereitung und Überwachung im Betrieb</a></li>
+<li><a href="#kalte-nahwarme-und-niedertemperaturnetze">Kalte Nahwärme und Niedertemperaturnetze</a></li>
+<li><a href="#wasserqualitat-als-teil-von-warmeplanung-und-netzkonzept">Wasserqualität als Teil von Wärmeplanung und Netzkonzept</a></li>
+<li><a href="#netzkonzept-genehmigung-und-forderung-aus-einer-hand">Netzkonzept, Genehmigung und Förderung aus einer Hand</a></li>
+<li><a href="#unsere-sicht-wasserchemie-gehort-an-den-planungstisch">Unsere Sicht: Wasserchemie gehört an den Planungstisch</a></li>
+<li><a href="#haufige-fragen">Häufige Fragen</a></li>
+<li><a href="#quellen">Quellen</a></li>
+</ul>
+<h2 id="welche-regeln-fur-das-netzwasser-gelten" tabindex="-1">Welche Regeln für das Netzwasser gelten</h2>
+<p>Eine gesetzliche Grenzwertliste für Heizwasser in Wärmenetzen gibt es in Deutschland nicht. Den Stand der Technik setzt das <a href="https://www.agfw.de/technik-sicherheit/erzeugung-sektorkopplung-speicher/wasseraufbereitung-und-analytik/fw-510" rel="nofollow noopener noreferrer" target="_blank">Arbeitsblatt AGFW FW 510</a>. Der AGFW ist der Fachverband der Fernwärmewirtschaft, und sein Arbeitsblatt benennt die Anforderungen an das Kreislaufwasser, also das Wasser, das im Netz zwischen Erzeugung und Abnehmern zirkuliert. Es gilt für industrielle Wärmeversorgung und Fernwärme mit Heißwasseranlagen über 100 °C Vorlauftemperatur und ebenso für Warmwasseranlagen bis 100 °C, die direkt mit einem Fernwärmenetz verbunden sind.</p>
+<p>Wer sich auf die europäischen Kesselnormen DIN EN 12952 und DIN EN 12953 beruft, greift zu kurz. Diese Normen stellen <a href="https://www.agfw.de/technik-normung/wasseraufbereitung" rel="nofollow noopener noreferrer" target="_blank">teilweise niedrigere Anforderungen</a> an die Wasserqualität, weil sie vor allem die Sicherheit regeln und nicht den wirtschaftlichen Betrieb. Das entbindet den Betreiber nicht von den nationalen Anforderungen der FW 510.</p>
+<p>Innerhalb eines Gebäudes, also hinter der Übergabestation, greift die <a href="https://www.vdi.de/fileadmin/pages/vdi_de/redakteure/richtlinien/inhaltsverzeichnisse/3238576.pdf" rel="nofollow noopener noreferrer" target="_blank">VDI 2035</a>. Sie gilt für Warmwasser-Heizungsanlagen mit Vorlauf bis 100 °C und wurde im März 2021 neu gefasst, wobei die früheren Blätter zu Steinbildung und Korrosion zusammengeführt wurden.</p>
+<p>Die dritte Ebene sind die Technischen Anschlussbedingungen (TAB) des jeweiligen Netzbetreibers. Sie übersetzen die Regelwerke in konkrete Werte für das eigene Netz und sind Vertragsbestandteil für jeden, der anschließt. Für Kommunen und Stadtwerke, die ein neues Netz aufbauen, heißt das: Sie schreiben diese TAB selbst und legen damit fest, welche Wasserqualität ihre Kunden auf der Hausseite liefern müssen.</p>
+<p>Die Ausgabe der FW 510 von Juli 2022 hat gegenüber 2013 <a href="https://www.agfw-shop.de/fw-510c-anforderungen-an-das-kreislaufwasser-von-industrie-und-fernwarmeheizanlagen-sowie-hinweise-fur-deren-betrieb-druckfassung.html" rel="nofollow noopener noreferrer" target="_blank">einiges verschärft und präzisiert</a>: Aluminium darf nicht in direkten Kontakt mit dem Kreislaufwasser kommen, die Filtration umfasst jetzt ausdrücklich die Entfernung von Magnetit, der Fremdwassereinbruch hat ein eigenes Kapitel, und die früheren Ausnahmen für direkt oder indirekt beheizte Anlagen sind gestrichen. Neu ist auch, dass Probenahme, Messung und Dosierung durch fachkundiges Personal erfolgen müssen, und das Kreislaufwasser wird eindeutig als Gemisch nach der AwSV eingeordnet. Wer ein Netz noch nach einem älteren Betriebskonzept fährt, sollte es gegen diese Fassung prüfen.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-20616/1797179539963_Welche-Regeln-fur-das-Netzwasser-gelten.jpeg" alt="Welche Regeln für das Netzwasser gelten"></p>
+<h2 id="die-richtwerte-im-uberblick" tabindex="-1">Die Richtwerte im Überblick</h2>
+<p>Die FW 510 unterscheidet zwei Fahrweisen: salzarm mit einer Leitfähigkeit <a href="https://www.agfw.de/technik-normung/wasseraufbereitung" rel="nofollow noopener noreferrer" target="_blank">unter 100 µS/cm</a> und salzhaltig darüber. Die Leitfähigkeit misst, wie viele gelöste Salze im Wasser sind; je weniger, desto schlechter leitet das Wasser Strom und desto weniger Angriffsfläche bietet es für Korrosion. Die folgende Tabelle fasst die <a href="http://www.seegen.at/uploads/media/Anforderungen_Kreislaufwasserwasser_AGFW_510.pdf" rel="nofollow noopener noreferrer" target="_blank">Richtwerte aus der FW-510-Tabelle</a> zusammen und stellt ihnen ein reales Netz und die VDI 2035 gegenüber.</p>
+<table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>FW 510 salzarm</th>
+<th>FW 510 salzhaltig</th>
+<th>Berliner Fernwärmenetz (TAB 2025)</th>
+<th>VDI 2035 (Gebäude)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Leitfähigkeit bei 25 °C</td>
+<td>10–30 µS/cm</td>
+<td>&gt;30–100 bzw. &gt;100–1.500 µS/cm</td>
+<td>35–50 µS/cm</td>
+<td>&gt;10–100 bzw. &gt;100–1.500 µS/cm</td>
+</tr>
+<tr>
+<td>pH-Wert bei 25 °C</td>
+<td>9,0–10,0</td>
+<td>9,0–10,5</td>
+<td>9,0–10,5</td>
+<td>8,2–10,0 (mit Aluminium 8,2–9,0)</td>
+</tr>
+<tr>
+<td>Sauerstoff</td>
+<td>&lt;0,1 mg/l</td>
+<td>&lt;0,05 bzw. &lt;0,02 mg/l</td>
+<td>&lt;0,02 mg/l</td>
+<td>kein fester Grenzwert mehr</td>
+</tr>
+<tr>
+<td>Härte (Erdalkalien)</td>
+<td>&lt;0,02 mmol/l</td>
+<td>&lt;0,02 mmol/l</td>
+<td>&lt;0,02 mmol/l (&lt;0,1 °dH)</td>
+<td>Vollenthärtung bis 0,3 °dH</td>
+</tr>
+<tr>
+<td>Aussehen</td>
+<td>klar, frei von Schwebstoffen</td>
+<td>klar, frei von Schwebstoffen</td>
+<td>–</td>
+<td>–</td>
+</tr>
+</tbody>
+</table>
+<p>Die Berliner Werte stammen aus den <a href="https://www.bew.berlin/binaries/content/assets/website/warme/fernwarme/technische-anschlussbedingungen-anschluss.pdf" rel="nofollow noopener noreferrer" target="_blank">Technischen Anschlussbedingungen der Berliner Energie und Wärme</a>, Ausgabe Januar 2025, die ausdrücklich auf die FW 510 verweisen. Andere Betreiber setzen andere Schwerpunkte: Die <a href="https://www.stadtwerke-norderstedt.de/fileadmin/user_upload/Dokumente/Fernwaerme/TAB_Heizwasser.pdf" rel="nofollow noopener noreferrer" target="_blank">Stadtwerke Norderstedt</a> fahren salzhaltig mit einer Leitfähigkeit unter 500 µS/cm, einer Resthärte um 0,05 °dH, praktisch nicht nachweisbarem Restsauerstoff und Natriumsulfit unter 7 mg/l als Sauerstoffbindemittel. Beide Netze sind FW-510-konform, aber sie verlangen völlig unterschiedliche Aufbereitung und Überwachung.</p>
+<p>Zur Einordnung der Härtewerte: 0,02 mmol/l entsprechen etwa 0,1 °dH. Leitungswasser in Deutschland liegt je nach Region oft beim Fünfzig- bis Hundertfachen davon. Netzwasser ist deshalb immer aufbereitetes Wasser, nie Wasser aus dem Hahn.</p>
+<h2 id="salzarm-oder-salzhaltig-die-entscheidung-fallt-bei-der-planung" tabindex="-1">Salzarm oder salzhaltig: Die Entscheidung fällt bei der Planung</h2>
+<p>Die Fahrweise ist die wichtigste wasserchemische Entscheidung für ein Netz, und sie ist im Nachhinein teuer zu ändern. Salzarmes Wasser ist weniger korrosiv, hat aber kaum Pufferwirkung: Kleine Einträge von Kohlendioxid oder Fremdwasser verschieben den pH-Wert schneller, weshalb die FW 2022 genau diese <a href="https://www.agfw-shop.de/fw-510c-anforderungen-an-das-kreislaufwasser-von-industrie-und-fernwarmeheizanlagen-sowie-hinweise-fur-deren-betrieb-druckfassung.html" rel="nofollow noopener noreferrer" target="_blank">fehlende Pufferwirkung</a> ausführlicher erklärt. Das Nachspeisewasser muss dafür vollentsalzt werden, eine einfache Enthärtung reicht nicht, weil sie Calcium und Magnesium nur gegen Natrium tauscht und die Leitfähigkeit kaum senkt. Salzhaltiges Wasser ist in der Aufbereitung günstiger, verlangt aber strengere Sauerstoffwerte und meist eine Konditionierung mit Chemikalien.</p>
+<p>Mit der Fahrweise hängen weitere Planungsfragen zusammen, die oft getrennt behandelt werden und dann nicht zusammenpassen:</p>
+<ul>
+<li>Werkstoffe: Aluminium ist im Kreislaufwasser nach FW 510 tabu; bei Messing besteht <a href="http://www.seegen.at/uploads/media/Anforderungen_Kreislaufwasserwasser_AGFW_510.pdf" rel="nofollow noopener noreferrer" target="_blank">ab pH 9 und hoher Strömungsgeschwindigkeit</a> die Gefahr von Erosionskorrosion, während Eisenwerkstoffe bei etwa pH 9,3 am besten geschützt sind.</li>
+<li>Druckhaltung: Fällt der Druck an Hochpunkten unter den Atmosphärendruck, zieht das Netz Luft und damit Sauerstoff. Wie Sie die <a href="https://planegy.de/blog/druckhaltung-fernwarme" target="_blank" rel="noopener">Druckhaltung in der Fernwärme</a> auslegen, entscheidet direkt über den Sauerstoffgehalt.</li>
+<li>Entgasung: Kreislauf-, Füll- und Ergänzungswasser sollen <a href="https://www.agfw.de/technik-sicherheit/erzeugung-sektorkopplung-speicher/wasseraufbereitung-und-analytik/fw-510" rel="nofollow noopener noreferrer" target="_blank">frei von Sauerstoff, Stickstoff und Kohlendioxid</a> sein; Gase aus Fremdwassereinbruch oder Wasserstoff werden per Teilstromentgasung laufend entfernt.</li>
+<li>Wasserinhalt und Nachspeisemenge: Sie ergeben sich aus der Netzauslegung und bestimmen, wie groß die Aufbereitungsanlage werden muss. Die Grundlagen dazu stehen in unserem Beitrag zur <a href="https://planegy.de/blog/warmenetz-dimensionierung" target="_blank" rel="noopener">Dimensionierung von Wärmenetzen</a>.</li>
+</ul>
+<p>Wer den Wärmeerzeuger nach Preis, die Rohre nach Lieferzeit und die Wasseraufbereitung zuletzt auswählt, bekommt ein Netz, dessen Komponenten gegeneinander arbeiten. Ein kupfergelöteter Plattenwärmetauscher in einer Übergabestation verträgt zum Beispiel nicht jeden pH-Bereich, den das Netz gern fahren würde. Die Werkstoffliste, die Herstellerfreigaben und das Betriebskonzept müssen deshalb in einem Dokument zusammenlaufen, bevor die Ausschreibung rausgeht.</p>
+<h2 id="was-schlechte-wasserqualitat-im-netz-anrichtet" tabindex="-1">Was schlechte Wasserqualität im Netz anrichtet</h2>
+<p>Die FW 510 beschreibt die Folgen <a href="http://www.seegen.at/uploads/media/Anforderungen_Kreislaufwasserwasser_AGFW_510.pdf" rel="nofollow noopener noreferrer" target="_blank">ungewöhnlich deutlich</a>. Sauerstoff in salzhaltigem Wasser greift unlegierte und niedriglegierte Stähle an, und das endet in Wanddurchbrüchen an Wärmeerzeugern, Rohrleitungen und Heizkörpern. Die Korrosionsprodukte richten dann den zweiten Schaden an: Sie setzen Siebe, Filter und Messeinrichtungen zu. Härtebildner wie Calcium und Magnesium fallen bei hohen Temperaturen als Kesselstein aus. Diese Beläge isolieren, der Wärmeübergang sinkt, die Leistung fällt, und im ungünstigen Fall überhitzt der Wärmeerzeuger örtlich, bis Risse entstehen. Schlamm, Magnetit und Korrosionsprodukte beeinträchtigen Pumpen, Ventile, Wärmetauscher, Messstrecken und Regelarmaturen.</p>
+<p>Ein Rechenbeispiel zeigt, wie schnell das geht. Nehmen wir ein kommunales Nahwärmenetz mit 300 m³ Wasserinhalt, salzarm gefahren mit 20 µS/cm. Nach einer Reparatur wird in Eile mit 10 m³ unbehandeltem Leitungswasser nachgefüllt, angenommen mit 2,5 mmol/l Härte (rund 14 °dH) und 500 µS/cm. Die Härte im Netz steigt dadurch auf etwa 0,08 mmol/l, das Vierfache des Richtwerts. Mit dem Nachspeisewasser kommen rund 25 mol Härtebildner ins Netz, umgerechnet etwa 2,5 kg Kalk, der sich bevorzugt an den heißesten Flächen absetzt: im Wärmeerzeuger. Die Leitfähigkeit klettert auf rund 35 µS/cm, das Netz hat das salzarme Band von 10 bis 30 µS/cm verlassen. Ein einziger Nachfüllvorgang, und der Betreiber hat ein Netz in einer Fahrweise, für die es nicht konditioniert ist.</p>
+<p>Deshalb ist hoher Nachspeisebedarf immer ein Alarmzeichen. Er bedeutet, dass irgendwo Wasser verloren geht, und jedes Leck bringt frisches, sauerstoffreiches Wasser ins System. Wer die Ursache sucht, findet in unserem Beitrag zur <a href="https://planegy.de/blog/leckageortung-warmenetz-methoden" target="_blank" rel="noopener">Leckageortung im Wärmenetz</a> die gängigen Methoden. Umgekehrt gilt: Fremdwasser kann auch von außen eindringen, etwa über einen undichten Wärmetauscher in einer Kundenanlage. Darum hat die FW 510 dem Fremdwassereinbruch seit 2022 ein eigenes Kapitel gewidmet.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-20616/1797179499104_Was-schlechte-Wasserqualitat-im-Netz-anrichtet.jpeg" alt="Was schlechte Wasserqualität im Netz anrichtet"></p>
+<h2 id="aufbereitung-und-uberwachung-im-betrieb" tabindex="-1">Aufbereitung und Überwachung im Betrieb</h2>
+<p>Im laufenden Betrieb geht es darum, die einmal erreichte Qualität zu halten. Die Schritte bauen aufeinander auf.</p>
+<h3 id="erstbefullung-mit-aufbereitetem-wasser" tabindex="-1">1. Erstbefüllung mit aufbereitetem Wasser</h3>
+<p>Das Netz wird mit Wasser gefüllt, das bereits die Zielwerte erfüllt: enthärtet oder vollentsalzt je nach Fahrweise, filtriert und entgast. Wer erst mit Leitungswasser füllt und später aufbereiten will, bringt Härte und Sauerstoff ins System, die er dann mühsam wieder herausholen muss. Vor der Befüllung werden Leitungen gespült, damit Montagerückstände und Späne nicht als Erstes die Filter zusetzen.</p>
+<h3 id="alkalisierung" tabindex="-1">2. Alkalisierung</h3>
+<p>Der pH-Wert wird angehoben, damit sich auf Stahl eine schützende Deckschicht bildet. Das AGFW-Regelwerk nennt dafür <a href="http://www.seegen.at/uploads/media/Anforderungen_Kreislaufwasserwasser_AGFW_510.pdf" rel="nofollow noopener noreferrer" target="_blank">Natronlauge oder Trinatriumphosphat</a>; Natronlauge wird mit 4 bis 8 g/m³ in 50-prozentiger Konzentration dosiert, Trinatriumphosphat in der drei- bis fünffachen Menge. Das Optimum für Eisenwerkstoffe liegt bei etwa pH 9,3. Wo Messing oder Kupfer im Spiel ist, muss der Zielwert mit den Werkstoffen abgestimmt werden.</p>
+<h3 id="entgasung-und-sauerstoffbindung" tabindex="-1">3. Entgasung und Sauerstoffbindung</h3>
+<p>Eine Teilstromentgasung entfernt Gase dauerhaft aus dem Netz. Ein chemisches Sauerstoffbindemittel wie Natriumsulfit stuft die FW 510 seit 2022 nur noch als <a href="https://www.agfw-shop.de/fw-510c-anforderungen-an-das-kreislaufwasser-von-industrie-und-fernwarmeheizanlagen-sowie-hinweise-fur-deren-betrieb-druckfassung.html" rel="nofollow noopener noreferrer" target="_blank">temporäre Maßnahme</a> ein. Die dauerhafte Lösung ist ein dichtes System mit stabiler Druckhaltung.</p>
+<h3 id="nachspeisung-uber-die-aufbereitung" tabindex="-1">4. Nachspeisung über die Aufbereitung</h3>
+<p>Jeder Liter, der nachgefüllt wird, läuft über die Aufbereitungsanlage und erfüllt die Werte für Ergänzungswasser. Die FW 510 führt seit 2022 <a href="https://www.agfw-shop.de/fw-510c-anforderungen-an-das-kreislaufwasser-von-industrie-und-fernwarmeheizanlagen-sowie-hinweise-fur-deren-betrieb-druckfassung.html" rel="nofollow noopener noreferrer" target="_blank">eigene Beurteilungsparameter für das Ergänzungswasser</a>, weil Kreislauf- und Ergänzungswasser in der Praxis oft verwechselt werden. Die Nachspeisemenge wird gezählt und protokolliert, denn sie ist der schnellste Hinweis auf Leckagen.</p>
+<h3 id="messen-beurteilen-dokumentieren" tabindex="-1">5. Messen, beurteilen, dokumentieren</h3>
+<p>Leitfähigkeit und pH-Wert lassen sich kontinuierlich oder in kurzen Abständen messen, Sauerstoff, Härte und weitere Parameter per Probenahme und Laboranalyse. Ein plötzlicher Sprung in der Leitfähigkeit ist das typische Frühwarnsignal für ungeeignetes Nachspeisewasser, eine erschöpfte Aufbereitung oder Fremdwasser. Probenahme und Dosierung gehören nach der aktuellen FW 510 in die Hände von fachkundigem Personal. Wie oft gemessen wird, legt das Betriebskonzept fest, abgestimmt auf Netzgröße und Fahrweise. Lückenlose Aufzeichnungen sind dabei mehr als Bürokratie: Wenn ein Wärmetauscher ausfällt, entscheidet die Dokumentation darüber, ob ein Gewährleistungs- oder Versicherungsfall belegbar ist.</p>
+<p>Eine Sicherheitsregel gilt für alle, die an einem Netz hängen: Netzwasser ist kein Trinkwasser. Es <a href="https://www.stadtwerke-norderstedt.de/fileadmin/user_upload/Dokumente/Fernwaerme/TAB_Heizwasser.pdf" rel="nofollow noopener noreferrer" target="_blank">darf nicht entnommen, verunreinigt oder mit Trinkwasser versetzt werden</a> und kann eingefärbt sein, damit ein Übertritt in die Hausinstallation sofort auffällt. Wer gefärbtes Wasser im Heizkreis oder gar im Warmwasser bemerkt, meldet das umgehend dem Netzbetreiber.</p>
+<h2 id="kalte-nahwarme-und-niedertemperaturnetze" tabindex="-1">Kalte Nahwärme und Niedertemperaturnetze</h2>
+<p>Kalte Nahwärmenetze laufen mit Temperaturen um 10 bis 15 °C, die Wärmepumpen in den Gebäuden heben die Temperatur auf das benötigte Niveau. Als Wärmeträger dient meist kein reines Wasser, sondern ein Glykol-Wasser-Gemisch, das bei Frost nicht einfriert. Damit ändern sich die Fragen: Kalk und Hochtemperaturkorrosion treten in den Hintergrund, Umweltrecht und Dichtheit rücken nach vorn.</p>
+<p>Glykol-Wasser-Gemische sind der <a href="https://www.energieagentur.rlp.de/info/die-energieagentur-informiert/aktuelle-meldungen/aktuelles-detail/awsv-anforderungen-bei-kalten-nahwaermenetzen/" rel="nofollow noopener noreferrer" target="_blank">Wassergefährdungsklasse 1</a> zugeordnet, und kalte Nahwärmenetze gelten deshalb als Anlagen nach der AwSV. Daraus folgen dauerhaft dichte Rohrsysteme, etwa geschweißte Verbindungen, fachgerecht ausgeführte Schächte, eine Leckageüberwachung mit kontinuierlicher Drucküberwachung und automatischer Abschaltung sowie Prüfungen durch anerkannte Sachverständige vor der Inbetriebnahme und in regelmäßigen Abständen. Besonders die Additive im Wärmeträger, etwa Korrosionsinhibitoren, stehen dabei im Blick der Behörden. Die Auswahl des Mediums ist also auch eine Genehmigungsfrage.</p>
+<p>Auf der Gebäudeseite hinter der Wärmepumpe gilt dann wieder Heizwasser mit eigenen Vorgaben. Ein Beispiel aus einem Niedertemperaturnetz: Die <a href="https://www.avacon-natur.de/content/dam/revu-global/avacon-natur/documents/service/technische-anschlussbedingungen/tab-aktuell-2025/20250328_TAB_Gronau%20Leine.pdf" rel="nofollow noopener noreferrer" target="_blank">TAB der Avacon Natur</a> (Stand März 2025) verlangen sekundärseitig eine Härte bis 3 °dH, pH 8,0 bis 10,0, Chlorid unter 30 mg/l und je nach Aufbereitung definierte Sauerstoffwerte acht bis zwölf Wochen nach Befüllung. Vor Inbetriebnahme muss eine Heizwasseranalyse vorliegen. Für Kommunen, die ein kaltes Netz in einem Neubaugebiet planen, ist das die praktische Konsequenz: Die Anschlussbedingungen müssen die Wasserqualität auf beiden Seiten regeln, sonst fallen Wärmepumpen in Kundenhäusern aus und landen als Beschwerde beim Netzbetreiber.</p>
+<h2 id="wasserqualitat-als-teil-von-warmeplanung-und-netzkonzept" tabindex="-1">Wasserqualität als Teil von Wärmeplanung und Netzkonzept</h2>
+<p>Wer heute ein Wärmenetz plant, tut das meist im Rahmen der kommunalen Wärmeplanung oder einer Machbarkeitsstudie, und dort gehört die Wasserchemie hinein. Sie beeinflusst die Investition in Aufbereitung und Entgasung, die Betriebskosten für Chemikalien und Analytik und die Lebensdauer der teuersten Komponenten. Bei Abwasser- oder Seewärme kommt die Frage hinzu, ob die Quelle direkt oder über einen Zwischenkreis eingebunden wird. Wie Gemeinden die Wärmeplanung angehen, zeigt unser <a href="https://planegy.de/blog/kommunale-warmeplanung-leitfaden-fur-kommunen-2026" target="_blank" rel="noopener">Leitfaden zur kommunalen Wärmeplanung</a>. Die Kosten für Aufbereitungstechnik lassen sich in vielen Fällen über Förderprogramme mitfinanzieren; worauf es beim <a href="https://planegy.de/blog/fordermittel-kombinieren" target="_blank" rel="noopener">Kombinieren von Fördermitteln</a> ankommt, haben wir gesondert beschrieben.</p>
+<h2 id="netzkonzept-genehmigung-und-forderung-aus-einer-hand" tabindex="-1">Netzkonzept, Genehmigung und Förderung aus einer Hand</h2>
+<p>PLANEGY begleitet Kommunen, Stadtwerke, Energieversorger und Industriebetriebe von der Analyse bis zur Umsetzung: kommunale Wärmeplanung nach dem Wärmeplanungsgesetz (WPG), technologieoffene Anlagenkonzeption für Nahwärmesysteme, BHKW oder Dampferzeuger, die Begleitung von Genehmigungsverfahren und einen vollständigen Förderservice für Programme wie die Bundesförderung für effiziente Wärmenetze (BEW), KfW, BAFA und EU-Mittel. Für unsere Kunden haben wir Förderungen bis zu 1,2 Millionen Euro gesichert. Weil wir keine eigenen Produkte verkaufen, bewerten wir Erzeuger, Werkstoffe und Aufbereitungskonzepte neutral.</p>
+<p><img src="https://csuxjmfbwmkxiegfpljm.supabase.co/storage/v1/object/public/blog-images/organization-20616/1783501985791_planegy.jpg" alt="PLANEGY"></p>
+<p>Wenn Sie ein Netz planen oder ein bestehendes Netz auf die aktuelle FW 510 bringen wollen, finden Sie unsere Leistungen für <a href="https://planegy.de/leistungen" target="_blank" rel="noopener">Wärmeplanung, Energieanlagen und Genehmigung</a> im Überblick. Kommunen erhalten auf unserer Seite zur <a href="https://planegy.de/kommunen" target="_blank" rel="noopener">Wärmeplanung nach WPG</a> alle Details zum Ablauf.</p>
+<h2 id="unsere-sicht-wasserchemie-gehort-an-den-planungstisch" tabindex="-1">Unsere Sicht: Wasserchemie gehört an den Planungstisch</h2>
+<blockquote>
+<p>In vielen Netzprojekten wird die Wasseraufbereitung als Gewerk behandelt, das man ganz am Ende ausschreibt. Wir halten das für den falschen Zeitpunkt. Die Fahrweise, die Werkstoffe, die Druckhaltung und die Nachspeisung hängen so eng zusammen, dass sie nur gemeinsam vernünftig entschieden werden können.</p>
+<p>Weil wir technologieoffen arbeiten, schauen wir uns für jedes Netz an, welcher Wärmeerzeuger, welche Netztemperatur und welche Fahrweise wirtschaftlich und genehmigungsfähig zusammenpassen. Eine Kommune mit einem kleinen Netz und wenig Personal braucht ein anderes Konzept als ein Industriebetrieb mit eigenem Heißwassernetz und Schichtbetrieb. Diese Abwägung wollen wir sauber dokumentiert haben, bevor eine Ausschreibung rausgeht.</p>
+<p>Für uns gehört die Wasserqualität deshalb in dasselbe Konzept wie die Wärmequelle, die Genehmigung und die Förderung. So entsteht ein Netz, das nicht nur am Tag der Inbetriebnahme funktioniert, sondern auch nach zwanzig Jahren Betrieb noch seine Leistung bringt.</p>
+<p><em>Alexios Donas</em></p>
+</blockquote>
+<h2 id="haufige-fragen" tabindex="-1">Häufige Fragen</h2>
+<h3 id="wie-funktioniert-ein-warmenetz" tabindex="-1">Wie funktioniert ein Wärmenetz?</h3>
+<p>Eine zentrale Anlage oder mehrere Erzeuger erwärmen Wasser, das über ein isoliertes Rohrnetz zu den angeschlossenen Gebäuden gepumpt wird. In der Übergabestation gibt es seine Wärme über einen Wärmetauscher oder direkt an die Hausanlage ab und fließt abgekühlt zurück. Weil dasselbe Wasser jahrzehntelang im Kreis läuft, muss es aufbereitet, entgast und überwacht werden.</p>
+<h3 id="bekommt-man-mit-fernwarme-auch-warmwasser" tabindex="-1">Bekommt man mit Fernwärme auch Warmwasser?</h3>
+<p>Ja, in der Regel wird das Trinkwarmwasser im Gebäude mit der Fernwärme erzeugt, über einen Speicher oder einen Durchflusswärmetauscher. Das Netzwasser selbst kommt dabei nie mit dem Trinkwasser in Berührung. Es ist aufbereitet, oft eingefärbt und nicht zum Verzehr geeignet.</p>
+<h3 id="wer-ist-fur-die-wasserqualitat-auf-der-hausseite-verantwortlich" tabindex="-1">Wer ist für die Wasserqualität auf der Hausseite verantwortlich?</h3>
+<p>Für das Netz ist der Betreiber verantwortlich, für die Hausanlage hinter der Übergabestation in der Regel der Kunde. Welche Werte dort gelten, legen die Technischen Anschlussbedingungen des Netzbetreibers fest, meist auf Basis der VDI 2035. Manche Betreiber verlangen vor der Inbetriebnahme eine Analyse des Heizwassers.</p>
+<h3 id="darf-man-ein-warmenetz-mit-leitungswasser-nachfullen" tabindex="-1">Darf man ein Wärmenetz mit Leitungswasser nachfüllen?</h3>
+<p>Nein, Nachspeisewasser muss die Werte für Ergänzungswasser nach FW 510 erfüllen und läuft deshalb über die Aufbereitungsanlage. Schon wenige Kubikmeter unbehandeltes Leitungswasser können die Härte im Netz über den Richtwert treiben und die Fahrweise verschieben. Ein steigender Nachspeisebedarf sollte immer eine Lecksuche auslösen.</p>
+<h3 id="gelten-fur-kalte-nahwarme-dieselben-grenzwerte-wie-fur-fernwarme" tabindex="-1">Gelten für kalte Nahwärme dieselben Grenzwerte wie für Fernwärme?</h3>
+<p>Nicht direkt, weil kalte Netze meist mit Glykol-Wasser-Gemisch und niedrigen Temperaturen arbeiten. Dafür greift die AwSV mit Anforderungen an Dichtheit, Leckageüberwachung und Sachverständigenprüfungen. Auf der Gebäudeseite hinter der Wärmepumpe gelten die Heizwasservorgaben aus den Anschlussbedingungen und der VDI 2035.</p>
+<h2 id="quellen" tabindex="-1">Quellen</h2>
+<p><a href="https://www.agfw.de/technik-sicherheit/erzeugung-sektorkopplung-speicher/wasseraufbereitung-und-analytik/fw-510" rel="nofollow noopener noreferrer" target="_blank">AGFW: Arbeitsblatt FW 510</a>
+<a href="https://www.agfw.de/technik-normung/wasseraufbereitung" rel="nofollow noopener noreferrer" target="_blank">AGFW: Wasseraufbereitung in Fernwärmenetzen</a>
+<a href="https://www.agfw-shop.de/fw-510c-anforderungen-an-das-kreislaufwasser-von-industrie-und-fernwarmeheizanlagen-sowie-hinweise-fur-deren-betrieb-druckfassung.html" rel="nofollow noopener noreferrer" target="_blank">AGFW-Shop: FW 510, Ausgabe 2022-07, Änderungen</a>
+<a href="http://www.seegen.at/uploads/media/Anforderungen_Kreislaufwasserwasser_AGFW_510.pdf" rel="nofollow noopener noreferrer" target="_blank">AGFW-Regelwerk FW 510: Anforderungen an das Kreislaufwasser (PDF)</a>
+<a href="https://www.vdi.de/fileadmin/pages/vdi_de/redakteure/richtlinien/inhaltsverzeichnisse/3238576.pdf" rel="nofollow noopener noreferrer" target="_blank">VDI 2035: Inhaltsverzeichnis der Richtlinie (PDF)</a>
+<a href="https://www.bew.berlin/binaries/content/assets/website/warme/fernwarme/technische-anschlussbedingungen-anschluss.pdf" rel="nofollow noopener noreferrer" target="_blank">Berliner Energie und Wärme: Technische Anschlussbedingungen 2025 (PDF)</a>
+<a href="https://www.stadtwerke-norderstedt.de/fileadmin/user_upload/Dokumente/Fernwaerme/TAB_Heizwasser.pdf" rel="nofollow noopener noreferrer" target="_blank">Stadtwerke Norderstedt: TAB Heizwasser (PDF)</a>
+<a href="https://www.avacon-natur.de/content/dam/revu-global/avacon-natur/documents/service/technische-anschlussbedingungen/tab-aktuell-2025/20250328_TAB_Gronau%20Leine.pdf" rel="nofollow noopener noreferrer" target="_blank">Avacon Natur: TAB-FW Niedertemperaturwärmenetz, Stand März 2025 (PDF)</a>
+<a href="https://www.energieagentur.rlp.de/info/die-energieagentur-informiert/aktuelle-meldungen/aktuelles-detail/awsv-anforderungen-bei-kalten-nahwaermenetzen/" rel="nofollow noopener noreferrer" target="_blank">Energieagentur Rheinland-Pfalz: AwSV-Anforderungen bei kalten Nahwärmenetzen</a></p>
+<h2 id="empfehlungen" tabindex="-1">Empfehlungen</h2>
+<ul>
+<li><a href="https://planegy.de/blog/warmenetz-verluste-reduzieren" target="_blank" rel="noopener">Wärmenetzverluste reduzieren: Die wirksamsten technischen Hebel</a></li>
+<li><a href="https://planegy.de/blog/warmenetz-dimensionierung" target="_blank" rel="noopener">Wärmenetzdimensionierung: Richtwerte und Rechenweg für Planer</a></li>
+<li><a href="https://planegy.de/blog/leckageortung-warmenetz-methoden" target="_blank" rel="noopener">Leckageortung im Wärmenetz: Methoden, Ablauf und Grenzen</a></li>
+<li><a href="https://planegy.de/blog/druckhaltung-fernwarme" target="_blank" rel="noopener">Druckhaltung in der Fernwärme: Aufgaben, Auslegung, Störungen</a></li>
+</ul>
+    </div>
+    <div class="cta-banner">
+      <h3>Sie haben ein Energieprojekt?</h3>
+      <p>Beschreiben Sie uns kurz Ihre Ausgangssituation. Wir prüfen gemeinsam, ob und wie PLANEGY unterstützen kann.</p>
+      <a href="/kontakt">Projekt besprechen →</a>
+    </div>
+  </article>
+  <aside class="sidebar">
+    <div class="sidebar-card author-card">
+      <div class="author-avatar"><img src="alexios-donas.jpg" alt="Alexios Donas" style="width:100%;height:100%;border-radius:50%;object-fit:cover"></div>
+      <div class="author-name">Alexios Donas</div>
+      <div class="author-role">Energieberater & Gründer PLANEGY<br/>Zertifizierter Kommunaler Wärmemanager & European Energy Manager (EUREM)</div>
+      <a href="/kontakt" class="author-cta">Projekt besprechen</a>
+    </div>
+    <div class="sidebar-card">
+      <h3>📌 Leistungen</h3>
+      <a href="/leistungen" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Alle Leistungen</a>
+      <a href="/kommunen" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Für Kommunen</a>
+      <a href="/stadtwerke" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Für Stadtwerke</a>
+      <a href="/industrie" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Für Industrie &amp; Gewerbe</a>
+    </div>
+    <div class="sidebar-card">
+      <h3>📚 Mehr entdecken</h3>
+      <p style="font-size:.82rem;color:var(--slate);line-height:1.6">Weitere Fachartikel zu Energie, Wärmeplanung und Nachhaltigkeit im PLANEGY Blog.</p>
+      <a href="/blog" style="display:block;margin-top:.8rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Alle Artikel</a>
+    </div>
+  </aside>
+</div>
+
+<footer>
+  <p>
+    <a href="/">Startseite</a>
+    <a href="/leistungen">Leistungen</a>
+    <a href="/projekte">Projekte</a>
+    <a href="/blog">Blog</a>
+    <a href="/impressum">Impressum</a>
+    <a href="/datenschutz">Datenschutz</a>
+    <a href="#cookie-einstellungen" data-consent-settings>Cookie-Einstellungen</a>
+  </p>
+  <p style="margin-top:.8rem">© 2026 PLANEGY – Alexios Donas · Waiblingen</p>
+</footer>
+
+</body>
+</html>
