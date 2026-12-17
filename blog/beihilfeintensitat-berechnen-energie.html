@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beihilfeintensität bei Energieprojekten richtig berechnen – PLANEGY</title>
+  <meta name="description" content="So berechnen Sie die Beihilfeintensität Ihres Energieprojekts: Formel, beihilfefähige Kosten, Kreditwert, AGVO-Höchstsätze und ein durchgerechnetes Beispiel." />
+  <meta name="author" content="Alexios Donas, PLANEGY" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Beihilfeintensität bei Energieprojekten richtig berechnen" />
+  <meta property="og:description" content="So berechnen Sie die Beihilfeintensität Ihres Energieprojekts: Formel, beihilfefähige Kosten, Kreditwert, AGVO-Höchstsätze und ein durchgerechnetes Beispiel." />
+  <meta property="og:image" content="https://planegy.de/assets/og-planegy.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="PLANEGY, Ingenieurbüro für Energieplanung" />
+  <meta property="og:url" content="https://planegy.de/blog/beihilfeintensitat-berechnen-energie" />
+  <meta property="og:site_name" content="PLANEGY" />
+  <meta property="og:locale" content="de_DE" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://planegy.de/assets/og-planegy.png" />
+  <link rel="canonical" href="https://planegy.de/blog/beihilfeintensitat-berechnen-energie" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "mainEntityOfPage": { "@type": "WebPage", "@id": "https://planegy.de/blog/beihilfeintensitat-berechnen-energie" },
+    "headline": "Beihilfeintensität bei Energieprojekten richtig berechnen",
+    "author": { "@type": "Person", "name": "Alexios Donas" },
+    "publisher": { "@type": "Organization", "name": "PLANEGY", "url": "https://planegy.de" },
+    "datePublished": "2026-12-17",
+    "dateModified": "2026-12-17",
+    "description": "So berechnen Sie die Beihilfeintensität Ihres Energieprojekts: Formel, beihilfefähige Kosten, Kreditwert, AGVO-Höchstsätze und ein durchgerechnetes Beispiel."
+  }
+  </script>
+  <script src="/assets/consent.js" defer></script>
+  <link rel="stylesheet" href="/assets/fonts.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%231a7fd4'/><text y='.9em' font-size='75' x='12'>⚡</text></svg>" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --blue:#1a7fd4; --blue-l:#3b9ae1; --blue-d:#1565b0; --navy:#0d2b5e; --slate:#64748b; --border:#e2e8f0; --off:#f8fafc; }
+    html { scroll-behavior: smooth; }
+    body { font-family:'Inter',sans-serif; color:var(--navy); background:#fff; -webkit-font-smoothing:antialiased; }
+    nav { background:var(--navy); padding:0 5%; display:flex; align-items:center; justify-content:space-between; height:70px; position:sticky; top:0; z-index:100; }
+    .nav-logo { font-family:'DM Sans',sans-serif; font-size:1.4rem; font-weight:800; color:#fff; text-decoration:none; letter-spacing:-.5px; }
+    .nav-logo span { color:var(--blue-l); }
+    .nav-back { font-size:.85rem; color:rgba(255,255,255,.6); text-decoration:none; display:flex; align-items:center; gap:.4rem; transition:color .2s; }
+    .nav-back:hover { color:#fff; }
+    .article-hero { background:linear-gradient(135deg,#0d2b5e,#1a7fd4); padding:70px 5% 60px; position:relative; overflow:hidden; }
+    .article-hero::before { content:"⚡"; position:absolute; right:8%; top:50%; transform:translateY(-50%); font-size:14rem; opacity:.07; line-height:1; pointer-events:none; }
+    .hero-inner { max-width:860px; margin:0 auto; position:relative; z-index:1; }
+    .breadcrumb { display:flex; align-items:center; gap:.5rem; margin-bottom:1.5rem; font-size:.8rem; }
+    .breadcrumb a { color:rgba(255,255,255,.5); text-decoration:none; }
+    .breadcrumb a:hover { color:rgba(255,255,255,.9); }
+    .breadcrumb span { color:rgba(255,255,255,.3); }
+    .article-cat { display:inline-block; background:#1a7fd4; color:#fff; font-size:.72rem; font-weight:700; padding:.3rem .8rem; border-radius:4px; text-transform:uppercase; letter-spacing:.06em; margin-bottom:1rem; }
+    .article-hero h1 { font-family:'DM Sans',sans-serif; font-size:clamp(1.6rem,3.5vw,2.4rem); font-weight:800; color:#fff; line-height:1.15; letter-spacing:-.02em; margin-bottom:1rem; }
+    .article-meta { display:flex; align-items:center; gap:1.5rem; flex-wrap:wrap; }
+    .article-meta span { font-size:.82rem; color:rgba(255,255,255,.55); }
+    .article-meta strong { color:rgba(255,255,255,.8); }
+    .article-layout { max-width:1100px; margin:0 auto; padding:60px 5% 80px; display:grid; grid-template-columns:1fr 280px; gap:4rem; align-items:start; }
+    .article-body { min-width:0; }
+    .prose h2 { font-family:'DM Sans',sans-serif; font-size:1.4rem; font-weight:800; color:var(--navy); margin:2.5rem 0 .8rem; padding-bottom:.5rem; border-bottom:2px solid var(--blue); display:inline-block; }
+    .prose h3 { font-size:1.05rem; font-weight:700; color:var(--navy); margin:1.5rem 0 .5rem; }
+    .prose p { font-size:.97rem; color:#374151; line-height:1.85; margin-bottom:1rem; }
+    .prose ul,.prose ol { padding-left:1.5rem; margin-bottom:1rem; }
+    .prose li { font-size:.95rem; color:#374151; line-height:1.75; margin-bottom:.4rem; }
+    .prose strong { color:var(--navy); font-weight:700; }
+    .prose a { color:var(--blue); text-decoration:none; }
+    .prose a:hover { text-decoration:underline; }
+    .prose table { width:100%; border-collapse:collapse; margin:1.5rem 0; font-size:.88rem; }
+    .prose th { background:var(--navy); color:#fff; padding:.75rem 1rem; text-align:left; font-weight:600; }
+    .prose td { padding:.65rem 1rem; border-bottom:1px solid var(--border); color:#374151; }
+    .prose tr:nth-child(even) td { background:var(--off); }
+    .sidebar { position:sticky; top:90px; }
+    .sidebar-card { background:var(--off); border:1px solid var(--border); border-radius:14px; padding:1.5rem; margin-bottom:1.2rem; }
+    .sidebar-card h3 { font-family:'DM Sans',sans-serif; font-size:.95rem; font-weight:800; color:var(--navy); margin-bottom:1rem; }
+    .author-card { text-align:center; }
+    .author-avatar { width:70px; height:70px; border-radius:50%; background:linear-gradient(135deg,var(--navy),var(--blue)); display:flex; align-items:center; justify-content:center; font-size:2rem; margin:0 auto 1rem; }
+    .author-name { font-weight:700; font-size:.92rem; color:var(--navy); }
+    .author-role { font-size:.78rem; color:var(--slate); margin-top:.2rem; }
+    .author-cta { display:block; margin-top:1rem; background:var(--blue); color:#fff; text-decoration:none; padding:.6rem; border-radius:8px; font-size:.82rem; font-weight:700; text-align:center; transition:background .2s; }
+    .author-cta:hover { background:var(--blue-d); }
+    .cta-banner { background:linear-gradient(135deg,var(--navy),#1a4a8a); border-radius:16px; padding:2.5rem; margin-top:3rem; text-align:center; }
+    .cta-banner h3 { font-family:'DM Sans',sans-serif; font-size:1.2rem; font-weight:800; color:#fff; margin-bottom:.5rem; }
+    .cta-banner p { color:rgba(255,255,255,.6); font-size:.88rem; margin-bottom:1.2rem; }
+    .cta-banner a { background:var(--blue); color:#fff; text-decoration:none; padding:.75rem 1.5rem; border-radius:10px; font-weight:700; font-size:.9rem; display:inline-block; transition:background .2s; }
+    .cta-banner a:hover { background:var(--blue-d); }
+    footer { background:var(--navy); padding:30px 5%; text-align:center; }
+    footer p { font-size:.82rem; color:rgba(255,255,255,.4); }
+    footer a { color:rgba(255,255,255,.5); text-decoration:none; margin:0 .7rem; }
+    footer a:hover { color:var(--blue-l); }
+    @media(max-width:900px) { .article-layout { grid-template-columns:1fr; } .sidebar { position:static; } }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="/" class="nav-logo">PLAN<span>EGY</span></a>
+  <a href="/blog" class="nav-back">← Zurück zum Blog</a>
+</nav>
+
+<div class="article-hero">
+  <div class="hero-inner">
+    <div class="breadcrumb">
+      <a href="/">Startseite</a>
+      <span>/</span>
+      <a href="/blog">Blog</a>
+      <span>/</span>
+      <span style="color:rgba(255,255,255,.7)">Beihilfeintensität bei Energieprojekten richtig berechnen</span>
+    </div>
+    <div class="article-cat">Energie</div>
+    <h1>Beihilfeintensität bei Energieprojekten richtig berechnen</h1>
+    <div class="article-meta">
+      <span>📅 <strong>Dezember 2026</strong></span>
+      <span>⏱ <strong>14 Min. Lesezeit</strong></span>
+      <span>👤 <strong>Alexios Donas</strong>, PLANEGY</span>
+    </div>
+  </div>
+</div>
+
+<div class="article-layout">
+  <article class="article-body">
+    <div class="prose">
+      
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-20616/1797328876177_Beraterin-vergleicht-Kostenansatze-fur-ein-Energieprojekt.jpeg" alt="Eine Beraterin vergleicht die Kostenansätze für ein Energieprojekt."></p>
+<p>Die Beihilfeintensität ist der Beihilfewert geteilt durch die beihilfefähigen Kosten, mal 100. Diese Rechnung ist schnell gemacht, aber sie entscheidet nicht über Ihr Fördervolumen. Darüber entscheidet, was Sie in den Zähler und was in den Nenner schreiben: ob ein Förderkredit mit der Darlehenssumme oder nur mit seinem Zinsvorteil zählt, ob Sie die Gesamtkosten oder nur die Mehrkosten gegenüber einer Standardlösung ansetzen und welcher Artikel der EU-Beihilferegeln für Ihre Anlage gilt. Bei einem mittleren Unternehmen liegen zwischen dem richtigen und dem falschen Rechenweg schnell sechsstellige Beträge. Diesen Teil sollten Sie deshalb nicht nebenbei erledigen. Bei PLANEGY gehört er zum Förderservice, der passende Fördermittel aus BEW, KfW, BAFA und EU-Programmen findet und beantragt.</p>
+<div data-blg-cta="after_tldr" data-blg-cta-layout="banner" style="margin:28px 0;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;box-sizing:border-box;"><div style="border-radius:26px;padding:min(22px,3.2vw);background:radial-gradient(circle at 100% 0%,#d6e8f7 0 150px,rgba(255,255,255,0) 151px),radial-gradient(circle at 0% 100%,#d6e8f7 0 130px,rgba(255,255,255,0) 131px),linear-gradient(180deg,#e4f0fa 0%,#f1f7fc 100%);"><div style="background:#ffffff;border-radius:18px;box-shadow:0 12px 34px rgba(0,0,0,0.13);overflow:hidden;"><div style="padding:34px 30px;text-align:center;"><div style="margin:0 0 18px;"><span style="display:inline-block;max-width:100%;box-sizing:border-box;border-radius:999px;padding:6px 13px;font-size:12px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;line-height:1.3;background:#1A7FD4;color:#ffffff;">PLANEGY</span></div><div style="font-size:26px;font-weight:800;line-height:1.2;letter-spacing:-0.01em;color:#1f2937;margin:0;">Fördermittel sicher einordnen</div><div style="font-size:15px;line-height:1.55;color:#64748b;margin:0 0 24px;max-width:44em;margin-left:auto;margin-right:auto;">PLANEGY unterstützt Energieprojekte mit technologieoffener Beratung und umfassendem Förderservice, von der Analyse bis zur Umsetzung.</div><a href="https://planegy.de/leistungen" style="display:inline-flex;align-items:center;gap:9px;border-radius:10px;font-weight:700;font-size:15px;text-decoration:none;padding:13px 22px 13px 26px;background:#1A7FD4;color:#ffffff;">Genehmigung<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="display:block;flex:0 0 auto;"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></div></div></div></div>
+<h2 id="kurz-gesagt" tabindex="-1">Kurz gesagt</h2>
+<ul>
+<li>Beihilfeintensität = Beihilfewert ÷ beihilfefähige Kosten × 100. Sie rechnen mit Beträgen vor Steuern und Abgaben, erstattungsfähige Umsatzsteuer bleibt außen vor.</li>
+<li>Ein Zuschuss zählt in voller Höhe. Bei einem Förderkredit zählt nur der abgezinste Zinsvorteil gegenüber dem EU-Referenzzinssatz.</li>
+<li>Fließen mehrere Beihilfen in dieselben Kosten, werden sie addiert und müssen zusammen unter der Obergrenze bleiben.</li>
+<li>Die Obergrenze hängt vom Projekttyp (AGVO-Artikel), von der Unternehmensgröße und vom Standort ab. Bei Effizienzmaßnahmen auf Mehrkostenbasis reicht sie von 30 % für große bis 50 % für kleine Unternehmen.</li>
+<li>Die heutige AGVO läuft am 31. Dezember 2026 aus. Entscheidend ist die Fassung, auf die sich Ihre Förderrichtlinie und Ihr Bescheid stützen.</li>
+</ul>
+<h2 id="inhaltsverzeichnis" tabindex="-1">Inhaltsverzeichnis</h2>
+<ul>
+<li><a href="#die-formel-und-was-in-zahler-und-nenner-gehort">Die Formel und was in Zähler und Nenner gehört</a></li>
+<li><a href="#den-beihilfewert-ermitteln-zuschuss-forderkredit-kumulierung">Den Beihilfewert ermitteln: Zuschuss, Förderkredit, Kumulierung</a></li>
+<li><a href="#die-beihilfefahigen-kosten-gesamtkosten-mehrkosten-oder-finanzierungslucke">Die beihilfefähigen Kosten: Gesamtkosten, Mehrkosten oder Finanzierungslücke</a></li>
+<li><a href="#hochstsatze-nach-projektart-unternehmensgrosse-und-standort">Höchstsätze nach Projektart, Unternehmensgröße und Standort</a></li>
+<li><a href="#rechenbeispiel-abwarmenutzung-in-einem-mittleren-betrieb">Rechenbeispiel: Abwärmenutzung in einem mittleren Betrieb</a></li>
+<li><a href="#welche-regeln-zum-jahreswechsel-20262027-gelten">Welche Regeln zum Jahreswechsel 2026/2027 gelten</a></li>
+<li><a href="#wie-wir-forderprojekte-durchrechnen">Wie wir Förderprojekte durchrechnen</a></li>
+<li><a href="#unsere-sicht-auf-die-beihilfeintensitat">Unsere Sicht auf die Beihilfeintensität</a></li>
+<li><a href="#haufige-fragen-zur-beihilfeintensitat">Häufige Fragen zur Beihilfeintensität</a></li>
+<li><a href="#quellen">Quellen</a></li>
+</ul>
+<h2 id="die-formel-und-was-in-zahler-und-nenner-gehort" tabindex="-1">Die Formel und was in Zähler und Nenner gehört</h2>
+<p>Im <a href="https://www.kfw.de/PDF/Download-Center/F%C3%B6rderprogramme-(Inlandsf%C3%B6rderung)/PDF-Dokumente/6000000065_M_Beihilfen.pdf" rel="nofollow noopener noreferrer" target="_blank">Allgemeinen Merkblatt zu Beihilfen der KfW</a> steht die Grundformel: Beihilfewert geteilt durch die beihilfefähigen Investitionskosten, ausgedrückt in Prozent. Die EU-Kommission versteht unter Beihilfeintensität in den <a href="https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=CELEX%3A52022XC0218%2803%29" rel="nofollow noopener noreferrer" target="_blank">Leitlinien für Klima-, Umweltschutz- und Energiebeihilfen 2022</a> (kurz KUEBLL) die Bruttobeihilfe in Prozent der beihilfefähigen Kosten. Wird eine Beihilfe nicht als Zuschuss gewährt, zählt ihr Bruttosubventionsäquivalent, also ihr Wert umgerechnet in einen Barzuschuss.</p>
+<p>Zwei Regeln gelten auf beiden Seiten des Bruchs. Erstens rechnen Sie mit Beträgen vor Abzug von Steuern und sonstigen Abgaben. Umsatzsteuer, die Sie als vorsteuerabzugsberechtigtes Unternehmen zurückbekommen, zählt nicht mit. Ein Industriebetrieb setzt seine Anlage also netto an. Eine Kommune, die die Umsatzsteuer für einen nichtunternehmerischen Bereich nicht erstattet bekommt, kann sie dagegen einrechnen. Zweitens müssen Sie jede Kostenposition mit klaren, spezifischen und aktuellen schriftlichen Unterlagen belegen. So verlangt es Artikel 7 der AGVO, wie das <a href="https://www.kfw.de/PDF/Download-Center/F%C3%B6rderprogramme-(Inlandsf%C3%B6rderung)/PDF-Dokumente/6000000065_M_Beihilfen.pdf" rel="nofollow noopener noreferrer" target="_blank">KfW-Merkblatt mit Stand Dezember 2025</a> zusammenfasst. Die AGVO, die Allgemeine Gruppenfreistellungsverordnung, ist die EU-Verordnung, nach der Bund und Länder Förderprogramme ohne Einzelgenehmigung aus Brüssel auflegen dürfen. Die meisten Energieförderungen für Unternehmen beruhen auf ihr.</p>
+<p>Ein grobes Angebot mit einer Pauschale für “Nebenkosten” erfüllt diese Belegpflicht nicht. Spätestens im Verwendungsnachweis müssen die angesetzten Kosten zu Rechnungen und Leistungsverzeichnissen passen. Unser Beitrag zum <a href="https://planegy.de/blog/verwendungsnachweis-forderung-energie" target="_blank" rel="noopener">Verwendungsnachweis bei Energieprojekten</a> zeigt, welche Unterlagen Sie dafür von Anfang an sammeln sollten.</p>
+<h2 id="den-beihilfewert-ermitteln-zuschuss-forderkredit-kumulierung" tabindex="-1">Den Beihilfewert ermitteln: Zuschuss, Förderkredit, Kumulierung</h2>
+<p>Beim Zuschuss ist der Zähler einfach: Er zählt mit dem vollen Zuschussbetrag. Bei Förderkrediten verrechnen sich viele Antragsteller. Die Darlehenssumme ist kein Beihilfewert. Gezählt wird die Zinsdifferenz zwischen dem Marktzins zum Zeitpunkt der Zusage und dem Zins des Förderkredits. Als Marktzins dient der <a href="https://www.kfw.de/PDF/Download-Center/F%C3%B6rderprogramme-(Inlandsf%C3%B6rderung)/PDF-Dokumente/6000000065_M_Beihilfen.pdf" rel="nofollow noopener noreferrer" target="_blank">Referenzzinssatz der Europäischen Kommission</a>. Weil dieser Vorteil über die ganze Laufzeit anfällt, wird er auf den Tag der Kreditgewährung abgezinst. Der Barwert, der dabei herauskommt, ist der Beihilfe- oder Subventionswert.</p>
+<p>Eine vereinfachte Rechnung zeigt die Größenordnung. Nehmen wir einen endfälligen Förderkredit über 1.000.000 € mit zehn Jahren Laufzeit an, der 3 Prozentpunkte unter einem angenommenen Referenzzins von 4 % liegt. Sie sparen 30.000 € Zinsen pro Jahr. Abgezinst mit 4 % ergibt das einen Barwert von rund 243.000 €. In die Beihilfeintensität geht also knapp ein Viertel der Kreditsumme ein, nicht die ganze Million. Bei Annuitätendarlehen mit tilgungsfreien Anlaufjahren sieht die Rechnung anders aus. Den Wert, der tatsächlich zählt, ermittelt die Förderbank für Ihre konkrete Zusage.</p>
+<p>Bekommen Sie für dieselben Kosten mehrere Beihilfen, etwa einen Landeszuschuss und dazu einen zinsgünstigen Bundeskredit, werden alle Beihilfewerte <a href="https://www.kfw.de/PDF/Download-Center/F%C3%B6rderprogramme-(Inlandsf%C3%B6rderung)/PDF-Dokumente/6000000065_M_Beihilfen.pdf" rel="nofollow noopener noreferrer" target="_blank">addiert und müssen gemeinsam unter der einschlägigen Obergrenze bleiben</a>. Die zweite Förderung hängt also davon ab, wie viel Spielraum die erste noch lässt. Erst den Kredit zu beantragen und später einen Zuschuss dazuzunehmen, geht nur, wenn Sie beides von Anfang an durchgerechnet haben.</p>
+<p>Einige Programme fördern als De-minimis-Beihilfe. Das sind kleinere Beihilfen, die nicht als wettbewerbsrelevant gelten. Hier zählt keine Intensität, sondern ein fester Betrag: Ein Unternehmen darf in drei Jahren höchstens <a href="https://eur-lex.europa.eu/eli/reg/2023/2831/oj?locale=de" rel="nofollow noopener noreferrer" target="_blank">300.000 € an De-minimis-Beihilfen</a> erhalten. Der Zeitraum rollt mit, das heißt, bei jeder neuen Bewilligung werden die letzten drei Jahre zusammengerechnet. Kredite werden auch hier mit ihrem Bruttosubventionsäquivalent auf Basis des Referenzzinses angesetzt. Verbundene Unternehmen gelten dabei als ein einziges Unternehmen. Für eine Gruppe mit mehreren GmbHs ist das oft die wichtigste Einschränkung.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-20616/1797328931273_Den-Beihilfewert-ermitteln-Zuschuss-Forderkredit-Kumulierung.jpeg" alt="Den Beihilfewert ermitteln: Zuschuss, Förderkredit, Kumulierung"></p>
+<h2 id="die-beihilfefahigen-kosten-gesamtkosten-mehrkosten-oder-finanzierungslucke" tabindex="-1">Die beihilfefähigen Kosten: Gesamtkosten, Mehrkosten oder Finanzierungslücke</h2>
+<p>Der Nenner ist der Teil, den Fördernehmer am häufigsten falsch ansetzen, weil die AGVO je nach Projektart unterschiedliche Bezugsgrößen vorgibt.</p>
+<p>Bei Investitionen in erneuerbare Energien, erneuerbaren Wasserstoff und hocheffiziente Kraft-Wärme-Kopplung nach Artikel 41 AGVO sind <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02014R0651-20230701" rel="nofollow noopener noreferrer" target="_blank">die gesamten Investitionskosten beihilfefähig</a>. Ein Vergleich mit einer fossilen Alternative entfällt. Bei Effizienzmaßnahmen, die nicht das Gebäude betreffen, nach Artikel 38 ist es aufwendiger. Dort sind grundsätzlich die Investitionsmehrkosten beihilfefähig. Das ist die Differenz zwischen Ihrer Investition und einem kontrafaktischen Szenario, also der weniger effizienten Lösung, die Sie ohne Förderung nach üblicher Branchenpraxis umgesetzt hätten. Das Szenario muss mit Blick auf rechtliche Anforderungen, Marktbedingungen und den EU-Emissionshandel glaubwürdig sein. Kosten, die nicht direkt der Effizienzverbesserung dienen, sind nie beihilfefähig. Wie Sie das kontrafaktische Szenario aufbauen und belegen, zeigen wir ausführlich im Beitrag zu <a href="https://planegy.de/blog/investitionsmehrkosten-berechnung-erneuerbare" target="_blank" rel="noopener">Investitionsmehrkosten bei erneuerbaren Anlagen</a>.</p>
+<p>Artikel 38 erlaubt einen zweiten Weg: Sie setzen die gesamten Investitionskosten an, die direkt mit der Effizienzverbesserung zusammenhängen, und verzichten auf das kontrafaktische Szenario. Dafür <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02014R0651-20230701" rel="nofollow noopener noreferrer" target="_blank">halbieren sich die Höchstintensitäten und Aufschläge</a>. Nach dem <a href="https://www.kfw.de/PDF/Download-Center/F%C3%B6rderprogramme-(Inlandsf%C3%B6rderung)/PDF-Dokumente/6000000065_M_Beihilfen.pdf" rel="nofollow noopener noreferrer" target="_blank">KfW-Merkblatt</a> gelten dann 15 % für große, 20 % für mittlere und 25 % für kleine Unternehmen statt 30, 40 und 50 % auf Mehrkostenbasis. Artikel 36 für Umweltschutz und Dekarbonisierung ist ähnlich aufgebaut, mit 40 % Grundintensität und bis zu 50 %, wenn die Investition die direkten Treibhausgasemissionen vollständig beseitigt.</p>
+<p>Bei großen Infrastrukturvorhaben wie Wärmenetzen oder Wasserstoffleitungen ist die Bezugsgröße oft die Finanzierungslücke. Die Sächsische Aufbaubank berechnet sie in ihrem <a href="https://www.sab.sachsen.de/documents/60761/2620074/20240710_Merkblatt-Finanzierungsluecke-Energieinfrastruktur.pdf/ca924e65-4c47-c783-8389-f3ac13544c26?download=true&amp;t=1721055437469&amp;version=1.0" rel="nofollow noopener noreferrer" target="_blank">Merkblatt zur Finanzierungslücke für Energieinfrastruktur</a> als Differenz der Kapitalwerte zweier Szenarien. Beide enthalten Investitionen, Betriebskosten und Einnahmen über die gesamte Projektlebensdauer und werden mit dem WACC abgezinst, dem gewichteten Kapitalkostensatz aus Eigen- und Fremdkapital. Als Vergleichsfall kommen der Weiterbetrieb der Bestandslösung, eine weniger umweltfreundliche Neuinvestition oder, wo sachlich zulässig, der Verzicht auf die Investition in Frage. Die <a href="https://www.kfw.de/PDF/Download-Center/F%C3%B6rderprogramme-(Inlandsf%C3%B6rderung)/PDF-Dokumente/6000005235_293_Hinweise_Berechnung_Finanzierungsluecke.pdf" rel="nofollow noopener noreferrer" target="_blank">KfW-Berechnungshilfe zur Klimaschutzoffensive</a> gibt dafür die Formel WACC = Eigenkapitalanteil × Eigenkapitalkostensatz + Fremdkapitalanteil × Fremdkapitalkostensatz × (1 − Steuersatz) vor. Sie verlangt außerdem eine nachvollziehbare Prognose Jahr für Jahr. Für Wasserstofftransportnetze legt sie grundsätzlich 25 Jahre Nutzungsdauer fest. Hier hängt das Ergebnis an Annahmen zu Wärmepreisen, Anschlussquoten und Kapitalkosten. Stadtwerke und Kommunen, die ein Netz planen, finden die Programmlogik in unserem Leitfaden zur <a href="https://planegy.de/blog/kfw-forderung-warmenetze" target="_blank" rel="noopener">KfW-Förderung für Wärmenetze</a>.</p>
+<p>Welche Positionen innerhalb dieser Bezugsgrößen ansetzbar sind, etwa Planung, Montage, Anschluss oder Rückbau, hängt zusätzlich von der Programmrichtlinie ab. Eine Übersicht dazu bietet unser Beitrag zu <a href="https://planegy.de/blog/forderfahige-kosten-energieprojekte" target="_blank" rel="noopener">förderfähigen Kosten bei Energieprojekten</a>.</p>
+<h2 id="hochstsatze-nach-projektart-unternehmensgrosse-und-standort" tabindex="-1">Höchstsätze nach Projektart, Unternehmensgröße und Standort</h2>
+<p>Die maximale Intensität hängt laut KfW unter anderem <a href="https://www.kfw.de/PDF/Download-Center/F%C3%B6rderprogramme-(Inlandsf%C3%B6rderung)/PDF-Dokumente/6000000065_M_Beihilfen.pdf" rel="nofollow noopener noreferrer" target="_blank">von der Art des Vorhabens, der Unternehmensgröße und dem Investitionsort ab</a>. Die Tabelle fasst die wichtigsten AGVO-Sätze für Energieprojekte in der Fassung zusammen, die bis Ende 2026 gilt.</p>
+<table>
+<thead>
+<tr>
+<th>Projektart (AGVO-Artikel)</th>
+<th>Bezugsgröße</th>
+<th>Große Unternehmen</th>
+<th>Mittlere Unternehmen</th>
+<th>Kleine Unternehmen</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Erneuerbare Erzeugung inkl. Wärmepumpen, erneuerbare KWK (Art. 41)</td>
+<td>Gesamte Investitionskosten</td>
+<td>45 %</td>
+<td>55 %</td>
+<td>65 %</td>
+</tr>
+<tr>
+<td>Übrige Vorhaben nach Art. 41, z. B. sonstige hocheffiziente KWK</td>
+<td>Gesamte Investitionskosten</td>
+<td>30 %</td>
+<td>40 %</td>
+<td>50 %</td>
+</tr>
+<tr>
+<td>Effizienz, nicht gebäudebezogen (Art. 38)</td>
+<td>Investitionsmehrkosten</td>
+<td>30 %</td>
+<td>40 %</td>
+<td>50 %</td>
+</tr>
+<tr>
+<td>Effizienz, nicht gebäudebezogen (Art. 38)</td>
+<td>Gesamtkosten ohne kontrafaktisches Szenario</td>
+<td>15 %</td>
+<td>20 %</td>
+<td>25 %</td>
+</tr>
+<tr>
+<td>Umweltschutz und Dekarbonisierung (Art. 36)</td>
+<td>Mehrkosten gegenüber kontrafaktischem Szenario</td>
+<td>40 % (50 % bei vollständiger Emissionsminderung)</td>
+<td>50 % (60 %)</td>
+<td>60 % (70 %)</td>
+</tr>
+</tbody>
+</table>
+<p>Die Aufschläge für kleine (+20 Prozentpunkte) und mittlere Unternehmen (+10) stehen in den Artikeln <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02014R0651-20230701" rel="nofollow noopener noreferrer" target="_blank">36, 38 und 41 der AGVO</a>. Liegt der Standort in einem Fördergebiet, kommen bei Gebieten nach Artikel 107 Absatz 3 Buchstabe a AEUV 15 Punkte und bei Gebieten nach Buchstabe c 5 Punkte hinzu. In Deutschland sind das vor allem strukturschwache Regionen, die die Regionalförderkarte ausweist. Vergibt ein Programm die Mittel über eine wettbewerbliche Ausschreibung, sind bis zu 100 % möglich. Die Programmrichtlinie kann aber niedrigere Quoten festlegen als die AGVO erlaubt. Die Förderquote des Programms und die beihilfe­rechtliche Obergrenze sind deshalb zwei verschiedene Grenzen, und Sie müssen beide einhalten.</p>
+<p>Kleines oder mittleres Unternehmen sind Sie nach EU-Definition, wenn Sie <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02014R0651-20230701" rel="nofollow noopener noreferrer" target="_blank">weniger als 250 Beschäftigte und höchstens 50 Mio. € Umsatz oder höchstens 43 Mio. € Bilanzsumme haben</a>. Als kleines Unternehmen gelten Sie mit weniger als 50 Beschäftigten und höchstens 10 Mio. € Umsatz oder Bilanzsumme. Partner- und verbundene Unternehmen werden mitgezählt. Ein Betrieb mit 120 Mitarbeitenden, der zu einer großen Gruppe gehört, rechnet deshalb mit den Sätzen für große Unternehmen.</p>
+<h2 id="rechenbeispiel-abwarmenutzung-in-einem-mittleren-betrieb" tabindex="-1">Rechenbeispiel: Abwärmenutzung in einem mittleren Betrieb</h2>
+<p>Ein Lebensmittelhersteller mit 180 Beschäftigten und 38 Mio. € Umsatz, ohne Konzernverbund, will die Abwärme seiner Kälte- und Druckluftanlagen nutzen. Geplant sind Wärmetauscher, ein Pufferspeicher und eine neue Regelung für 1.200.000 € netto. Der Betrieb kann die Vorsteuer abziehen, die Umsatzsteuer bleibt also außen vor. Ohne Förderung hätte er nach Branchenpraxis nur einfache Wärmetauscher ohne Speicher und Regelung eingebaut, für 700.000 €. Das Projekt fällt unter Artikel 38, das Unternehmen ist ein mittleres.</p>
+<p>Rechenweg A setzt die Mehrkosten an: 1.200.000 € − 700.000 € = 500.000 € beihilfefähige Kosten, davon 40 %, also höchstens 200.000 € Beihilfe. Rechenweg B nimmt die Gesamtkosten ohne kontrafaktisches Szenario: 1.200.000 € × 20 % = höchstens 240.000 € Beihilfe. Weg B bringt hier 40.000 € mehr und erspart die Begründung des Vergleichsszenarios. Bei einem kleineren Abstand zwischen geförderter und Standardlösung dreht sich das Ergebnis. Lägen die Kosten der Standardlösung bei 300.000 €, ergäben die Mehrkosten von 900.000 € × 40 % ganze 360.000 €, und Weg A wäre klar besser.</p>
+<p>Jetzt die Kumulierung. Der Betrieb bekommt einen Zuschuss von 180.000 € und zusätzlich einen Förderkredit, dessen Beihilfewert laut Zusage 50.000 € beträgt. Zusammen sind das 230.000 €. Auf Weg B ergibt das 230.000 € ÷ 1.200.000 € × 100 = 19,2 % und bleibt unter den erlaubten 20 %. Auf Weg A wären es 230.000 € ÷ 500.000 € × 100 = 46 %, und damit wären die 40 % überschritten. Dieselbe Förderkombination ist also auf dem einen Weg zulässig und auf dem anderen nicht. Welchen Weg Sie gehen dürfen, legt die Programmrichtlinie fest. Lässt sie beide zu, sollten Sie das vor dem Antrag durchrechnen und nicht erst, wenn der zweite Fördertopf dazukommt. Welche KfW-Programme für solche Effizienzmaßnahmen in Frage kommen, steht in unserem Beitrag zur <a href="https://planegy.de/blog/kfw-energieeffizienz-unternehmen" target="_blank" rel="noopener">KfW-Energieeffizienz für Unternehmen</a>.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-20616/1797328913241_Beihilfeintensitat-zweier-Forderwege-im-Vergleich.jpeg" alt="Beihilfeintensität zweier Förderwege im Vergleich"></p>
+<h2 id="welche-regeln-zum-jahreswechsel-20262027-gelten" tabindex="-1">Welche Regeln zum Jahreswechsel 2026/2027 gelten</h2>
+<p>Die AGVO von 2014 gilt laut Kommission <a href="https://germany.representation.ec.europa.eu/nachrichten-und-veranstaltungen/pressemitteilungen/staatliche-beihilfen-konsultation-zum-entwurf-der-neu-gefassten-allgemeinen-2026-02-25_de" rel="nofollow noopener noreferrer" target="_blank">bis zum 31. Dezember 2026</a>. Den Entwurf einer neu gefassten, vereinfachten AGVO hat die Kommission im Februar 2026 zur Konsultation gestellt. Nach ihrer <a href="https://competition-policy.ec.europa.eu/state-aid/gber-review_en" rel="nofollow noopener noreferrer" target="_blank">Planung zur AGVO-Überarbeitung</a> soll die neue Fassung Ende 2026 beschlossen werden und am 1. Januar 2027 in Kraft treten. Förderprogramme, die bis Ende 2026 auf Grundlage der alten AGVO eingeführt wurden, bleiben nach deren Artikel 58 Absatz 4 noch <a href="https://www.regjeringen.no/no/aktuelt/overgang-til-ny-gruppeunntaksforordning-for-offentleg-stotte-gber/id3192815/" rel="nofollow noopener noreferrer" target="_blank">sechs Monate von der Anmeldepflicht freigestellt</a>. Danach müssen sie an die neue Verordnung angepasst sein.</p>
+<p>Für Ihre Rechnung heißt das: Maßgeblich ist die Fassung, auf die sich die Förderrichtlinie und Ihr Bescheid stützen. Ein im Herbst 2026 bewilligtes Vorhaben wird nach den Sätzen der Tabelle oben abgerechnet. Bei einem Antrag im Jahr 2027 prüfen Sie zuerst, ob das Programm schon auf die neue AGVO umgestellt wurde und ob sich Bezugsgrößen oder Höchstsätze geändert haben.</p>
+<p>Daneben gibt es seit dem 25. Juni 2025 den <a href="https://competition-policy.ec.europa.eu/about/contribution-clean-just-and-competitive-transition/clean-industrial-deal-state-aid-framework-cisaf_en" rel="nofollow noopener noreferrer" target="_blank">Beihilferahmen für den Clean Industrial Deal (CISAF)</a>. Er gilt bis zum 31. Dezember 2030 und deckt unter anderem saubere Energie, industrielle Dekarbonisierung und Strompreisentlastungen für energieintensive Unternehmen ab. Er ersetzt den befristeten Krisen- und Übergangsrahmen. Nach Einschätzung des <a href="https://www.agfw.de/energiewirtschaft-recht-politik/europa-und-internationales/aktuelles-aus-dem-bereich/newsdetail/neuer-eu-beihilferahmen-clean-industry-state-aid-framework-cisaf-veroeffentlicht" rel="nofollow noopener noreferrer" target="_blank">Fernwärmeverbands AGFW</a> bleiben KUEBLL und AGVO daneben bestehen. Der CISAF vergibt selbst kein Geld. Er gibt dem Bund aber Spielraum für Programme, die die Kommission einzeln genehmigt und die eigene Intensitäten und vereinfachte Berechnungsmethoden haben können. Ein Bescheid, der sich auf einen solchen genehmigten Rahmen stützt, wird deshalb nicht mit der AGVO-Tabelle abgerechnet.</p>
+<h2 id="wie-wir-forderprojekte-durchrechnen" tabindex="-1">Wie wir Förderprojekte durchrechnen</h2>
+<p>Im Förderservice von PLANEGY suchen wir die passenden Programme aus BEW, KfW, BAFA und EU-Töpfen und begleiten den Antrag bis zur Bewilligung. Wir haben bereits Förderungen bis zu 1,2 Millionen Euro gesichert. Weil wir technologieoffen und ohne eigene Produkte oder Herstellerinteressen arbeiten, vergleichen wir die technischen Varianten neutral, mit Blick auf Wirtschaftlichkeit, Genehmigungsfähigkeit und den Förderrahmen, den jede Variante öffnet.</p>
+<p><img src="https://csuxjmfbwmkxiegfpljm.supabase.co/storage/v1/object/public/blog-images/organization-20616/1783501985791_planegy.jpg" alt="PLANEGY"></p>
+<p>Sie planen eine Anlage, ein Wärmenetz oder eine Effizienzmaßnahme und möchten wissen, welche Förderung realistisch ist? Unsere <a href="https://planegy.de/leistungen" target="_blank" rel="noopener">Leistungen in Förderung, Energieanlagen und Genehmigung</a> beschreiben, wie wir Projekte von der Analyse bis zur Umsetzung begleiten. Kommunen finden das Angebot zur Wärmeplanung auf unserer Seite für <a href="https://planegy.de/kommunen" target="_blank" rel="noopener">Städte und Gemeinden</a>, Energieversorger auf der Seite für <a href="https://planegy.de/stadtwerke" target="_blank" rel="noopener">Stadtwerke</a>.</p>
+<h2 id="unsere-sicht-auf-die-beihilfeintensitat" tabindex="-1">Unsere Sicht auf die Beihilfeintensität</h2>
+<blockquote>
+<p>Die Formel ist ein Bruch, und die Arbeit steckt in den Annahmen dahinter. Wer zuerst die Technik festlegt und danach nach Förderung sucht, verschenkt oft den Teil, der beihilfe­rechtlich am meisten bringt. Ob eine Lösung unter Artikel 41 mit Gesamtkosten fällt oder unter Artikel 38 mit Mehrkosten, ist eine Folge der Anlagenkonzeption und lässt sich im Antrag nicht mehr ändern.</p>
+<p>Deshalb legen wir technische Varianten und Förderrahmen nebeneinander, bevor eine Entscheidung fällt. Wir bevorzugen dabei keine Technologie. Eine Wärmepumpe, ein Nahwärmenetz, ein BHKW oder BioLPG als Brückentechnologie werden jeweils mit ihren tatsächlichen Kosten, Genehmigungsanforderungen und Förderquoten bewertet. Erst danach steht fest, welche Variante sich für Ihren Betrieb oder Ihre Gemeinde wirklich rechnet.</p>
+<p>Ein kontrafaktisches Szenario muss technisch glaubwürdig und wirtschaftlich belegt sein, eine Finanzierungslücke über zwanzig Jahre nachvollziehbar. Beides schreibt man nicht über Nacht, und beides verbinden wir mit der technischen, wirtschaftlichen und regulatorischen Erfahrung aus über 20 Jahren im Energiesektor.</p>
+<p><em>Alexios Donas</em></p>
+</blockquote>
+<h2 id="haufige-fragen-zur-beihilfeintensitat" tabindex="-1">Häufige Fragen zur Beihilfeintensität</h2>
+<h3 id="rechne-ich-mit-brutto-oder-nettobetragen" tabindex="-1">Rechne ich mit Brutto- oder Nettobeträgen?</h3>
+<p>Sie rechnen mit Beträgen vor Abzug von Steuern und Abgaben. Umsatzsteuer, die Sie als Vorsteuer zurückerhalten, gehört nicht in die beihilfefähigen Kosten. Für ein vorsteuerabzugsberechtigtes Unternehmen heißt das in der Praxis: netto.</p>
+<h3 id="was-ist-der-unterschied-zwischen-forderquote-und-beihilfeintensitat" tabindex="-1">Was ist der Unterschied zwischen Förderquote und Beihilfeintensität?</h3>
+<p>Die Förderquote legt fest, wie viel ein einzelnes Programm von Ihren förderfähigen Kosten übernimmt. Die Beihilfeintensität ist die beihilfe­rechtliche Obergrenze für alle Beihilfen zusammen, die in dieselben Kosten fließen. Ein Programm mit 30 % Förderquote kann also trotzdem an der Grenze scheitern, wenn schon ein anderer Zuschuss oder ein Förderkredit auf dem Projekt liegt.</p>
+<h3 id="kann-ich-bundes-und-landesforderung-fur-dasselbe-projekt-kombinieren" tabindex="-1">Kann ich Bundes- und Landesförderung für dasselbe Projekt kombinieren?</h3>
+<p>Ja, wenn die Summe aller Beihilfewerte für dieselben beihilfefähigen Kosten unter der einschlägigen Höchstintensität bleibt und beide Programme die Kombination zulassen. Förderkredite zählen dabei nur mit ihrem abgezinsten Zinsvorteil. Rechnen Sie die Kombination vor dem ersten Antrag durch, denn eine spätere Anpassung ist kaum möglich.</p>
+<h3 id="gilt-fur-de-minimis-forderungen-auch-eine-beihilfeintensitat" tabindex="-1">Gilt für De-minimis-Förderungen auch eine Beihilfeintensität?</h3>
+<p>Bei De-minimis-Beihilfen zählt vor allem der Höchstbetrag von 300.000 € je Unternehmen in drei rollierenden Jahren, verbundene Unternehmen zusammengerechnet. Einzelne Programme legen zusätzlich eigene Förderquoten fest. Wollen Sie De-minimis-Beihilfen mit AGVO-Förderungen für dieselben Kosten kombinieren, darf die Summe die AGVO-Höchstintensität nicht überschreiten.</p>
+<h3 id="welche-rolle-spielt-die-finanzierungslucke" tabindex="-1">Welche Rolle spielt die Finanzierungslücke?</h3>
+<p>Bei manchen Programmen für Energieinfrastruktur, etwa für Wärmenetze, ist die Finanzierungslücke die Obergrenze der Förderung. Sie ergibt sich aus der Differenz der Kapitalwerte von geplantem und kontrafaktischem Szenario über die Projektlebensdauer, abgezinst mit dem WACC. Die Förderung darf diese Lücke nicht übersteigen, auch wenn die Förderquote rechnerisch mehr hergäbe.</p>
+<h2 id="quellen" tabindex="-1">Quellen</h2>
+<p><a href="https://www.kfw.de/PDF/Download-Center/F%C3%B6rderprogramme-(Inlandsf%C3%B6rderung)/PDF-Dokumente/6000000065_M_Beihilfen.pdf" rel="nofollow noopener noreferrer" target="_blank">KfW: Allgemeines Merkblatt zu Beihilfen (Stand 10.12.2025)</a></p>
+<p><a href="https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=CELEX%3A52022XC0218%2803%29" rel="nofollow noopener noreferrer" target="_blank">EU-Kommission: Leitlinien für Klima-, Umweltschutz- und Energiebeihilfen 2022 (KUEBLL)</a></p>
+<p><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX%3A02014R0651-20230701" rel="nofollow noopener noreferrer" target="_blank">EUR-Lex: Verordnung (EU) Nr. 651/2014 (AGVO), konsolidierte Fassung 01.07.2023</a></p>
+<p><a href="https://eur-lex.europa.eu/eli/reg/2023/2831/oj?locale=de" rel="nofollow noopener noreferrer" target="_blank">EUR-Lex: De-minimis-Verordnung (EU) 2023/2831</a></p>
+<p><a href="https://www.sab.sachsen.de/documents/60761/2620074/20240710_Merkblatt-Finanzierungsluecke-Energieinfrastruktur.pdf/ca924e65-4c47-c783-8389-f3ac13544c26?download=true&amp;t=1721055437469&amp;version=1.0" rel="nofollow noopener noreferrer" target="_blank">SAB: Merkblatt zur Berechnung der Finanzierungslücke für Energieinfrastruktur</a></p>
+<p><a href="https://www.kfw.de/PDF/Download-Center/F%C3%B6rderprogramme-(Inlandsf%C3%B6rderung)/PDF-Dokumente/6000005235_293_Hinweise_Berechnung_Finanzierungsluecke.pdf" rel="nofollow noopener noreferrer" target="_blank">KfW: Hinweise zur Berechnung der Finanzierungslücke, Klimaschutzoffensive für Unternehmen</a></p>
+<p><a href="https://germany.representation.ec.europa.eu/nachrichten-und-veranstaltungen/pressemitteilungen/staatliche-beihilfen-konsultation-zum-entwurf-der-neu-gefassten-allgemeinen-2026-02-25_de" rel="nofollow noopener noreferrer" target="_blank">Vertretung der EU-Kommission in Deutschland: Konsultation zur neu gefassten AGVO (25.02.2026)</a></p>
+<p><a href="https://competition-policy.ec.europa.eu/state-aid/gber-review_en" rel="nofollow noopener noreferrer" target="_blank">EU-Kommission: Review of the General Block Exemption Regulation</a></p>
+<p><a href="https://www.regjeringen.no/no/aktuelt/overgang-til-ny-gruppeunntaksforordning-for-offentleg-stotte-gber/id3192815/" rel="nofollow noopener noreferrer" target="_blank">Regjeringen.no: Übergang zur neuen Gruppenfreistellungsverordnung (13.11.2026)</a></p>
+<p><a href="https://competition-policy.ec.europa.eu/about/contribution-clean-just-and-competitive-transition/clean-industrial-deal-state-aid-framework-cisaf_en" rel="nofollow noopener noreferrer" target="_blank">EU-Kommission: Clean Industrial Deal State Aid Framework (CISAF)</a></p>
+<p><a href="https://www.agfw.de/energiewirtschaft-recht-politik/europa-und-internationales/aktuelles-aus-dem-bereich/newsdetail/neuer-eu-beihilferahmen-clean-industry-state-aid-framework-cisaf-veroeffentlicht" rel="nofollow noopener noreferrer" target="_blank">AGFW: Neuer EU-Beihilferahmen CISAF veröffentlicht</a></p>
+<h2 id="empfehlungen" tabindex="-1">Empfehlungen</h2>
+<ul>
+<li><a href="https://planegy.de/blog/bew-forderquote" target="_blank" rel="noopener">BEW Förderquote: Diese Fördersätze und Grenzen gelten 2026</a></li>
+<li><a href="https://planegy.de/blog/investitionsmehrkosten-berechnung-erneuerbare" target="_blank" rel="noopener">Investitionsmehrkosten berechnen: So geht es bei erneuerbaren Anlagen</a></li>
+<li><a href="https://planegy.de/blog/forderfahige-kosten-energieprojekte" target="_blank" rel="noopener">Förderfähige Kosten bei Energieprojekten: Was Sie 2026 ansetzen können</a></li>
+</ul>
+    </div>
+    <div class="cta-banner">
+      <h3>Sie haben ein Energieprojekt?</h3>
+      <p>Beschreiben Sie uns kurz Ihre Ausgangssituation. Wir prüfen gemeinsam, ob und wie PLANEGY unterstützen kann.</p>
+      <a href="/kontakt">Projekt besprechen →</a>
+    </div>
+  </article>
+  <aside class="sidebar">
+    <div class="sidebar-card author-card">
+      <div class="author-avatar"><img src="alexios-donas.jpg" alt="Alexios Donas" style="width:100%;height:100%;border-radius:50%;object-fit:cover"></div>
+      <div class="author-name">Alexios Donas</div>
+      <div class="author-role">Energieberater & Gründer PLANEGY<br/>Zertifizierter Kommunaler Wärmemanager & European Energy Manager (EUREM)</div>
+      <a href="/kontakt" class="author-cta">Projekt besprechen</a>
+    </div>
+    <div class="sidebar-card">
+      <h3>📌 Leistungen</h3>
+      <a href="/leistungen" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Alle Leistungen</a>
+      <a href="/kommunen" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Für Kommunen</a>
+      <a href="/stadtwerke" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Für Stadtwerke</a>
+      <a href="/industrie" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Für Industrie &amp; Gewerbe</a>
+    </div>
+    <div class="sidebar-card">
+      <h3>📚 Mehr entdecken</h3>
+      <p style="font-size:.82rem;color:var(--slate);line-height:1.6">Weitere Fachartikel zu Energie, Wärmeplanung und Nachhaltigkeit im PLANEGY Blog.</p>
+      <a href="/blog" style="display:block;margin-top:.8rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Alle Artikel</a>
+    </div>
+  </aside>
+</div>
+
+<footer>
+  <p>
+    <a href="/">Startseite</a>
+    <a href="/leistungen">Leistungen</a>
+    <a href="/projekte">Projekte</a>
+    <a href="/blog">Blog</a>
+    <a href="/impressum">Impressum</a>
+    <a href="/datenschutz">Datenschutz</a>
+    <a href="#cookie-einstellungen" data-consent-settings>Cookie-Einstellungen</a>
+  </p>
+  <p style="margin-top:.8rem">© 2026 PLANEGY – Alexios Donas · Waiblingen</p>
+</footer>
+
+</body>
+</html>
