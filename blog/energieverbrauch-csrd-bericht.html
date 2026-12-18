@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Energieverbrauch im CSRD-Bericht: Angaben, Regeln, Rechenweg – PLANEGY</title>
+  <meta name="description" content="Welche Energiekennzahlen der CSRD-Bericht nach ESRS E1 verlangt und wie Sie MWh, Heizwert und Ökostrom richtig erfassen. Mit Rechenbeispiel aus einem Werk." />
+  <meta name="author" content="Alexios Donas, PLANEGY" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Energieverbrauch im CSRD-Bericht: Angaben, Regeln, Rechenweg" />
+  <meta property="og:description" content="Welche Energiekennzahlen der CSRD-Bericht nach ESRS E1 verlangt und wie Sie MWh, Heizwert und Ökostrom richtig erfassen. Mit Rechenbeispiel aus einem Werk." />
+  <meta property="og:image" content="https://planegy.de/assets/og-planegy.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="PLANEGY, Ingenieurbüro für Energieplanung" />
+  <meta property="og:url" content="https://planegy.de/blog/energieverbrauch-csrd-bericht" />
+  <meta property="og:site_name" content="PLANEGY" />
+  <meta property="og:locale" content="de_DE" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://planegy.de/assets/og-planegy.png" />
+  <link rel="canonical" href="https://planegy.de/blog/energieverbrauch-csrd-bericht" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "mainEntityOfPage": { "@type": "WebPage", "@id": "https://planegy.de/blog/energieverbrauch-csrd-bericht" },
+    "headline": "Energieverbrauch im CSRD-Bericht: Angaben, Regeln, Rechenweg",
+    "author": { "@type": "Person", "name": "Alexios Donas" },
+    "publisher": { "@type": "Organization", "name": "PLANEGY", "url": "https://planegy.de" },
+    "datePublished": "2026-12-18",
+    "dateModified": "2026-12-18",
+    "description": "Welche Energiekennzahlen der CSRD-Bericht nach ESRS E1 verlangt und wie Sie MWh, Heizwert und Ökostrom richtig erfassen. Mit Rechenbeispiel aus einem Werk."
+  }
+  </script>
+  <script src="/assets/consent.js" defer></script>
+  <link rel="stylesheet" href="/assets/fonts.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%231a7fd4'/><text y='.9em' font-size='75' x='12'>⚡</text></svg>" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --blue:#1a7fd4; --blue-l:#3b9ae1; --blue-d:#1565b0; --navy:#0d2b5e; --slate:#64748b; --border:#e2e8f0; --off:#f8fafc; }
+    html { scroll-behavior: smooth; }
+    body { font-family:'Inter',sans-serif; color:var(--navy); background:#fff; -webkit-font-smoothing:antialiased; }
+    nav { background:var(--navy); padding:0 5%; display:flex; align-items:center; justify-content:space-between; height:70px; position:sticky; top:0; z-index:100; }
+    .nav-logo { font-family:'DM Sans',sans-serif; font-size:1.4rem; font-weight:800; color:#fff; text-decoration:none; letter-spacing:-.5px; }
+    .nav-logo span { color:var(--blue-l); }
+    .nav-back { font-size:.85rem; color:rgba(255,255,255,.6); text-decoration:none; display:flex; align-items:center; gap:.4rem; transition:color .2s; }
+    .nav-back:hover { color:#fff; }
+    .article-hero { background:linear-gradient(135deg,#3b0764,#7c3aed); padding:70px 5% 60px; position:relative; overflow:hidden; }
+    .article-hero::before { content:"📊"; position:absolute; right:8%; top:50%; transform:translateY(-50%); font-size:14rem; opacity:.07; line-height:1; pointer-events:none; }
+    .hero-inner { max-width:860px; margin:0 auto; position:relative; z-index:1; }
+    .breadcrumb { display:flex; align-items:center; gap:.5rem; margin-bottom:1.5rem; font-size:.8rem; }
+    .breadcrumb a { color:rgba(255,255,255,.5); text-decoration:none; }
+    .breadcrumb a:hover { color:rgba(255,255,255,.9); }
+    .breadcrumb span { color:rgba(255,255,255,.3); }
+    .article-cat { display:inline-block; background:#7c3aed; color:#fff; font-size:.72rem; font-weight:700; padding:.3rem .8rem; border-radius:4px; text-transform:uppercase; letter-spacing:.06em; margin-bottom:1rem; }
+    .article-hero h1 { font-family:'DM Sans',sans-serif; font-size:clamp(1.6rem,3.5vw,2.4rem); font-weight:800; color:#fff; line-height:1.15; letter-spacing:-.02em; margin-bottom:1rem; }
+    .article-meta { display:flex; align-items:center; gap:1.5rem; flex-wrap:wrap; }
+    .article-meta span { font-size:.82rem; color:rgba(255,255,255,.55); }
+    .article-meta strong { color:rgba(255,255,255,.8); }
+    .article-layout { max-width:1100px; margin:0 auto; padding:60px 5% 80px; display:grid; grid-template-columns:1fr 280px; gap:4rem; align-items:start; }
+    .article-body { min-width:0; }
+    .prose h2 { font-family:'DM Sans',sans-serif; font-size:1.4rem; font-weight:800; color:var(--navy); margin:2.5rem 0 .8rem; padding-bottom:.5rem; border-bottom:2px solid var(--blue); display:inline-block; }
+    .prose h3 { font-size:1.05rem; font-weight:700; color:var(--navy); margin:1.5rem 0 .5rem; }
+    .prose p { font-size:.97rem; color:#374151; line-height:1.85; margin-bottom:1rem; }
+    .prose ul,.prose ol { padding-left:1.5rem; margin-bottom:1rem; }
+    .prose li { font-size:.95rem; color:#374151; line-height:1.75; margin-bottom:.4rem; }
+    .prose strong { color:var(--navy); font-weight:700; }
+    .prose a { color:var(--blue); text-decoration:none; }
+    .prose a:hover { text-decoration:underline; }
+    .prose table { width:100%; border-collapse:collapse; margin:1.5rem 0; font-size:.88rem; }
+    .prose th { background:var(--navy); color:#fff; padding:.75rem 1rem; text-align:left; font-weight:600; }
+    .prose td { padding:.65rem 1rem; border-bottom:1px solid var(--border); color:#374151; }
+    .prose tr:nth-child(even) td { background:var(--off); }
+    .sidebar { position:sticky; top:90px; }
+    .sidebar-card { background:var(--off); border:1px solid var(--border); border-radius:14px; padding:1.5rem; margin-bottom:1.2rem; }
+    .sidebar-card h3 { font-family:'DM Sans',sans-serif; font-size:.95rem; font-weight:800; color:var(--navy); margin-bottom:1rem; }
+    .author-card { text-align:center; }
+    .author-avatar { width:70px; height:70px; border-radius:50%; background:linear-gradient(135deg,var(--navy),var(--blue)); display:flex; align-items:center; justify-content:center; font-size:2rem; margin:0 auto 1rem; }
+    .author-name { font-weight:700; font-size:.92rem; color:var(--navy); }
+    .author-role { font-size:.78rem; color:var(--slate); margin-top:.2rem; }
+    .author-cta { display:block; margin-top:1rem; background:var(--blue); color:#fff; text-decoration:none; padding:.6rem; border-radius:8px; font-size:.82rem; font-weight:700; text-align:center; transition:background .2s; }
+    .author-cta:hover { background:var(--blue-d); }
+    .cta-banner { background:linear-gradient(135deg,var(--navy),#1a4a8a); border-radius:16px; padding:2.5rem; margin-top:3rem; text-align:center; }
+    .cta-banner h3 { font-family:'DM Sans',sans-serif; font-size:1.2rem; font-weight:800; color:#fff; margin-bottom:.5rem; }
+    .cta-banner p { color:rgba(255,255,255,.6); font-size:.88rem; margin-bottom:1.2rem; }
+    .cta-banner a { background:var(--blue); color:#fff; text-decoration:none; padding:.75rem 1.5rem; border-radius:10px; font-weight:700; font-size:.9rem; display:inline-block; transition:background .2s; }
+    .cta-banner a:hover { background:var(--blue-d); }
+    footer { background:var(--navy); padding:30px 5%; text-align:center; }
+    footer p { font-size:.82rem; color:rgba(255,255,255,.4); }
+    footer a { color:rgba(255,255,255,.5); text-decoration:none; margin:0 .7rem; }
+    footer a:hover { color:var(--blue-l); }
+    @media(max-width:900px) { .article-layout { grid-template-columns:1fr; } .sidebar { position:static; } }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="/" class="nav-logo">PLAN<span>EGY</span></a>
+  <a href="/blog" class="nav-back">← Zurück zum Blog</a>
+</nav>
+
+<div class="article-hero">
+  <div class="hero-inner">
+    <div class="breadcrumb">
+      <a href="/">Startseite</a>
+      <span>/</span>
+      <a href="/blog">Blog</a>
+      <span>/</span>
+      <span style="color:rgba(255,255,255,.7)">Energieverbrauch im CSRD-Bericht: Angaben, Regeln, Rechenweg</span>
+    </div>
+    <div class="article-cat">ESG / CSRD</div>
+    <h1>Energieverbrauch im CSRD-Bericht: Angaben, Regeln, Rechenweg</h1>
+    <div class="article-meta">
+      <span>📅 <strong>Dezember 2026</strong></span>
+      <span>⏱ <strong>13 Min. Lesezeit</strong></span>
+      <span>👤 <strong>Alexios Donas</strong>, PLANEGY</span>
+    </div>
+  </div>
+</div>
+
+<div class="article-layout">
+  <article class="article-body">
+    <div class="prose">
+      
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-20616/1797418928326_Mitarbeiterin-pruft-Gasrechnung-fur-CSRD-Energiebilanz.jpeg" alt="Eine Mitarbeiterin prüft eine Gasrechnung für die Energiebilanz im Rahmen der CSRD."></p>
+<p>Im CSRD-Bericht steht Ihr Energieverbrauch als Gesamtwert in Megawattstunden, aufgeteilt nach fossilen, nuklearen und erneuerbaren Quellen. Aus dieser Zahl rechnen Prüfer, Banken und Großkunden Ihre Scope-1- und Scope-2-Emissionen weiter. Die Summe zu bilden ist selten das Problem. Schwierig wird der Weg dorthin: Die Gasrechnung weist Brennwert statt Heizwert aus, der BHKW-Strom wird doppelt gezählt, und Ökostrom läuft ohne vertraglichen Nachweis als erneuerbar mit. Bauen Sie Ihre Energiedaten einmal nach den Regeln der ESRS auf, können Sie dieselbe Basis für Energieaudit, ISO 50001 und Förderanträge verwenden. An genau dieser Stelle setzen wir bei PLANEGY an, mit Energieaudits nach EN 16247 und automatisiertem ESG-Reporting mit KPI-Dashboards und ERP-Integration.</p>
+<div data-blg-cta="after_tldr" data-blg-cta-layout="split" style="margin:28px 0;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;box-sizing:border-box;"><div style="border-radius:26px;padding:min(22px,3.2vw);background:radial-gradient(circle at 100% 0%,#d6e8f7 0 150px,rgba(255,255,255,0) 151px),radial-gradient(circle at 0% 100%,#d6e8f7 0 130px,rgba(255,255,255,0) 131px),linear-gradient(180deg,#e4f0fa 0%,#f1f7fc 100%);"><div style="background:#ffffff;border-radius:18px;box-shadow:0 12px 34px rgba(0,0,0,0.13);overflow:hidden;"><div style="display:flex;flex-wrap:wrap;"><div style="flex:1 0 36%;min-width:220px;box-sizing:border-box;padding:30px 76px 30px 26px;color:#ffffff;background:linear-gradient(104deg,#0c3c65 0%,#07233a 82%,rgba(0,0,0,0) 82.15%);"><div style="margin:0 0 14px;"><span style="display:inline-block;max-width:100%;box-sizing:border-box;border-radius:999px;padding:6px 13px;font-size:12px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;line-height:1.3;background:#ffffff;color:#0f4b7e;">PLANEGY</span></div><div style="font-size:12px;opacity:0.75;">planegy.de</div></div><div style="flex:999 1 300px;min-width:0;padding:30px 28px;"><div style="font-size:23px;font-weight:800;line-height:1.2;letter-spacing:-0.01em;color:#1f2937;margin:0;">Energiedaten für CSRD und ESG ordnen</div><div style="font-size:15px;line-height:1.55;color:#64748b;margin:0 0 22px;">PLANEGY unterstützt Sie mit Energieberatung und automatisiertem ESG-Reporting dabei, Energiedaten für Ihre Nachhaltigkeitsberichterstattung aufzubereiten.</div><a href="https://planegy.de/leistungen" style="display:inline-flex;align-items:center;gap:9px;border-radius:10px;font-weight:700;font-size:15px;text-decoration:none;padding:13px 22px 13px 26px;background:#1A7FD4;color:#ffffff;">ESG &amp; Nachhaltigkeit<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="display:block;flex:0 0 auto;"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></div></div></div></div></div>
+<h2 id="kurz-gesagt" tabindex="-1">Kurz gesagt</h2>
+<ul>
+<li>Pflicht ist der Gesamtenergieverbrauch der eigenen Geschäftstätigkeit in MWh, aufgeteilt nach fossil, nuklear und erneuerbar. Unternehmen aus klimaintensiven Sektoren schlüsseln die fossilen Träger weiter auf.</li>
+<li>Verbuchen Sie alles als Endenergie auf Basis des unteren Heizwerts. Weil deutsche Gasrechnungen den Brennwert ausweisen, liegt der Gaswert ohne Umrechnung rund 10 % zu hoch.</li>
+<li>Ökostrom gilt nur dann als erneuerbar, wenn ein Vertrag oder ein Herkunftsnachweis das belegt. Selbst erzeugte Energie zählen Sie nur einmal, und verkaufte Energie dürfen Sie nicht gegenrechnen.</li>
+<li>Berichtspflichtig sind künftig Unternehmen mit mehr als 1.000 Beschäftigten und mehr als 450 Mio. Euro Umsatz. Ihre Lieferanten fragen trotzdem nach der Energiezahl, und zwar nach dem freiwilligen KMU-Standard.</li>
+<li>Dieselben Daten brauchen Sie für das Energieeffizienzgesetz, für ISO 50001 und für Förderanträge. Sinnvoll ist deshalb eine einzige, prüffähige Datenbasis.</li>
+</ul>
+<h2 id="inhaltsverzeichnis" tabindex="-1">Inhaltsverzeichnis</h2>
+<ul>
+<li><a href="#welche-energieangaben-der-csrd-bericht-verlangt">Welche Energieangaben der CSRD-Bericht verlangt</a></li>
+<li><a href="#wer-berichten-muss-und-warum-der-mittelstand-trotzdem-zahlen-liefert">Wer berichten muss und warum der Mittelstand trotzdem Zahlen liefert</a></li>
+<li><a href="#die-rechenregeln-an-denen-energiezahlen-scheitern">Die Rechenregeln, an denen Energiezahlen scheitern</a></li>
+<li><a href="#rechenbeispiel-ein-werk-zwei-ergebnisse">Rechenbeispiel: ein Werk, zwei Ergebnisse</a></li>
+<li><a href="#so-bauen-sie-eine-pruffahige-energiedatenbasis-auf">So bauen Sie eine prüffähige Energiedatenbasis auf</a></li>
+<li><a href="#eine-datenbasis-fur-csrd-energieeffizienzgesetz-und-forderung">Eine Datenbasis für CSRD, Energieeffizienzgesetz und Förderung</a></li>
+<li><a href="#energiedaten-und-csrd-bericht-aus-einer-hand">Energiedaten und CSRD-Bericht aus einer Hand</a></li>
+<li><a href="#unsere-sicht-auf-die-energiezahl-im-bericht">Unsere Sicht auf die Energiezahl im Bericht</a></li>
+<li><a href="#haufige-fragen-zum-energieverbrauch-im-csrd-bericht">Häufige Fragen zum Energieverbrauch im CSRD-Bericht</a></li>
+<li><a href="#quellen">Quellen</a></li>
+</ul>
+<h2 id="welche-energieangaben-der-csrd-bericht-verlangt" tabindex="-1">Welche Energieangaben der CSRD-Bericht verlangt</h2>
+<p>Die Energieangaben stehen im Klimastandard ESRS E1. Die EU hat die Standards im Omnibus-Verfahren überarbeitet und vereinfacht. Die neue Fassung wurde als <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1563" rel="nofollow noopener noreferrer" target="_blank">Delegierte Verordnung (EU) 2026/1563</a> am 21. September 2026 im Amtsblatt veröffentlicht und gilt für Geschäftsjahre ab dem 1. Januar 2027. Nach der Angabepflicht E1-7 der überarbeiteten Fassung geben Sie <a href="https://justreporting.eu/rechtsakte/esrs/2026-1563/de/e1/" rel="nofollow noopener noreferrer" target="_blank">den Gesamtenergieverbrauch Ihrer eigenen Geschäftstätigkeit in MWh</a> an, aufgeschlüsselt nach fossilen, nuklearen und erneuerbaren Quellen.</p>
+<p>Unternehmen aus klimaintensiven Sektoren müssen mehr liefern. Ihren fossilen Verbrauch teilen sie auf in Kohle, Erdöl und Erdölerzeugnisse, Erdgas, sonstige fossile Quellen sowie zugekauften Strom, Wärme, Dampf oder Kälte aus fossiler Erzeugung. Wer selbst Energie erzeugt, weist die erneuerbare und die nicht erneuerbare Erzeugung getrennt aus. Als klimaintensiv gelten unter anderem <a href="https://www.bifa.de/fileadmin/_migrated/pics/bifa-Texte/bifa-Text_Nr.74_ESRS_online.pdf" rel="nofollow noopener noreferrer" target="_blank">Verarbeitendes Gewerbe, Energieversorgung, Wasser- und Abfallwirtschaft, Baugewerbe, Handel, Verkehr und Lagerei sowie das Grundstücks- und Wohnungswesen</a>. Damit gehören die meisten Industriebetriebe und alle Stadtwerke dazu.</p>
+<table>
+<thead>
+<tr>
+<th>Angabe</th>
+<th>Wer sie liefert</th>
+<th>Inhalt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gesamtenergieverbrauch</td>
+<td>alle berichtenden Unternehmen</td>
+<td>MWh, aufgeteilt nach fossil, nuklear, erneuerbar</td>
+</tr>
+<tr>
+<td>Fossile Aufschlüsselung</td>
+<td>klimaintensive Sektoren</td>
+<td>Kohle, Öl, Erdgas, sonstige fossile Quellen, zugekaufte fossile Energie</td>
+</tr>
+<tr>
+<td>Eigenerzeugung</td>
+<td>Unternehmen mit eigener Erzeugung</td>
+<td>erneuerbar und nicht erneuerbar getrennt, in MWh</td>
+</tr>
+<tr>
+<td>Methode beim Strom</td>
+<td>alle</td>
+<td>Angabe, ob markt- oder standortbezogen bilanziert wird</td>
+</tr>
+<tr>
+<td>Energieintensität (ursprüngliche ESRS)</td>
+<td>klimaintensive Sektoren</td>
+<td>MWh je Euro Nettoumsatz aus diesen Sektoren</td>
+</tr>
+</tbody>
+</table>
+<p>Die Energieintensität stammt aus der <a href="https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?qid=1782107706625&amp;uri=OJ%3AL_202302772" rel="nofollow noopener noreferrer" target="_blank">ursprünglichen Fassung der ESRS von 2023</a>. Dort teilen Sie den Energieverbrauch aus klimaintensiven Tätigkeiten durch die Nettoumsatzerlöse aus genau diesen Tätigkeiten. Den Umsatz müssen Sie mit dem Jahresabschluss abstimmen. Die Kennzahl ist für Unternehmen wichtig, die bis einschließlich Geschäftsjahr 2026 nach der alten Fassung berichten. Welche Klimaangaben insgesamt dazugehören, haben wir in unserem Beitrag zu den <a href="https://planegy.de/blog/esrs-e1-anforderungen" target="_blank" rel="noopener">Anforderungen nach ESRS E1</a> zusammengestellt.</p>
+<h2 id="wer-berichten-muss-und-warum-der-mittelstand-trotzdem-zahlen-liefert" tabindex="-1">Wer berichten muss und warum der Mittelstand trotzdem Zahlen liefert</h2>
+<p>Durch das Omnibus-Paket ist der Kreis der Pflichtigen kleiner geworden. Berichten müssen nach der <a href="https://rdb.manz.at/document/eu.32026L0470" rel="nofollow noopener noreferrer" target="_blank">Richtlinie (EU) 2026/470</a> künftig nur noch Unternehmen mit mehr als 450 Mio. Euro Nettoumsatz und im Durchschnitt mehr als 1.000 Beschäftigten. Die sogenannten Welle-1-Unternehmen berichten für die Geschäftsjahre 2024 bis 2026, die großen Unternehmen nach den neuen Schwellen <a href="https://www.ihk.de/lippe-detmold/hauptnavigation/beraten-und-informieren/umweltschutz/aktuelles1/csrd-anforderungen-an-nachhaltigkeitsberichte-5553554" rel="nofollow noopener noreferrer" target="_blank">ab dem Geschäftsjahr 2027</a>.</p>
+<p>In Deutschland fehlt noch das Umsetzungsgesetz. Am 8. Dezember 2026 hat die Bundesregierung <a href="https://www.drsc.de/news/csrd-kleine-anfrage-der-gruenen-fraktion-zum-stand-der-umsetzung-in-deutschland-beantwortet/" rel="nofollow noopener noreferrer" target="_blank">eine Kleine Anfrage zur fehlenden CSRD-Umsetzung beantwortet</a>. Bis das Gesetz in Kraft ist, gelten <a href="https://csrdreporting.net/de/countries/germany/" rel="nofollow noopener noreferrer" target="_blank">die bisherigen HGB-Regeln zur nichtfinanziellen Erklärung</a>, und für die Omnibus-Änderungen läuft die EU-Frist bis zum 19. März 2027. Am Inhalt der Energieangabe ändert das nichts. Die Rechenregeln stehen in einer EU-Verordnung und gelten unmittelbar, sobald Sie nach ESRS berichten.</p>
+<p>Viele Mittelständler halten das Thema damit für erledigt, bis der erste Fragebogen eines Großkunden kommt. Für Lieferanten gilt deshalb ab Geschäftsjahren ab dem 1. Januar 2027 eine Obergrenze für Datenanfragen, der sogenannte Value-Chain-Cap. Unternehmen mit weniger als 1.000 Beschäftigten <a href="https://www.ihk.de/lippe-detmold/hauptnavigation/beraten-und-informieren/umweltschutz/aktuelles1/csrd-anforderungen-an-nachhaltigkeitsberichte-5553554" rel="nofollow noopener noreferrer" target="_blank">dürfen Anfragen ablehnen, die über den freiwilligen Standard hinausgehen</a>. Die Energiezahl steckt allerdings schon in diesem Standard. Das Basismodul B3 des <a href="https://ec.europa.eu/finance/docs/law/250730-recommendation-vsme-annex-1_de.pdf" rel="nofollow noopener noreferrer" target="_blank">KMU-Standards der Kommission</a> verlangt den Gesamtenergieverbrauch in MWh, getrennt nach Strom und Kraft- und Brennstoffen sowie nach erneuerbar und nicht erneuerbar. Ihre Kunden dürfen also nicht beliebig viel fragen, die Energiezahl müssen Sie aber liefern können. Was davon für Ihr Unternehmen konkret gilt, lesen Sie in unserem Überblick zu den <a href="https://planegy.de/blog/csrd-pflichten-unternehmen" target="_blank" rel="noopener">CSRD-Pflichten für Unternehmen</a>.</p>
+<h2 id="die-rechenregeln-an-denen-energiezahlen-scheitern" tabindex="-1">Die Rechenregeln, an denen Energiezahlen scheitern</h2>
+<p>Die überarbeiteten ESRS legen in den Anwendungsanforderungen zu E1 fest, <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1563" rel="nofollow noopener noreferrer" target="_blank">wie Sie den Energieverbrauch berechnen</a>. Die Regeln lesen sich kurz. Fast jede davon kostet aber in der Praxis Korrekturschleifen.</p>
+<p>Basis ist die Endenergie, also die Energie, die an Ihrem Werkstor ankommt: die gekaufte Kilowattstunde Strom, das bezogene Gas, der getankte Diesel. Für alle Brennstoffe gilt der untere Heizwert. Der Heizwert ist die Wärme, die bei der Verbrennung frei wird, ohne die Kondensationswärme aus dem Abgas. An dieser Stelle steckt der häufigste Fehler. In Deutschland <a href="https://www.dvgw.de/themen/gas/verbraucherinformationen/gasabrechnung" rel="nofollow noopener noreferrer" target="_blank">rechnen die Versorger Gas über den Brennwert ab</a>, also einschließlich Kondensationswärme. Übernehmen Sie die kWh von der Gasrechnung unverändert, ist Ihr Gaswert zu hoch. Für Erdgas liegt das Verhältnis von Heizwert zu Brennwert im europäischen Durchschnitt bei <a href="https://gewerbegas.info/wp-content/uploads/2023/08/Zahlen_und_Fakten_Erdgas.pdf" rel="nofollow noopener noreferrer" target="_blank">etwa 0,902</a>. Aus 1.000 MWh laut Rechnung werden so rund 902 MWh für den Bericht.</p>
+<p>Einsatzstoffe gehören nicht in die Energiebilanz. Erdgas, aus dem Sie Kunststoff herstellen, ist ein Rohstoff und wird nicht verbrannt. Diese Mengen sammeln Sie getrennt, sonst wirkt ein Chemie- oder Kunststoffbetrieb deutlich energieintensiver, als er ist.</p>
+<p>Selbst erzeugte Energie zählen Sie nur einmal. Läuft Ihr BHKW mit Erdgas, steht das Gas als Brennstoffverbrauch in der Bilanz. Den Strom und die Wärme aus dem BHKW tragen Sie nicht noch einmal ein. Anders ist es bei Photovoltaik: Hier verbrennen Sie keinen Brennstoff, deshalb zählen Sie <a href="https://ec.europa.eu/finance/docs/law/250730-recommendation-vsme-annex-2_de.pdf" rel="nofollow noopener noreferrer" target="_blank">den erzeugten und selbst verbrauchten Strom als Stromverbrauch</a>. Verkaufen Sie vor Ort erzeugte Energie, zum Beispiel eingespeisten PV-Strom oder Wärme an ein Nachbarunternehmen, dürfen Sie diese Menge nicht von Ihrem Verbrauch abziehen. Beziehen Sie Abwärme aus dem Prozess eines Dritten, buchen Sie sie als zugekaufte Energie. Wasserstoff zählt nur dann als erneuerbarer Brennstoff, wenn er vollständig aus erneuerbaren Quellen stammt.</p>
+<p>Beim Strom gilt ein konservativer Ansatz. Erneuerbar ist Ihr Verbrauch nur dann, wenn die Umwelteigenschaft vertraglich eindeutig zugeordnet ist, etwa über einen Ökostromtarif oder einen Herkunftsnachweis nach der EU-Erneuerbaren-Richtlinie. Ein Herkunftsnachweis ist das amtliche Zertifikat, das eine Megawattstunde einer bestimmten erneuerbaren Anlage zuordnet. Zusätzlich geben Sie an, ob Sie markt- oder standortbezogen bilanzieren. Ohne Vertrag zählt der Strom als nicht erneuerbar, auch wenn der Versorger auf seiner Website von Klimaschutz spricht. Auch für die Scope-2-Emissionen spielt diese Wahl eine Rolle. Wie Sie dazu die passenden Faktoren belegen, steht in unserem Beitrag zu <a href="https://planegy.de/blog/emissionsfaktoren-auswahl-csrd" target="_blank" rel="noopener">Emissionsfaktoren für die CSRD</a>.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-20616/1797419006848_Die-Rechenregeln-an-denen-Energiezahlen-scheitern.jpeg" alt="Die Rechenregeln, an denen Energiezahlen scheitern"></p>
+<h2 id="rechenbeispiel-ein-werk-zwei-ergebnisse" tabindex="-1">Rechenbeispiel: ein Werk, zwei Ergebnisse</h2>
+<p>Als Beispiel nehmen wir einen Metallverarbeiter aus dem Verarbeitenden Gewerbe mit zwei Standorten. Laut Gasrechnung hat er 3.000 MWh Erdgas bezogen, abgerechnet nach Brennwert. Ein Teil des Gases läuft durch ein BHKW, das 450 MWh Strom für den eigenen Bedarf erzeugt. Aus dem Netz kommen 1.500 MWh Strom. Davon stammen 900 MWh am Standort A aus einem Ökostromvertrag mit Herkunftsnachweisen, die 600 MWh am Standort B aus einem Standardtarif. Die PV-Anlage auf der Halle liefert 120 MWh für den Eigenverbrauch.</p>
+<p>Die schnelle Variante, wie sie in vielen ersten Entwürfen steht, addiert die Gasrechnung, den gesamten Netzstrom, den BHKW-Strom und den PV-Strom zu 5.070 MWh und meldet den Netzstrom komplett als erneuerbar, weil “wir Ökostrom haben”. Nach den ESRS-Regeln sieht die Rechnung so aus:</p>
+<table>
+<thead>
+<tr>
+<th>Position</th>
+<th>Schnellrechnung</th>
+<th>Nach ESRS-Regeln</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Erdgas (Rechnung 3.000 MWh Brennwert × 0,902)</td>
+<td>3.000 MWh</td>
+<td>2.706 MWh fossil</td>
+</tr>
+<tr>
+<td>BHKW-Strom</td>
+<td>450 MWh</td>
+<td>0 MWh (steckt im Gas)</td>
+</tr>
+<tr>
+<td>Netzstrom Standort A mit Herkunftsnachweis</td>
+<td>900 MWh erneuerbar</td>
+<td>900 MWh erneuerbar</td>
+</tr>
+<tr>
+<td>Netzstrom Standort B, Standardtarif</td>
+<td>600 MWh erneuerbar</td>
+<td>600 MWh nicht erneuerbar</td>
+</tr>
+<tr>
+<td>PV-Eigenverbrauch</td>
+<td>120 MWh</td>
+<td>120 MWh erneuerbar</td>
+</tr>
+<tr>
+<td>Summe</td>
+<td>5.070 MWh</td>
+<td>4.326 MWh</td>
+</tr>
+<tr>
+<td>Erneuerbarer Anteil</td>
+<td>rund 49 %</td>
+<td>rund 23,6 %</td>
+</tr>
+</tbody>
+</table>
+<p>Die Schnellrechnung liegt beim Gesamtverbrauch um 17 % zu hoch, und den erneuerbaren Anteil verdoppelt sie fast. Das Werk erscheint gleichzeitig verschwenderischer und grüner, als es ist. Fällt so etwas erst bei der Prüfung auf, wird es teuer, denn jede Emissionszahl, die auf dem Energiewert aufbaut, muss neu gerechnet werden. Die 600 MWh vom Standort B ordnen Sie anschließend noch fossil oder nuklear zu und dokumentieren die Grundlage dafür.</p>
+<p>Berichtet der Betrieb bis 2026 noch nach der alten Fassung, folgt die Energieintensität. Bei 85 Mio. Euro Nettoumsatz sind das 4.326 MWh geteilt durch 85 Mio. Euro, also rund 50,9 MWh je Million Euro Umsatz. Die Umsatzzahl muss zum Abschluss passen, sonst passt auch die Kennzahl nicht.</p>
+<h2 id="so-bauen-sie-eine-pruffahige-energiedatenbasis-auf" tabindex="-1">So bauen Sie eine prüffähige Energiedatenbasis auf</h2>
+<p>Prüfer wollen die Zahl nachvollziehen können, nicht nur das Ergebnis sehen. In der Praxis stammen die Daten aus <a href="https://www.bifa.de/fileadmin/_migrated/pics/bifa-Texte/bifa-Text_Nr.74_ESRS_online.pdf" rel="nofollow noopener noreferrer" target="_blank">Zählerständen und Rechnungen, häufig aus der Buchhaltung</a>. Daraus entsteht in sechs Schritten eine Basis, die eine Prüfung übersteht:</p>
+<ol>
+<li>Legen Sie den Berichtsrahmen fest: alle Standorte, Gesellschaften, Fahrzeuge und Mietflächen, die zu Ihrer eigenen Geschäftstätigkeit gehören. Hier gehen die meisten Daten verloren, typischerweise beim angemieteten Lager oder beim Tankkartenverbrauch, den niemand dem Energiebericht zugeordnet hat.</li>
+<li>Sammeln Sie für jeden Energieträger die Abrechnung und, wo vorhanden, die Zählerdaten. Steht bei Ihnen ohnehin ein Energieaudit nach EN 16247 an, das wir durchführen, erfassen Sie Energieträger und Verbraucher in einem Durchgang und haben die Basis für den Bericht gleich mit.</li>
+<li>Rechnen Sie alles in MWh auf Basis des unteren Heizwerts um. Bei Gas brauchen Sie dafür den Brennwert von der Rechnung, bei Heizöl, Flüssiggas oder Biomasse die Menge und den Heizwert des Lieferanten.</li>
+<li>Ordnen Sie jede Position fossil, nuklear oder erneuerbar zu. Für jeden Stromvertrag, den Sie als erneuerbar melden, legen Sie den Vertrag oder die entwerteten Herkunftsnachweise in die Akte.</li>
+<li>Erfassen Sie Eigenerzeugung, Einspeisung, Verkauf und bezogene Abwärme getrennt, damit nichts doppelt gezählt und nichts verrechnet wird.</li>
+<li>Dokumentieren Sie den Prüfpfad: Quelle, Umrechnungsfaktor und Bearbeiter für jede Zahl, dazu den Abgleich des Umsatzes mit dem Abschluss.</li>
+</ol>
+<p>Lücken gibt es in jedem Unternehmen, etwa weil ein Standort mitten im Jahr dazugekommen ist oder weil eine Abrechnung erst nach Redaktionsschluss eintrifft. Das BAFA verlangt für das Energieeffizienzgesetz in solchen Fällen <a href="https://www.bafa.de/SharedDocs/Downloads/DE/Energie/ea_merkblatt_energieefffizienzgesetz.pdf?__blob=publicationFile&amp;v=12" rel="nofollow noopener noreferrer" target="_blank">plausible Schätzungen, die nachvollziehbar berechnet, dokumentiert und begründet sind</a>. Diesen Maßstab sollten Sie auch im CSRD-Bericht anlegen.</p>
+<p>Im ersten Jahr funktioniert das noch mit einer gut geführten Tabelle. Ab dem zweiten Jahr müssen die Werte vergleichbar sein, Standorte kommen hinzu, und Kunden fragen unterjährig nach. Spätestens dann lohnt es sich, die Energiedaten automatisiert aus ERP und Abrechnung zu übernehmen. Unser ESG-Reporting baut dafür KPI-Dashboards mit ERP-Integration auf und erstellt daraus den Bericht. Worauf Sie bei der Auswahl einer Lösung achten sollten, beschreiben wir im Beitrag zur <a href="https://planegy.de/blog/esg-reporting-software-auswahl-und-implementierung-2026" target="_blank" rel="noopener">ESG-Reporting-Software</a>.</p>
+<h2 id="eine-datenbasis-fur-csrd-energieeffizienzgesetz-und-forderung" tabindex="-1">Eine Datenbasis für CSRD, Energieeffizienzgesetz und Förderung</h2>
+<p>Die Energiezahl für den CSRD-Bericht verlangen auch andere Gesetze von Ihnen. Nach dem Energieeffizienzgesetz müssen Unternehmen mit durchschnittlich mehr als 7,5 GWh Gesamtendenergieverbrauch pro Jahr <a href="https://www.bafa.de/SharedDocs/Downloads/DE/Energie/ea_merkblatt_energieefffizienzgesetz.pdf?__blob=publicationFile&amp;v=12" rel="nofollow noopener noreferrer" target="_blank">ein Energiemanagementsystem nach ISO 50001 oder ein Umweltmanagementsystem nach EMAS betreiben</a>. Ab 2,5 GWh müssen sie zusätzlich Umsetzungspläne für wirtschaftliche Einsparmaßnahmen veröffentlichen. Das Managementsystem muss mindestens 90 % des Endenergieverbrauchs abdecken, und die Datengrundlage muss nachweisbar und überprüfbar sein. Unser Beispielwerk mit 4.326 MWh, also 4,3 GWh, fällt damit unter die Pflicht zu Umsetzungsplänen.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-20616/1797418991085_Verbrauchsschwellen-und-Anforderungen-nach-Energieeffizienzgesetz.jpeg" alt="Verbrauchsschwellen und Anforderungen nach Energieeffizienzgesetz"></p>
+<p>Für die Betriebe bedeutet das: Energiemanager, Nachhaltigkeitsteam und Buchhaltung arbeiten oft mit drei verschiedenen Zahlen für denselben Verbrauch, eine für den Auditor, eine für den Kunden und eine im Bericht. Jede Abweichung muss jemand erklären. Mit einer Datenbasis, die nach den ESRS-Regeln aufgebaut ist und die Rechnungen als Belege enthält, beantworten Sie alle drei Anfragen aus derselben Quelle.</p>
+<p>Dieselben Daten zeigen auch, wo sich Ihr Energieverbrauch am stärksten senken lässt, und genau das wollen Fördergeber in Ihren Anträgen sehen. Welche Nachweise dort verlangt werden, lesen Sie unter <a href="https://planegy.de/blog/forderantrag-unterlagen" target="_blank" rel="noopener">Unterlagen für den Förderantrag</a>. Wie Sie Programme sinnvoll kombinieren, zeigt unser Beitrag <a href="https://planegy.de/blog/fordermittel-kombinieren" target="_blank" rel="noopener">Fördermittel kombinieren</a>.</p>
+<h2 id="energiedaten-und-csrd-bericht-aus-einer-hand" tabindex="-1">Energiedaten und CSRD-Bericht aus einer Hand</h2>
+<p>Wir begleiten Industrie, Mittelstand und Energieversorger von der ersten Energiebilanz bis zum fertigen Bericht. Dazu gehören Energieaudits nach EN 16247, Begleitung bei ISO 50001 und EMAS, automatisiertes ESG- und CSRD-Reporting mit KPI-Dashboards und ERP-Integration sowie die Suche nach Fördermitteln für die Maßnahmen, die Ihren Verbrauch senken.</p>
+<p><img src="https://csuxjmfbwmkxiegfpljm.supabase.co/storage/v1/object/public/blog-images/organization-20616/1783501985791_planegy.jpg" alt="PLANEGY"></p>
+<p>Sie wollen die Klimadaten dauerhaft betreuen lassen statt jedes Jahr ein neues Projekt aufzusetzen? Dafür gibt es unser <a href="https://planegy.de/klimamanager-service" target="_blank" rel="noopener">Klimaschutzmanagement im Abo</a>. Einen Überblick über alle Bereiche finden Sie auf unserer Seite <a href="https://planegy.de/leistungen" target="_blank" rel="noopener">Leistungen</a>.</p>
+<h2 id="unsere-sicht-auf-die-energiezahl-im-bericht" tabindex="-1">Unsere Sicht auf die Energiezahl im Bericht</h2>
+<blockquote>
+<p>Wir arbeiten seit über 20 Jahren im Energiesektor. In dieser Zeit hat sich bei uns eine feste Überzeugung gebildet: Die Energiezahl im Nachhaltigkeitsbericht ist eine Ingenieursaufgabe und sollte nicht im Formular hängen bleiben. Wer sie nur sammelt, um ein Feld auszufüllen, verschenkt das Wertvollste daran, nämlich das Wissen, wo die Megawattstunden tatsächlich verbraucht werden.</p>
+<p>Deshalb fangen wir bei der Anlage an. Wir prüfen, welche Erzeugung auf dem Gelände läuft, welche Brennstoffe eingesetzt werden und welche Verträge hinter dem Strom stehen. Erst danach geht es an das Dashboard. Weil wir technologieoffen arbeiten und keine eigenen Produkte verkaufen, bewerten wir anschließend jede Option neutral, vom Nahwärmeanschluss über BHKW und Dampferzeuger bis zu BioLPG als Brückentechnologie. Mit BioLPG lassen sich nach unseren Projekten bis zu 90 % CO₂ einsparen.</p>
+<p>Für Sie zählt, dass Bericht, Effizienzmaßnahme und Förderantrag auf denselben Zahlen beruhen. Dann wird aus der Berichtspflicht ein Fahrplan, der den Verbrauch im nächsten Bericht tatsächlich sinken lässt.</p>
+<p><em>Alexios Donas</em></p>
+</blockquote>
+<h2 id="haufige-fragen-zum-energieverbrauch-im-csrd-bericht" tabindex="-1">Häufige Fragen zum Energieverbrauch im CSRD-Bericht</h2>
+<h3 id="muss-ich-den-energieverbrauch-in-kwh-oder-mwh-angeben" tabindex="-1">Muss ich den Energieverbrauch in kWh oder MWh angeben?</h3>
+<p>Die ESRS und der freiwillige KMU-Standard verlangen Megawattstunden. Mengen in Litern, Kubikmetern oder Tonnen rechnen Sie über den unteren Heizwert in MWh um. Bei Gas gehen Sie vom Brennwert auf der Rechnung aus und rechnen ihn um.</p>
+<h3 id="zahlt-unser-okostromtarif-automatisch-als-erneuerbar" tabindex="-1">Zählt unser Ökostromtarif automatisch als erneuerbar?</h3>
+<p>Nur dann, wenn der Vertrag die erneuerbare Herkunft eindeutig zuordnet, etwa über entwertete Herkunftsnachweise. Bewahren Sie Vertrag und Nachweise zusammen mit der Abrechnung auf. Strom ohne diesen Beleg melden Sie als nicht erneuerbar.</p>
+<h3 id="gehort-der-fuhrpark-in-den-energieverbrauch" tabindex="-1">Gehört der Fuhrpark in den Energieverbrauch?</h3>
+<p>Ja. Diesel und Benzin für eigene Fahrzeuge sind Kraftstoffe und gelten als Endenergie, die bei Ihnen ankommt. Die Leitlinien zum KMU-Standard nennen <a href="https://ec.europa.eu/finance/docs/law/250730-recommendation-vsme-annex-2_de.pdf" rel="nofollow noopener noreferrer" target="_blank">den an Tankstellen gekauften Diesel</a> ausdrücklich als Beispiel. Die Tankkartenabrechnung ist dafür meist die beste Quelle.</p>
+<h3 id="wir-speisen-pv-strom-ein-durfen-wir-das-vom-verbrauch-abziehen" tabindex="-1">Wir speisen PV-Strom ein. Dürfen wir das vom Verbrauch abziehen?</h3>
+<p>Nein. Verkaufte oder eingespeiste Energie darf Ihren Verbrauch nicht mindern. Den selbst verbrauchten PV-Strom melden Sie als erneuerbaren Stromverbrauch. Die Einspeisung erscheint bei der Erzeugung, sofern Sie diese ausweisen.</p>
+<h3 id="wir-sind-nicht-berichtspflichtig-mussen-wir-kundenanfragen-trotzdem-beantworten" tabindex="-1">Wir sind nicht berichtspflichtig. Müssen wir Kundenanfragen trotzdem beantworten?</h3>
+<p>Unternehmen mit weniger als 1.000 Beschäftigten dürfen Fragen ablehnen, die über den freiwilligen Standard hinausgehen. Der Gesamtenergieverbrauch in MWh gehört aber zu dessen Basismodul. Wer diese Zahl sauber liefern kann, hat beim Kunden einen klaren Vorteil.</p>
+<h2 id="quellen" tabindex="-1">Quellen</h2>
+<p><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1563" rel="nofollow noopener noreferrer" target="_blank">Delegierte Verordnung (EU) 2026/1563 (EUR-Lex)</a>
+<a href="https://justreporting.eu/rechtsakte/esrs/2026-1563/de/e1/" rel="nofollow noopener noreferrer" target="_blank">ESRS E1 in der Fassung 2026/1563 (justReporting)</a>
+<a href="https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?qid=1782107706625&amp;uri=OJ%3AL_202302772" rel="nofollow noopener noreferrer" target="_blank">Delegierte Verordnung (EU) 2023/2772 (EUR-Lex)</a>
+<a href="https://rdb.manz.at/document/eu.32026L0470" rel="nofollow noopener noreferrer" target="_blank">Richtlinie (EU) 2026/470</a>
+<a href="https://www.ihk.de/lippe-detmold/hauptnavigation/beraten-und-informieren/umweltschutz/aktuelles1/csrd-anforderungen-an-nachhaltigkeitsberichte-5553554" rel="nofollow noopener noreferrer" target="_blank">IHK Lippe zu Detmold: CSRD-Anforderungen an Nachhaltigkeitsberichte</a>
+<a href="https://www.drsc.de/news/csrd-kleine-anfrage-der-gruenen-fraktion-zum-stand-der-umsetzung-in-deutschland-beantwortet/" rel="nofollow noopener noreferrer" target="_blank">DRSC: Kleine Anfrage zur CSRD-Umsetzung beantwortet</a>
+<a href="https://csrdreporting.net/de/countries/germany/" rel="nofollow noopener noreferrer" target="_blank">CSRD-Umsetzung in Deutschland: Stand Dezember 2026</a>
+<a href="https://ec.europa.eu/finance/docs/law/250730-recommendation-vsme-annex-1_de.pdf" rel="nofollow noopener noreferrer" target="_blank">Europäische Kommission: KMU-Standard VSME, Anhang 1</a>
+<a href="https://ec.europa.eu/finance/docs/law/250730-recommendation-vsme-annex-2_de.pdf" rel="nofollow noopener noreferrer" target="_blank">Europäische Kommission: KMU-Standard VSME, Leitlinien Anhang 2</a>
+<a href="https://www.bifa.de/fileadmin/_migrated/pics/bifa-Texte/bifa-Text_Nr.74_ESRS_online.pdf" rel="nofollow noopener noreferrer" target="_blank">bifa: Handbuch European Sustainability Reporting Standards</a>
+<a href="https://www.bafa.de/SharedDocs/Downloads/DE/Energie/ea_merkblatt_energieefffizienzgesetz.pdf?__blob=publicationFile&amp;v=12" rel="nofollow noopener noreferrer" target="_blank">BAFA: Merkblatt für das Energieeffizienzgesetz</a>
+<a href="https://www.dvgw.de/themen/gas/verbraucherinformationen/gasabrechnung" rel="nofollow noopener noreferrer" target="_blank">DVGW: Gasabrechnung richtig verstehen</a>
+<a href="https://gewerbegas.info/wp-content/uploads/2023/08/Zahlen_und_Fakten_Erdgas.pdf" rel="nofollow noopener noreferrer" target="_blank">BDEW: Erdgas Zahlen, Daten, Fakten</a></p>
+<h2 id="empfehlungen" tabindex="-1">Empfehlungen</h2>
+<ul>
+<li><a href="https://planegy.de/blog/materialitatsanalyse-csrd-vorlage" target="_blank" rel="noopener">Materialitätsanalyse nach CSRD: Vorlage, Ablauf und Matrix 2026</a></li>
+<li><a href="https://planegy.de/blog/emissionsfaktoren-auswahl-csrd" target="_blank" rel="noopener">Emissionsfaktoren für die CSRD richtig auswählen und belegen</a></li>
+<li><a href="https://planegy.de/blog/csrd-umsetzung-schritte" target="_blank" rel="noopener">CSRD-Umsetzung: Schritte, die Sie jetzt priorisieren sollten</a></li>
+<li><a href="https://planegy.de/blog/energiedatenmanagement-aufbau" target="_blank" rel="noopener">Energiedatenmanagement aufbau: der 5-Schritte-Weg zur Praxis</a></li>
+</ul>
+    </div>
+    <div class="cta-banner">
+      <h3>Sie haben ein Energieprojekt?</h3>
+      <p>Beschreiben Sie uns kurz Ihre Ausgangssituation. Wir prüfen gemeinsam, ob und wie PLANEGY unterstützen kann.</p>
+      <a href="/kontakt">Projekt besprechen →</a>
+    </div>
+  </article>
+  <aside class="sidebar">
+    <div class="sidebar-card author-card">
+      <div class="author-avatar"><img src="alexios-donas.jpg" alt="Alexios Donas" style="width:100%;height:100%;border-radius:50%;object-fit:cover"></div>
+      <div class="author-name">Alexios Donas</div>
+      <div class="author-role">Energieberater & Gründer PLANEGY<br/>Zertifizierter Kommunaler Wärmemanager & European Energy Manager (EUREM)</div>
+      <a href="/kontakt" class="author-cta">Projekt besprechen</a>
+    </div>
+    <div class="sidebar-card">
+      <h3>📌 Leistungen</h3>
+      <a href="/leistungen" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Alle Leistungen</a>
+      <a href="/kommunen" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Für Kommunen</a>
+      <a href="/stadtwerke" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Für Stadtwerke</a>
+      <a href="/industrie" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Für Industrie &amp; Gewerbe</a>
+    </div>
+    <div class="sidebar-card">
+      <h3>📚 Mehr entdecken</h3>
+      <p style="font-size:.82rem;color:var(--slate);line-height:1.6">Weitere Fachartikel zu Energie, Wärmeplanung und Nachhaltigkeit im PLANEGY Blog.</p>
+      <a href="/blog" style="display:block;margin-top:.8rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Alle Artikel</a>
+    </div>
+  </aside>
+</div>
+
+<footer>
+  <p>
+    <a href="/">Startseite</a>
+    <a href="/leistungen">Leistungen</a>
+    <a href="/projekte">Projekte</a>
+    <a href="/blog">Blog</a>
+    <a href="/impressum">Impressum</a>
+    <a href="/datenschutz">Datenschutz</a>
+    <a href="#cookie-einstellungen" data-consent-settings>Cookie-Einstellungen</a>
+  </p>
+  <p style="margin-top:.8rem">© 2026 PLANEGY – Alexios Donas · Waiblingen</p>
+</footer>
+
+</body>
+</html>
