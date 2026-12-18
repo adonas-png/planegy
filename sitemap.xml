@@ -100,6 +100,13 @@
     <priority>0.8</priority>
   </url>
 
+  <url>
+    <loc>https://planegy.de/grafenwiesen-waermeplanung/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
   <!-- SITEMAP_ARTICLES_START -->
   <url>
     <loc>https://planegy.de/blog/kommunale-waermeplanung</loc>
