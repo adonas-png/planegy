@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EMAS-Energiekennzahlen auswählen: Pflicht und Steuerung – PLANEGY</title>
+  <meta name="description" content="So wählen Sie EMAS-Energiekennzahlen: Kernindikatoren richtig bilden, Bezugsgröße festlegen, normalisieren und dokumentieren, mit Rechenbeispiel." />
+  <meta name="author" content="Alexios Donas, PLANEGY" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="EMAS-Energiekennzahlen auswählen: Pflicht und Steuerung" />
+  <meta property="og:description" content="So wählen Sie EMAS-Energiekennzahlen: Kernindikatoren richtig bilden, Bezugsgröße festlegen, normalisieren und dokumentieren, mit Rechenbeispiel." />
+  <meta property="og:image" content="https://planegy.de/assets/og-planegy.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="PLANEGY, Ingenieurbüro für Energieplanung" />
+  <meta property="og:url" content="https://planegy.de/blog/emas-energiekennzahlen-auswahlen" />
+  <meta property="og:site_name" content="PLANEGY" />
+  <meta property="og:locale" content="de_DE" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://planegy.de/assets/og-planegy.png" />
+  <link rel="canonical" href="https://planegy.de/blog/emas-energiekennzahlen-auswahlen" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "mainEntityOfPage": { "@type": "WebPage", "@id": "https://planegy.de/blog/emas-energiekennzahlen-auswahlen" },
+    "headline": "EMAS-Energiekennzahlen auswählen: Pflicht und Steuerung",
+    "author": { "@type": "Person", "name": "Alexios Donas" },
+    "publisher": { "@type": "Organization", "name": "PLANEGY", "url": "https://planegy.de" },
+    "datePublished": "2026-12-19",
+    "dateModified": "2026-12-19",
+    "description": "So wählen Sie EMAS-Energiekennzahlen: Kernindikatoren richtig bilden, Bezugsgröße festlegen, normalisieren und dokumentieren, mit Rechenbeispiel."
+  }
+  </script>
+  <script src="/assets/consent.js" defer></script>
+  <link rel="stylesheet" href="/assets/fonts.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%231a7fd4'/><text y='.9em' font-size='75' x='12'>⚡</text></svg>" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --blue:#1a7fd4; --blue-l:#3b9ae1; --blue-d:#1565b0; --navy:#0d2b5e; --slate:#64748b; --border:#e2e8f0; --off:#f8fafc; }
+    html { scroll-behavior: smooth; }
+    body { font-family:'Inter',sans-serif; color:var(--navy); background:#fff; -webkit-font-smoothing:antialiased; }
+    nav { background:var(--navy); padding:0 5%; display:flex; align-items:center; justify-content:space-between; height:70px; position:sticky; top:0; z-index:100; }
+    .nav-logo { font-family:'DM Sans',sans-serif; font-size:1.4rem; font-weight:800; color:#fff; text-decoration:none; letter-spacing:-.5px; }
+    .nav-logo span { color:var(--blue-l); }
+    .nav-back { font-size:.85rem; color:rgba(255,255,255,.6); text-decoration:none; display:flex; align-items:center; gap:.4rem; transition:color .2s; }
+    .nav-back:hover { color:#fff; }
+    .article-hero { background:linear-gradient(135deg,#0d2b5e,#1a7fd4); padding:70px 5% 60px; position:relative; overflow:hidden; }
+    .article-hero::before { content:"⚡"; position:absolute; right:8%; top:50%; transform:translateY(-50%); font-size:14rem; opacity:.07; line-height:1; pointer-events:none; }
+    .hero-inner { max-width:860px; margin:0 auto; position:relative; z-index:1; }
+    .breadcrumb { display:flex; align-items:center; gap:.5rem; margin-bottom:1.5rem; font-size:.8rem; }
+    .breadcrumb a { color:rgba(255,255,255,.5); text-decoration:none; }
+    .breadcrumb a:hover { color:rgba(255,255,255,.9); }
+    .breadcrumb span { color:rgba(255,255,255,.3); }
+    .article-cat { display:inline-block; background:#1a7fd4; color:#fff; font-size:.72rem; font-weight:700; padding:.3rem .8rem; border-radius:4px; text-transform:uppercase; letter-spacing:.06em; margin-bottom:1rem; }
+    .article-hero h1 { font-family:'DM Sans',sans-serif; font-size:clamp(1.6rem,3.5vw,2.4rem); font-weight:800; color:#fff; line-height:1.15; letter-spacing:-.02em; margin-bottom:1rem; }
+    .article-meta { display:flex; align-items:center; gap:1.5rem; flex-wrap:wrap; }
+    .article-meta span { font-size:.82rem; color:rgba(255,255,255,.55); }
+    .article-meta strong { color:rgba(255,255,255,.8); }
+    .article-layout { max-width:1100px; margin:0 auto; padding:60px 5% 80px; display:grid; grid-template-columns:1fr 280px; gap:4rem; align-items:start; }
+    .article-body { min-width:0; }
+    .prose h2 { font-family:'DM Sans',sans-serif; font-size:1.4rem; font-weight:800; color:var(--navy); margin:2.5rem 0 .8rem; padding-bottom:.5rem; border-bottom:2px solid var(--blue); display:inline-block; }
+    .prose h3 { font-size:1.05rem; font-weight:700; color:var(--navy); margin:1.5rem 0 .5rem; }
+    .prose p { font-size:.97rem; color:#374151; line-height:1.85; margin-bottom:1rem; }
+    .prose ul,.prose ol { padding-left:1.5rem; margin-bottom:1rem; }
+    .prose li { font-size:.95rem; color:#374151; line-height:1.75; margin-bottom:.4rem; }
+    .prose strong { color:var(--navy); font-weight:700; }
+    .prose a { color:var(--blue); text-decoration:none; }
+    .prose a:hover { text-decoration:underline; }
+    .prose table { width:100%; border-collapse:collapse; margin:1.5rem 0; font-size:.88rem; }
+    .prose th { background:var(--navy); color:#fff; padding:.75rem 1rem; text-align:left; font-weight:600; }
+    .prose td { padding:.65rem 1rem; border-bottom:1px solid var(--border); color:#374151; }
+    .prose tr:nth-child(even) td { background:var(--off); }
+    .sidebar { position:sticky; top:90px; }
+    .sidebar-card { background:var(--off); border:1px solid var(--border); border-radius:14px; padding:1.5rem; margin-bottom:1.2rem; }
+    .sidebar-card h3 { font-family:'DM Sans',sans-serif; font-size:.95rem; font-weight:800; color:var(--navy); margin-bottom:1rem; }
+    .author-card { text-align:center; }
+    .author-avatar { width:70px; height:70px; border-radius:50%; background:linear-gradient(135deg,var(--navy),var(--blue)); display:flex; align-items:center; justify-content:center; font-size:2rem; margin:0 auto 1rem; }
+    .author-name { font-weight:700; font-size:.92rem; color:var(--navy); }
+    .author-role { font-size:.78rem; color:var(--slate); margin-top:.2rem; }
+    .author-cta { display:block; margin-top:1rem; background:var(--blue); color:#fff; text-decoration:none; padding:.6rem; border-radius:8px; font-size:.82rem; font-weight:700; text-align:center; transition:background .2s; }
+    .author-cta:hover { background:var(--blue-d); }
+    .cta-banner { background:linear-gradient(135deg,var(--navy),#1a4a8a); border-radius:16px; padding:2.5rem; margin-top:3rem; text-align:center; }
+    .cta-banner h3 { font-family:'DM Sans',sans-serif; font-size:1.2rem; font-weight:800; color:#fff; margin-bottom:.5rem; }
+    .cta-banner p { color:rgba(255,255,255,.6); font-size:.88rem; margin-bottom:1.2rem; }
+    .cta-banner a { background:var(--blue); color:#fff; text-decoration:none; padding:.75rem 1.5rem; border-radius:10px; font-weight:700; font-size:.9rem; display:inline-block; transition:background .2s; }
+    .cta-banner a:hover { background:var(--blue-d); }
+    footer { background:var(--navy); padding:30px 5%; text-align:center; }
+    footer p { font-size:.82rem; color:rgba(255,255,255,.4); }
+    footer a { color:rgba(255,255,255,.5); text-decoration:none; margin:0 .7rem; }
+    footer a:hover { color:var(--blue-l); }
+    @media(max-width:900px) { .article-layout { grid-template-columns:1fr; } .sidebar { position:static; } }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="/" class="nav-logo">PLAN<span>EGY</span></a>
+  <a href="/blog" class="nav-back">← Zurück zum Blog</a>
+</nav>
+
+<div class="article-hero">
+  <div class="hero-inner">
+    <div class="breadcrumb">
+      <a href="/">Startseite</a>
+      <span>/</span>
+      <a href="/blog">Blog</a>
+      <span>/</span>
+      <span style="color:rgba(255,255,255,.7)">EMAS-Energiekennzahlen auswählen: Pflicht und Steuerung</span>
+    </div>
+    <div class="article-cat">Energie</div>
+    <h1>EMAS-Energiekennzahlen auswählen: Pflicht und Steuerung</h1>
+    <div class="article-meta">
+      <span>📅 <strong>Dezember 2026</strong></span>
+      <span>⏱ <strong>14 Min. Lesezeit</strong></span>
+      <span>👤 <strong>Alexios Donas</strong>, PLANEGY</span>
+    </div>
+  </div>
+</div>
+
+<div class="article-layout">
+  <article class="article-body">
+    <div class="prose">
+      
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-20616/1797474680791_Energiemanager-pruft-Verbrauchszahler-an-Druckluftanlage.jpeg" alt="Energiemanager überprüft den Verbrauchszähler an der Druckluftanlage"></p>
+<p>Für EMAS brauchen Sie bei der Energie zwei Arten von Kennzahlen. Die erste Art sind die Kernindikatoren für die Umwelterklärung, also Gesamtenergieverbrauch und erneuerbare Energien, jeweils bezogen auf eine Größe, die Ihre Jahrestätigkeit abbildet. Die zweite Art sind Steuerungskennzahlen für jeden wesentlichen Energieverbraucher, und diese müssen Produktionsmenge, Witterung und Auslastung herausrechnen. Gut gewählt sind die Kennzahlen, wenn der Umweltgutachter sie nachvollziehen kann und Ihre Betriebsleitung damit Entscheidungen trifft. Bei schlechter Auswahl sieht Ihre Umwelterklärung nach einem Rückschritt aus, obwohl Sie gespart haben. Wir bei PLANEGY begleiten das als Teil unserer Beratung zu Energieeffizienz, Energieaudit und Zertifizierungen nach EMAS und ISO 50001. Unten finden Sie die Logik dahinter, die einzelnen Schritte und ein Rechenbeispiel.</p>
+<div data-blg-cta="after_tldr" data-blg-cta-layout="split" style="margin:28px 0;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;box-sizing:border-box;"><div style="border-radius:26px;padding:min(22px,3.2vw);background:radial-gradient(circle at 100% 0%,#d6e8f7 0 150px,rgba(255,255,255,0) 151px),radial-gradient(circle at 0% 100%,#d6e8f7 0 130px,rgba(255,255,255,0) 131px),linear-gradient(180deg,#e4f0fa 0%,#f1f7fc 100%);"><div style="background:#ffffff;border-radius:18px;box-shadow:0 12px 34px rgba(0,0,0,0.13);overflow:hidden;"><div style="display:flex;flex-wrap:wrap;"><div style="flex:1 0 36%;min-width:220px;box-sizing:border-box;padding:30px 76px 30px 26px;color:#ffffff;background:linear-gradient(104deg,#0c3c65 0%,#07233a 82%,rgba(0,0,0,0) 82.15%);"><div style="margin:0 0 14px;"><span style="display:inline-block;max-width:100%;box-sizing:border-box;border-radius:999px;padding:6px 13px;font-size:12px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;line-height:1.3;background:#ffffff;color:#0f4b7e;">PLANEGY</span></div><div style="font-size:12px;opacity:0.75;">planegy.de</div></div><div style="flex:999 1 300px;min-width:0;padding:30px 28px;"><div style="font-size:23px;font-weight:800;line-height:1.2;letter-spacing:-0.01em;color:#1f2937;margin:0;">Energiekennzahlen fundiert steuern</div><div style="font-size:15px;line-height:1.55;color:#64748b;margin:0 0 22px;">PLANEGY unterstützt Unternehmen mit technologieoffener Energieberatung dabei, Energieeffizienz und EMAS-Kennzahlen in maßgeschneiderte Energielösungen einzubinden.</div><a href="https://planegy.de/leistungen" style="display:inline-flex;align-items:center;gap:9px;border-radius:10px;font-weight:700;font-size:15px;text-decoration:none;padding:13px 22px 13px 26px;background:#1A7FD4;color:#ffffff;">Energieeffizienz<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="display:block;flex:0 0 auto;"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></div></div></div></div></div>
+<h2 id="kurz-gesagt" tabindex="-1">Kurz gesagt</h2>
+<ul>
+<li>EMAS schreibt für die Energie Kernindikatoren vor: Gesamtenergieverbrauch und Verbrauch erneuerbarer Energien, jeweils als Zahl A, Bezugsgröße B und Verhältnis R. Strom, Wärme und Brennstoffe werden getrennt ausgewiesen.</li>
+<li>Die Bezugsgröße B legen Sie einmal fest und behalten sie bei. Ändern Sie sie, rechnen Sie mindestens drei Jahre rückwirkend neu.</li>
+<li>Zur Steuerung braucht jeder wesentliche Energieverbraucher mindestens eine eigene Kennzahl. Rein finanzielle Kennzahlen zählen nicht.</li>
+<li>Ändern sich Einflussfaktoren wie Produktionsmenge oder Außentemperatur regelmäßig, müssen Sie normalisieren, sonst misst die Kennzahl das Wetter statt Ihrer Effizienz.</li>
+<li>Für Unternehmen mit mehr als 7,5 GWh Jahresverbrauch sind EMAS oder ISO 50001 nach dem Energieeffizienzgesetz Pflicht. Die Kennzahlen sind dann auch Ihr Nachweis gegenüber dem Gesetz.</li>
+</ul>
+<h2 id="inhaltsverzeichnis" tabindex="-1">Inhaltsverzeichnis</h2>
+<ul>
+<li><a href="#was-emas-bei-der-energie-verlangt">Was EMAS bei der Energie verlangt</a></li>
+<li><a href="#pflichtkennzahl-und-steuerungskennzahl">Pflichtkennzahl und Steuerungskennzahl</a></li>
+<li><a href="#in-sechs-schritten-zu-passenden-energiekennzahlen">In sechs Schritten zu passenden Energiekennzahlen</a></li>
+<li><a href="#rechenbeispiel-warum-die-einfache-verhaltniszahl-tauschen-kann">Rechenbeispiel: Warum die einfache Verhältniszahl täuschen kann</a></li>
+<li><a href="#beispiele-fur-betriebe-kommunen-und-versorger">Beispiele für Betriebe, Kommunen und Versorger</a></li>
+<li><a href="#unsere-sicht-kennzahlen-nicht-nur-fur-den-bericht-wahlen">Unsere Sicht: Kennzahlen nicht nur für den Bericht wählen</a></li>
+<li><a href="#energiekennzahlen-mit-planegy-aufbauen">Energiekennzahlen mit PLANEGY aufbauen</a></li>
+<li><a href="#haufige-fragen">Häufige Fragen</a></li>
+<li><a href="#quellen">Quellen</a></li>
+</ul>
+<h2 id="was-emas-bei-der-energie-verlangt" tabindex="-1">Was EMAS bei der Energie verlangt</h2>
+<p>Die Grundlage ist Anhang IV der EMAS-Verordnung. Er wurde mit der <a href="https://eur-lex.europa.eu/eli/reg/2009/1221/oj?locale=de" rel="nofollow noopener noreferrer" target="_blank">Verordnung (EU) 2018/2026 neu gefasst</a>, und die Änderungen gelten seit dem <a href="https://www.bundesumweltministerium.de/meldung/modernisierung-der-emas-verordnung-in-kraft-getreten" rel="nofollow noopener noreferrer" target="_blank">9. Januar 2019</a>. Danach berichten Sie im Bereich Energie über den gesamten direkten Energieverbrauch und den gesamten Verbrauch erneuerbarer Energien. Die Erzeugung erneuerbarer Energien kommt dazu, wenn Sie deutlich mehr erzeugen, als Sie selbst verbrauchen, oder wenn Sie die erzeugte Energie nicht selbst nutzen. Mit der Novelle unterscheidet der Kernindikator Energie zum ersten Mal <a href="https://www.emas.de/aktuelles/news/15-01-19-emas-novelle-2019" rel="nofollow noopener noreferrer" target="_blank">zwischen verbrauchter und selbst erzeugter erneuerbarer Energie</a>. Strom, Wärme und Brennstoffe weisen Sie getrennt aus, am besten in kWh, MWh oder GJ.</p>
+<p>Jeder Kernindikator besteht aus <a href="https://www.emas.de/schritt6" rel="nofollow noopener noreferrer" target="_blank">drei Elementen</a>. Zahl A ist der absolute Jahreswert, zum Beispiel 8.200 MWh. Zahl B ist eine Bezugsgröße für Ihre Tätigkeit, zum Beispiel 12.000 Tonnen Ausstoß. R ist das Verhältnis A/B. Sie müssen alle drei angeben. Die nackte Verbrauchszahl reicht also nicht, und das Verhältnis allein auch nicht.</p>
+<p>Nach dem Verordnungstext müssen die Indikatoren Ihre Umweltleistung unverfälscht darstellen, leicht verständlich sein und einen Vergleich von Jahr zu Jahr erlauben. Dafür umfasst die Meldung mindestens drei Jahre, wenn Daten vorliegen. Wo es passt, sollen die Indikatoren auch Vergleiche mit Branchenwerten und Rechtsvorschriften ermöglichen. Zu jedem Indikator beschreiben Sie kurz den Anwendungsbereich: welche Standorte und Anlagen erfasst sind und wie gerechnet wird. Halten Sie das schriftlich fest. Der Umweltgutachter fragt genau danach, und drei Jahre später weiß sonst niemand mehr, ob der Fuhrpark damals eingerechnet war.</p>
+<p>Die Kernindikatoren sind Pflicht. Halten Sie einen davon für Ihre bedeutenden Umweltaspekte nicht für wesentlich, dürfen Sie ihn weglassen, müssen das aber in der Umwelterklärung klar begründen. Bei der Energie kommt das praktisch nie vor. Sind Verbrauchsdaten geschäftlich vertraulich, dürfen Sie sie an eine Messziffer koppeln: Ein Basisjahr erhält den Wert 100, und die Folgejahre zeigen die Entwicklung. Der <a href="https://www.umweltbundesamt.de/system/files/medien/376/publikationen/umweltkennzahlen_in_der_praxis_leitfaden_barrierefrei.pdf" rel="nofollow noopener noreferrer" target="_blank">Leitfaden des Umweltbundesamts zu Umweltkennzahlen</a> rechnet das vor: Sinkt der spezifische Verbrauch von 9.000 kWh/t auf 8.000 kWh/t, steht in der Erklärung der Indexwert 88,9.</p>
+<h3 id="die-bezugsgrosse-b-richtig-wahlen" tabindex="-1">Die Bezugsgröße B richtig wählen</h3>
+<p>An der Zahl B entscheidet sich, ob die Umwelterklärung aussagekräftig wird. Die Verordnung nennt Kriterien: B muss verständlich sein, die gesamte Jahrestätigkeit am besten abbilden, Ihre Besonderheiten berücksichtigen, in Ihrer Branche gebräuchlich sein und über die Zeit vergleichbar bleiben. Diese Beispiele führt der Verordnungstext selbst an, zugeordnet zu typischen Organisationen:</p>
+<table>
+<thead>
+<tr>
+<th>Organisation</th>
+<th>Mögliche Bezugsgröße B</th>
+<th>Beispiel für R</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Produzierender Betrieb</td>
+<td>jährliche Gesamtausbringungsmenge</td>
+<td>MWh pro Tonne Produkt</td>
+</tr>
+<tr>
+<td>Dienstleister, Verwaltung</td>
+<td>Gesamtzahl der Beschäftigten</td>
+<td>MWh pro Beschäftigtem</td>
+</tr>
+<tr>
+<td>Hotel, Klinik mit Übernachtung</td>
+<td>Gesamtzahl der Übernachtungen</td>
+<td>kWh pro Übernachtung</td>
+</tr>
+<tr>
+<td>Kommune, öffentliche Verwaltung</td>
+<td>Einwohnerzahl des Gebiets</td>
+<td>MWh pro Einwohner</td>
+</tr>
+<tr>
+<td>Entsorgungsbetrieb</td>
+<td>Tonnen aufbereiteter Abfälle</td>
+<td>kWh pro Tonne Abfall</td>
+</tr>
+<tr>
+<td>Energieversorger, Stadtwerk</td>
+<td>insgesamt erzeugte Energie</td>
+<td>MWh Einsatz pro MWh Erzeugung</td>
+</tr>
+</tbody>
+</table>
+<p>Haben Sie B einmal festgelegt, verwenden Sie es in allen künftigen Umwelterklärungen. Wechseln Sie die Größe, erläutern Sie das in der Erklärung und berechnen die Vorjahre neu, damit mindestens drei Jahre vergleichbar bleiben. Prüfen Sie deshalb gleich zu Beginn, ob die Größe auch nach einer Sortimentsänderung oder einer Erweiterung noch trägt. Ein Betrieb, der heute Stückzahlen zählt und morgen Produkte mit dem doppelten Gewicht fertigt, fährt mit Tonnen meist besser.</p>
+<h2 id="pflichtkennzahl-und-steuerungskennzahl" tabindex="-1">Pflichtkennzahl und Steuerungskennzahl</h2>
+<p>Der Kernindikator für die Umwelterklärung ist eine Kennzahl für die ganze Organisation. Er zeigt der Öffentlichkeit einen Trend. Welcher Druckluftkompressor, welcher Trockner oder welches Schulgebäude Energie verschwendet, sehen Sie daran nicht. Dafür gibt es Energieleistungskennzahlen, im Normdeutsch EnPI (Energy Performance Indicator), und die energetische Ausgangsbasis EnB, also den Referenzzeitraum, mit dem Sie vergleichen. Das <a href="https://www.umweltbundesamt.de/themen/wirtschaft-konsum/wirtschaft-umwelt/umwelt-energiemanagement/energiemanagementsysteme/iso-50005/element-5" rel="nofollow noopener noreferrer" target="_blank">Umweltbundesamt beschreibt</a>, dass beide festgelegt werden müssen, um Verbesserungen zu messen, zu überwachen und nachzuweisen.</p>
+<p>EMAS und ISO 50001 greifen hier ineinander. Der <a href="https://www.emas.de/fileadmin/user_upload/4-pub/EMAS-und-DIN-EN-ISO-50001.pdf" rel="nofollow noopener noreferrer" target="_blank">offizielle Abgleich der beiden Systeme</a> ordnet die ISO-Anforderung an angemessene EnPIs den EMAS-Kernindikatoren zu. Die erste EMAS-Umweltprüfung gilt dort als energetische Ausgangsbasis und wird bei wesentlichen Änderungen aktualisiert. Wer seine Energiekennzahlen nach der Logik der ISO 50001 aufbaut, erfüllt also die EMAS-Pflicht und hat zugleich ein Werkzeug für die Steuerung. Mehr zum Zusammenspiel finden Sie in unserem Beitrag zur <a href="https://planegy.de/blog/iso-50001-energiemanagementsystem-zertifizierung" target="_blank" rel="noopener">Zertifizierung nach ISO 50001</a>.</p>
+<p>Der zuständige DIN-Normenausschuss hat in einer <a href="https://www.umweltbundesamt.de/system/files/medien/1/dokumente/exkurs_-_bestimmung_und_darstellung_der_verbesserung_der_energiebezogenen_leistung.pdf" rel="nofollow noopener noreferrer" target="_blank">Stellungnahme vom 27. Oktober 2020</a> klargestellt, was als EnPI zählt. Rein finanzielle Kennzahlen wie Energiekosten pro Umsatz sind keine EnPIs. Kennzahlen, die wesentliche Einflussgrößen wie Witterung oder Auslastung ignorieren, sind es ebenfalls nicht. Jeder wesentliche Energieverbraucher braucht mindestens eine EnPI, und dazu kommen Kennzahlen für die ganze Organisation. Bei mehreren Standorten muss die Organisation insgesamt besser werden, nicht jeder Standort einzeln. Wenn es keine wesentlichen Einflussfaktoren gibt, darf auch der absolute Verbrauch als EnPI dienen, etwa bei einer Beleuchtungsanlage mit festen Betriebszeiten.</p>
+<p>Für viele Betriebe ist das inzwischen eine Pflicht. Nach § 8 Energieeffizienzgesetz müssen Unternehmen mit einem durchschnittlichen Gesamtendenergieverbrauch von mehr als 7,5 GWh in den letzten drei abgeschlossenen Kalenderjahren ein Energie- oder Umweltmanagementsystem einrichten. Wer die Schwelle neu überschreitet, hat dafür 20 Monate Zeit. Anerkannt sind nur ISO 50001 und EMAS, <a href="https://www.klimaschutz-niedersachsen.de/Auswirkungen-des-Energieeffizienzgesetzes-und-der-VALERI-Norm-fuer-Unternehmen-3751" rel="nofollow noopener noreferrer" target="_blank">ein Umweltmanagementsystem nach ISO 14001 reicht nicht</a>. Dazu kommen gesetzliche Zusatzanforderungen: Sie erfassen Abwärmequellen mit Temperaturen und Wärmemengen, benennen technisch machbare Einsparmaßnahmen und bewerten deren Wirtschaftlichkeit nach DIN EN 17463. Gute Energiekennzahlen sind dafür die Datenbasis.</p>
+<h2 id="in-sechs-schritten-zu-passenden-energiekennzahlen" tabindex="-1">In sechs Schritten zu passenden Energiekennzahlen</h2>
+<p>Die Reihenfolge folgt dem <a href="https://www.umweltbundesamt.de/system/files/medien/1410/publikationen/2020_04_07_energiemanagementsysteme_bf.pdf" rel="nofollow noopener noreferrer" target="_blank">Leitfaden „Energiemanagementsysteme in der Praxis“ des Umweltbundesamts</a> (Stand März 2020). Dort wird der Aufbau eines Kennzahlensystems in sieben Schritten beschrieben, von der Prozesserfassung bis zur Reaktion auf Abweichungen. Für EMAS-Organisationen haben wir das auf sechs Schritte verdichtet.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-20616/1797474787083_Sechs-Schritte-zu-passenden-Energiekennzahlen.jpeg" alt="Sechs Schritte zu passenden Energiekennzahlen"></p>
+<h3 id="daten-und-systemgrenzen-festlegen" tabindex="-1">1. Daten und Systemgrenzen festlegen</h3>
+<p>Sie beginnen mit einer vollständigen Energiebilanz: alle Energieträger, alle Zähler, alle Standorte, für mindestens ein Kalenderjahr. Häufig scheitert es an fehlenden Unterzählern. Dann kennt man den Gesamtverbrauch der Halle, weiß aber nicht, wie viel davon auf die Lackieranlage entfällt. Legen Sie fest, was zur Kennzahl gehört (Fuhrpark ja oder nein, vermietete Flächen ja oder nein) und in welchem Takt gemessen wird. Unser Beitrag zum <a href="https://planegy.de/blog/energiedatenmanagement-aufbau" target="_blank" rel="noopener">Aufbau eines Energiedatenmanagements</a> zeigt, wie Sie Zählerstruktur und Datenerfassung planen. Im Energieaudit nach EN 16247 erstellen wir genau diese Bilanz und benennen die Messlücken, die vor der Kennzahlbildung geschlossen werden sollten.</p>
+<h3 id="wesentliche-energieverbraucher-bestimmen" tabindex="-1">2. Wesentliche Energieverbraucher bestimmen</h3>
+<p>Sortieren Sie die Verbraucher nach ihrem Jahresverbrauch absteigend und ziehen Sie eine klare Grenze. Der <a href="https://www.klimaschutz-niedersachsen.de/_downloads/FaktenpapiereLeitfaeden/2025_Leitfaden_BEM_final.pdf" rel="nofollow noopener noreferrer" target="_blank">Leitfaden „Betriebliches Energiemanagement“ der Klimaschutz- und Energieagentur Niedersachsen</a> (2025) schlägt eine ABC-Analyse vor. Für den Anfang zählen alle Verbraucher mit mehr als 10 % Anteil am jeweiligen Energieträger zur Kategorie A. In einem typischen Produktionsbetrieb landen dort Druckluft, Prozesswärme, Kälte und Lüftung. In einer Kommune sind es Schulen, Hallenbäder, Kläranlage und Straßenbeleuchtung. Jeder dieser Verbraucher bekommt eine verantwortliche Person. Ohne sie bleibt die Kennzahl ein Wert im Bericht, den niemand verfolgt.</p>
+<h3 id="einflussfaktoren-ermitteln-und-gewichten" tabindex="-1">3. Einflussfaktoren ermitteln und gewichten</h3>
+<p>Die ISO 50001 unterscheidet zwei Arten. Statische Faktoren ändern sich nicht routinemäßig, zum Beispiel Gebäudegröße, Anlagenleistung, Schichtmodell oder Sortiment. Relevante Variablen ändern sich ständig, zum Beispiel Außentemperatur, Produktionsmenge oder Betriebsstunden. Ein erfahrener Techniker zählt Ihnen schnell zwanzig Einflussfaktoren auf, und die meisten davon sind unwesentlich. Darauf weist auch Energiemanagement-Experte Alexandre Trich <a href="https://www.klimaschutz-niedersachsen.de/zielgruppen/unternehmen/Interviews/KU-Interview-Trich.php" rel="nofollow noopener noreferrer" target="_blank">im Interview der Klimaschutz- und Energieagentur Niedersachsen</a> hin. Er rät, die Kennzahlen am Produkt oder Nutzen auszurichten, für den die Energie aufgewendet wird.</p>
+<h3 id="kennzahl-bilden-absolut-oder-relativ" tabindex="-1">4. Kennzahl bilden: absolut oder relativ</h3>
+<p>In den meisten Fällen nehmen Sie eine Verhältniskennzahl, denn ein absoluter kWh-Wert sagt allein wenig. Als Beispiele nennt das Umweltbundesamt kWh pro kg Produkt oder kWh pro Tonne Rohmaterial ohne Ausschuss. Bei Gebäuden ist es kWh pro m² Nutzfläche, witterungsbereinigt. Die Bezugsgröße muss messbar sein und im selben Takt erfasst werden wie der Verbrauch. Monatliche Gaswerte gegen Produktionsmengen aus dem Quartalsbericht zu stellen, geht nicht. Für einen Bereich dürfen Sie auch zwei Kennzahlen bilden, etwa beim Kesselhaus eine für den Wirkungsgrad und eine für den Verbrauch pro Tonne Dampf.</p>
+<h3 id="normalisieren-wo-einflusse-schwanken" tabindex="-1">5. Normalisieren, wo Einflüsse schwanken</h3>
+<p>Normalisieren heißt: Sie rechnen Daten so um, dass Sie unter gleichwertigen Bedingungen vergleichen. Ein kalter Winter darf nicht wie Verschwendung aussehen, und ein Auftragsrückgang nicht wie Effizienz. Das Umweltbundesamt beschreibt <a href="https://www.umweltbundesamt.de/themen/wirtschaft-konsum/wirtschaft-umwelt/umwelt-energiemanagement/energiemanagementsysteme/iso-50005/element-5" rel="nofollow noopener noreferrer" target="_blank">vier Stufen</a>. Zuerst sammeln Sie die messbaren Einflussfaktoren. Dann prüfen Sie den Zusammenhang mit dem Bestimmtheitsmaß R². Im UBA-Beispiel liegt es bei 0,9566, die Produktionsmenge erklärt also gut 95 % der Verbrauchsschwankungen. Bei mehreren Variablen hilft eine Regressionsanalyse: Im Beispiel erklärt die Außentemperatur etwa 30 % des Erdgasverbrauchs und die Trocknungsmenge etwa 10 %. Zum Schluss wird die Analyse auf alle wesentlichen Verbraucher ausgeweitet. Lässt sich eine stark zusammengefasste Kennzahl wegen zu vieler Einflüsse nicht normalisieren, empfiehlt das Umweltbundesamt, sie in kleinere, normalisierbare Kennzahlen aufzuteilen.</p>
+<h3 id="ausgangsbasis-festlegen-dokumentieren-anpassen" tabindex="-1">6. Ausgangsbasis festlegen, dokumentieren, anpassen</h3>
+<p>Als Referenzzeitraum dient meist ein Kalenderjahr, das passt zum Takt der Umwelterklärung. Für die Dokumentation verlangt die ISO 50001 unter anderem das Verfahren, mit dem Sie die Kennzahlen bestimmen und aktualisieren, außerdem Kennzahlwerte, Ausgangsbasis und relevante Variablen, einen Plan zur Datensammlung, Angaben zur Genauigkeit der Messgeräte und den Umgang mit wesentlichen Abweichungen. Die Ausgangsbasis müssen Sie neu festlegen, wenn die Kennzahlen die energiebezogene Leistung nicht mehr abbilden, wenn sich statische Faktoren stark verändert haben oder wenn ein vorher festgelegtes Verfahren das vorsieht. Das ist zum Beispiel der Fall, wenn eine neue Fertigungslinie dazukommt oder ein Gebäude verkauft wird. Die Ursachen von Abweichungen klärt man nach dem UBA-Leitfaden sinnvollerweise im Controlling, und genau diese Ursachenklärung macht das System wirksam.</p>
+<h2 id="rechenbeispiel-warum-die-einfache-verhaltniszahl-tauschen-kann" tabindex="-1">Rechenbeispiel: Warum die einfache Verhältniszahl täuschen kann</h2>
+<p>Angenommen, ein Kunststoffverarbeiter verbraucht im Basisjahr 8.200 MWh Strom und Erdgas und stellt 12.000 Tonnen her. Sein Kernindikator R liegt bei 0,683 MWh/t. Im Folgejahr sinkt die Menge wegen schwächerer Aufträge auf 10.500 Tonnen, der Verbrauch auf 7.300 MWh. R steigt damit auf 0,695 MWh/t. In der Umwelterklärung sieht das nach einer Verschlechterung um knapp 2 % aus.</p>
+<p>Die Regressionsanalyse der Monatswerte zeigt aber eine Grundlast von rund 3.000 MWh im Jahr für Hallenheizung, Druckluftnetz und Kühlung, die unabhängig von der Menge anfällt. Dazu kommen etwa 0,43 MWh pro Tonne. Für 10.500 Tonnen ergibt das einen erwarteten Verbrauch von 7.515 MWh (3.000 + 0,43 × 10.500). Tatsächlich verbraucht wurden 7.300 MWh, also 215 MWh oder knapp 2,9 % weniger, als die normalisierte Ausgangsbasis erwarten lässt. Der Betrieb ist effizienter geworden, und die einfache Verhältniszahl hat das versteckt.</p>
+<p>Im <a href="https://www.umweltbundesamt.de/system/files/medien/1410/publikationen/2020_04_07_energiemanagementsysteme_bf.pdf" rel="nofollow noopener noreferrer" target="_blank">Praxisbeispiel des Umweltbundesamts</a> funktioniert das genauso. Die Ausgangsbasis von 3.237 MWh (2017) wird auf 2.748 MWh normalisiert, der Ist-Wert liegt bei 2.509 MWh. Das sind 239 MWh oder 8,7 % weniger. Das Ziel von 10 % wurde damit um 1,3 Prozentpunkte verfehlt, trotzdem sanken die Kosten um 45.319 € und die CO₂-Emissionen um 145 t. Für die Umwelterklärung bleibt die EMAS-Pflicht bestehen, A, B und R anzugeben. Erläutern Sie daneben die normalisierte Sicht, sonst ziehen Leser und Gutachter aus der rohen Zahl den falschen Schluss.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-20616/1797474754820_Rechenbeispiel-Warum-die-einfache-Verhaltniszahl-tauschen-kann.jpeg" alt="Rechenbeispiel: Warum die einfache Verhältniszahl täuschen kann"></p>
+<h2 id="beispiele-fur-betriebe-kommunen-und-versorger" tabindex="-1">Beispiele für Betriebe, Kommunen und Versorger</h2>
+<p>Welche Kennzahlen sinnvoll sind, hängt davon ab, wofür Sie Energie einsetzen. Die Tabelle zeigt bewährte Kombinationen. Der Kernindikator steht dabei für die Umwelterklärung, die Steuerungskennzahlen sind für die wesentlichen Verbraucher gedacht.</p>
+<table>
+<thead>
+<tr>
+<th>Organisation</th>
+<th>Kernindikator (EMAS)</th>
+<th>Steuerungskennzahlen</th>
+<th>Zu normalisieren nach</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>KMU, Metallbearbeitung</td>
+<td>MWh pro Tonne Fertigteile</td>
+<td>kWh Druckluft pro m³, kWh pro Maschinenstunde</td>
+<td>Produktionsmenge, Schichten</td>
+</tr>
+<tr>
+<td>Industrie mit Dampf</td>
+<td>MWh pro Tonne Produkt</td>
+<td>Brennstoff pro Tonne Dampf, Kesselwirkungsgrad</td>
+<td>Dampfmenge, Teillastanteil</td>
+</tr>
+<tr>
+<td>Lebensmittelbetrieb</td>
+<td>MWh pro Tonne Rohware</td>
+<td>kWh Kälte pro Tonne Kühlgut</td>
+<td>Außentemperatur, Menge</td>
+</tr>
+<tr>
+<td>Kommune</td>
+<td>MWh pro Einwohner</td>
+<td>kWh/m² je Schule und Halle, kWh pro Lichtpunkt</td>
+<td>Gradtagzahlen, Nutzungsstunden</td>
+</tr>
+<tr>
+<td>Stadtwerk</td>
+<td>MWh Einsatz pro MWh Erzeugung</td>
+<td>Netzverluste in %, Hilfsenergie der Erzeugungsanlagen</td>
+<td>Abgabemenge, Witterung</td>
+</tr>
+</tbody>
+</table>
+<p>Bei Dampferzeugern ist der Effizienzhebel oft größer als bei allen anderen Verbrauchern zusammen. Was dort wirkt, haben wir unter <a href="https://planegy.de/blog/dampferzeuger-effizienz" target="_blank" rel="noopener">Effizienzsteigerung bei Dampferzeugern</a> zusammengestellt. Kommunen verwalten häufig Dutzende Liegenschaften. Dort lohnt es sich, die Einwohnerkennzahl für die Erklärung und die witterungsbereinigten Gebäudekennzahlen für die Steuerung von Anfang an getrennt zu führen. Die Gebäudedaten fließen später auch in die kommunale Wärmeplanung ein.</p>
+<h2 id="unsere-sicht-kennzahlen-nicht-nur-fur-den-bericht-wahlen" tabindex="-1">Unsere Sicht: Kennzahlen nicht nur für den Bericht wählen</h2>
+<blockquote>
+<p>Wir arbeiten seit über 20 Jahren im Energiesektor. Für uns ist die Kennzahl der Anfang der Arbeit und nicht ihr Ergebnis. Wer seine EMAS-Energiekennzahlen nur so auswählt, dass die Umwelterklärung durch die Prüfung kommt, hat am Ende eine Zahl und keine Steuerung. Wir empfehlen deshalb, Kernindikator und Steuerungskennzahlen in einem Durchgang festzulegen, aus denselben Messdaten und mit derselben Systemgrenze.</p>
+<p>Wir bewerten dabei technologieoffen. Zeigt eine sauber normalisierte Kennzahl, dass das Kesselhaus der größte Hebel ist, gehört als Nächstes der Vergleich der Optionen auf den Tisch, von der Effizienzmaßnahme bis zum Wechsel des Energieträgers. Herstellerinteressen spielen dabei keine Rolle. Aus den Kennzahlen werden so Maßnahmen, und für diese Maßnahmen suchen wir passende Fördermittel.</p>
+<p>Den Pflegeaufwand sollte niemand unterschätzen. Kennzahlen, die jedes Jahr per Hand aus Zählerlisten zusammengetragen werden, veralten schnell. Deshalb verbinden wir die Energiedaten mit automatisierten KPI-Dashboards, damit Abweichungen sichtbar werden, solange Sie noch gegensteuern können.</p>
+<p><em>Alexios Donas</em></p>
+</blockquote>
+<h2 id="energiekennzahlen-mit-planegy-aufbauen" tabindex="-1">Energiekennzahlen mit PLANEGY aufbauen</h2>
+<p>Wenn Sie EMAS einführen, die Umwelterklärung neu aufsetzen oder als Unternehmen über 7,5 GWh die Vorgaben des Energieeffizienzgesetzes erfüllen müssen, unterstützen wir Sie von der Datenanalyse bis zur Umsetzung. Dazu gehören das Energieaudit nach EN 16247, die Beratung zu EMAS und ISO 50001 und automatisiertes ESG- und CSRD-Reporting mit KPI-Dashboards und Anbindung an Ihr ERP-System. Für die Maßnahmen, die aus Ihren Kennzahlen folgen, übernehmen wir auf Wunsch die Fördermittelsuche und die Antragstellung.</p>
+<p><img src="https://csuxjmfbwmkxiegfpljm.supabase.co/storage/v1/object/public/blog-images/organization-20616/1783501985791_planegy.jpg" alt="PLANEGY"></p>
+<p>Einen Überblick über unsere Leistungen zu Energieeffizienz und ESG finden Sie unter <a href="https://planegy.de/leistungen" target="_blank" rel="noopener">unseren Leistungen</a>. Für Industriebetriebe gibt es eine eigene Seite zu <a href="https://planegy.de/industrie" target="_blank" rel="noopener">Energieaudit und Energieberatung für die Industrie</a>. Kommunen, die eine laufende Begleitung möchten, finden das <a href="https://planegy.de/klimamanager-service" target="_blank" rel="noopener">Klimaschutzmanagement im Abo</a>.</p>
+<h2 id="haufige-fragen" tabindex="-1">Häufige Fragen</h2>
+<h3 id="reicht-der-gesamtenergieverbrauch-als-emas-energiekennzahl" tabindex="-1">Reicht der Gesamtenergieverbrauch als EMAS-Energiekennzahl?</h3>
+<p>Nein. Der Kernindikator besteht immer aus dem absoluten Wert A, der Bezugsgröße B und dem Verhältnis R, und dazu kommt der Verbrauch erneuerbarer Energien. Für die interne Steuerung brauchen Ihre wesentlichen Energieverbraucher außerdem eigene Kennzahlen, sonst können Sie Verbesserungen nicht einer Maßnahme zuordnen.</p>
+<h3 id="darf-ich-die-bezugsgrosse-spater-andern" tabindex="-1">Darf ich die Bezugsgröße später ändern?</h3>
+<p>Ja, aber nicht ohne Aufwand. Sie erläutern die Änderung in der Umwelterklärung und rechnen die Vorjahre mit der neuen Bezugsgröße nach, damit mindestens drei Jahre vergleichbar bleiben. Deshalb lohnt es sich, B gleich so zu wählen, dass es auch geplante Erweiterungen übersteht.</p>
+<h3 id="ersetzt-emas-das-energieaudit" tabindex="-1">Ersetzt EMAS das Energieaudit?</h3>
+<p>Für Unternehmen, die zum Energieaudit verpflichtet sind, ja. Nach § 8 EDL-G sind Unternehmen mit eingerichtetem EMAS-System von der Auditpflicht freigestellt. Dafür muss das System aber die energiebezogenen Anforderungen tatsächlich erfüllen, und dazu gehören belastbare Energiekennzahlen.</p>
+<h3 id="wie-oft-sollten-energiekennzahlen-ausgewertet-werden" tabindex="-1">Wie oft sollten Energiekennzahlen ausgewertet werden?</h3>
+<p>Für die Umwelterklärung jährlich. Zur Steuerung sollten Sie die wesentlichen Verbraucher monatlich auswerten, denn nur dann erkennen Sie eine Abweichung noch im laufenden Jahr. Für eine Regressionsanalyse brauchen Sie ohnehin mehrere Datenpunkte pro Jahr, zwölf Monatswerte sind das Minimum.</p>
+<h3 id="was-tun-wenn-eine-kennzahl-sich-nicht-normalisieren-lasst" tabindex="-1">Was tun, wenn eine Kennzahl sich nicht normalisieren lässt?</h3>
+<p>Meist ist sie zu grob zusammengefasst, zum Beispiel der Gesamtverbrauch eines Standorts mit vielen verschiedenen Prozessen. Teilen Sie sie in kleinere Kennzahlen auf, die sich jeweils einer Hauptvariable zuordnen lassen. Dafür sind oft zusätzliche Unterzähler nötig.</p>
+<h2 id="quellen" tabindex="-1">Quellen</h2>
+<p><a href="https://eur-lex.europa.eu/eli/reg/2009/1221/oj?locale=de" rel="nofollow noopener noreferrer" target="_blank">EUR-Lex: Verordnung (EG) Nr. 1221/2009 (EMAS), Anhang IV</a>
+<a href="https://www.bundesumweltministerium.de/meldung/modernisierung-der-emas-verordnung-in-kraft-getreten" rel="nofollow noopener noreferrer" target="_blank">BMUKN: Modernisierung der EMAS-Verordnung in Kraft getreten</a>
+<a href="https://www.emas.de/aktuelles/news/15-01-19-emas-novelle-2019" rel="nofollow noopener noreferrer" target="_blank">EMAS: Die Änderungen der Novelle 2017/2019 im Überblick</a>
+<a href="https://www.emas.de/schritt6" rel="nofollow noopener noreferrer" target="_blank">EMAS anwenden, Schritt 6: Kernindikatoren</a>
+<a href="https://www.umweltbundesamt.de/system/files/medien/376/publikationen/umweltkennzahlen_in_der_praxis_leitfaden_barrierefrei.pdf" rel="nofollow noopener noreferrer" target="_blank">Umweltbundesamt: Umweltkennzahlen in der Praxis</a>
+<a href="https://www.umweltbundesamt.de/themen/wirtschaft-konsum/wirtschaft-umwelt/umwelt-energiemanagement/energiemanagementsysteme/iso-50005/element-5" rel="nofollow noopener noreferrer" target="_blank">Umweltbundesamt: Element 5, EnPI und EnB</a>
+<a href="https://www.emas.de/fileadmin/user_upload/4-pub/EMAS-und-DIN-EN-ISO-50001.pdf" rel="nofollow noopener noreferrer" target="_blank">EMAS: Erfüllung der Anforderungen der DIN EN ISO 50001 durch EMAS</a>
+<a href="https://www.umweltbundesamt.de/system/files/medien/1/dokumente/exkurs_-_bestimmung_und_darstellung_der_verbesserung_der_energiebezogenen_leistung.pdf" rel="nofollow noopener noreferrer" target="_blank">Umweltbundesamt: Bestimmung und Darstellung der Verbesserung der energiebezogenen Leistung</a>
+Gesetze im Internet: § 8 EnEfG
+<a href="https://www.klimaschutz-niedersachsen.de/Auswirkungen-des-Energieeffizienzgesetzes-und-der-VALERI-Norm-fuer-Unternehmen-3751" rel="nofollow noopener noreferrer" target="_blank">Klimaschutz- und Energieagentur Niedersachsen: Auswirkungen des Energieeffizienzgesetzes</a>
+<a href="https://www.umweltbundesamt.de/system/files/medien/1410/publikationen/2020_04_07_energiemanagementsysteme_bf.pdf" rel="nofollow noopener noreferrer" target="_blank">Umweltbundesamt: Energiemanagementsysteme in der Praxis</a>
+<a href="https://www.klimaschutz-niedersachsen.de/_downloads/FaktenpapiereLeitfaeden/2025_Leitfaden_BEM_final.pdf" rel="nofollow noopener noreferrer" target="_blank">Klimaschutz- und Energieagentur Niedersachsen: Leitfaden Betriebliches Energiemanagement</a>
+<a href="https://www.klimaschutz-niedersachsen.de/zielgruppen/unternehmen/Interviews/KU-Interview-Trich.php" rel="nofollow noopener noreferrer" target="_blank">Klimaschutz- und Energieagentur Niedersachsen: Interview zu Energiekennzahlen in KMU</a>
+Gesetze im Internet: § 8 EDL-G</p>
+<h2 id="empfehlungen" tabindex="-1">Empfehlungen</h2>
+<ul>
+<li><a href="https://planegy.de/blog/energiedatenmanagement-aufbau" target="_blank" rel="noopener">Energiedatenmanagement-Aufbau: Der 5-Schritte-Weg zur Praxis</a></li>
+<li><a href="https://planegy.de/blog/dampferzeuger-effizienz" target="_blank" rel="noopener">Effizienzsteigerung bei Dampferzeugern: Diese Hebel wirken</a></li>
+<li><a href="https://planegy.de/blog/energieaudit-pflicht-2026-was-unternehmen-wissen-mussen" target="_blank" rel="noopener">Energieaudit-Pflicht 2026: Was Unternehmen wissen müssen</a></li>
+<li><a href="https://planegy.de/blog/emissionsfaktoren-auswahl-csrd" target="_blank" rel="noopener">Emissionsfaktoren für die CSRD richtig auswählen und belegen</a></li>
+</ul>
+    </div>
+    <div class="cta-banner">
+      <h3>Sie haben ein Energieprojekt?</h3>
+      <p>Beschreiben Sie uns kurz Ihre Ausgangssituation. Wir prüfen gemeinsam, ob und wie PLANEGY unterstützen kann.</p>
+      <a href="/kontakt">Projekt besprechen →</a>
+    </div>
+  </article>
+  <aside class="sidebar">
+    <div class="sidebar-card author-card">
+      <div class="author-avatar"><img src="alexios-donas.jpg" alt="Alexios Donas" style="width:100%;height:100%;border-radius:50%;object-fit:cover"></div>
+      <div class="author-name">Alexios Donas</div>
+      <div class="author-role">Energieberater & Gründer PLANEGY<br/>Zertifizierter Kommunaler Wärmemanager & European Energy Manager (EUREM)</div>
+      <a href="/kontakt" class="author-cta">Projekt besprechen</a>
+    </div>
+    <div class="sidebar-card">
+      <h3>📌 Leistungen</h3>
+      <a href="/leistungen" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Alle Leistungen</a>
+      <a href="/kommunen" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Für Kommunen</a>
+      <a href="/stadtwerke" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Für Stadtwerke</a>
+      <a href="/industrie" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Für Industrie &amp; Gewerbe</a>
+    </div>
+    <div class="sidebar-card">
+      <h3>📚 Mehr entdecken</h3>
+      <p style="font-size:.82rem;color:var(--slate);line-height:1.6">Weitere Fachartikel zu Energie, Wärmeplanung und Nachhaltigkeit im PLANEGY Blog.</p>
+      <a href="/blog" style="display:block;margin-top:.8rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Alle Artikel</a>
+    </div>
+  </aside>
+</div>
+
+<footer>
+  <p>
+    <a href="/">Startseite</a>
+    <a href="/leistungen">Leistungen</a>
+    <a href="/projekte">Projekte</a>
+    <a href="/blog">Blog</a>
+    <a href="/impressum">Impressum</a>
+    <a href="/datenschutz">Datenschutz</a>
+    <a href="#cookie-einstellungen" data-consent-settings>Cookie-Einstellungen</a>
+  </p>
+  <p style="margin-top:.8rem">© 2026 PLANEGY – Alexios Donas · Waiblingen</p>
+</footer>
+
+</body>
+</html>
