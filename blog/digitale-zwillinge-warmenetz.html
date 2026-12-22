@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digitale Zwillinge für Wärmenetze: Nutzen, Daten und Einstieg – PLANEGY</title>
+  <meta name="description" content="Was ein digitaler Zwilling im Wärmenetz leistet, welche Daten er braucht und wie Kommunen und Stadtwerke ihn für Wärmeplan, BEW und Betrieb nutzen." />
+  <meta name="author" content="Alexios Donas, PLANEGY" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Digitale Zwillinge für Wärmenetze: Nutzen, Daten und Einstieg" />
+  <meta property="og:description" content="Was ein digitaler Zwilling im Wärmenetz leistet, welche Daten er braucht und wie Kommunen und Stadtwerke ihn für Wärmeplan, BEW und Betrieb nutzen." />
+  <meta property="og:image" content="https://planegy.de/assets/og-planegy.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="PLANEGY, Ingenieurbüro für Energieplanung" />
+  <meta property="og:url" content="https://planegy.de/blog/digitale-zwillinge-warmenetz" />
+  <meta property="og:site_name" content="PLANEGY" />
+  <meta property="og:locale" content="de_DE" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://planegy.de/assets/og-planegy.png" />
+  <link rel="canonical" href="https://planegy.de/blog/digitale-zwillinge-warmenetz" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "mainEntityOfPage": { "@type": "WebPage", "@id": "https://planegy.de/blog/digitale-zwillinge-warmenetz" },
+    "headline": "Digitale Zwillinge für Wärmenetze: Nutzen, Daten und Einstieg",
+    "author": { "@type": "Person", "name": "Alexios Donas" },
+    "publisher": { "@type": "Organization", "name": "PLANEGY", "url": "https://planegy.de" },
+    "datePublished": "2026-12-22",
+    "dateModified": "2026-12-22",
+    "description": "Was ein digitaler Zwilling im Wärmenetz leistet, welche Daten er braucht und wie Kommunen und Stadtwerke ihn für Wärmeplan, BEW und Betrieb nutzen."
+  }
+  </script>
+  <script src="/assets/consent.js" defer></script>
+  <link rel="stylesheet" href="/assets/fonts.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%231a7fd4'/><text y='.9em' font-size='75' x='12'>⚡</text></svg>" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --blue:#1a7fd4; --blue-l:#3b9ae1; --blue-d:#1565b0; --navy:#0d2b5e; --slate:#64748b; --border:#e2e8f0; --off:#f8fafc; }
+    html { scroll-behavior: smooth; }
+    body { font-family:'Inter',sans-serif; color:var(--navy); background:#fff; -webkit-font-smoothing:antialiased; }
+    nav { background:var(--navy); padding:0 5%; display:flex; align-items:center; justify-content:space-between; height:70px; position:sticky; top:0; z-index:100; }
+    .nav-logo { font-family:'DM Sans',sans-serif; font-size:1.4rem; font-weight:800; color:#fff; text-decoration:none; letter-spacing:-.5px; }
+    .nav-logo span { color:var(--blue-l); }
+    .nav-back { font-size:.85rem; color:rgba(255,255,255,.6); text-decoration:none; display:flex; align-items:center; gap:.4rem; transition:color .2s; }
+    .nav-back:hover { color:#fff; }
+    .article-hero { background:linear-gradient(135deg,#0d2b5e,#1a7fd4); padding:70px 5% 60px; position:relative; overflow:hidden; }
+    .article-hero::before { content:"🌡️"; position:absolute; right:8%; top:50%; transform:translateY(-50%); font-size:14rem; opacity:.07; line-height:1; pointer-events:none; }
+    .hero-inner { max-width:860px; margin:0 auto; position:relative; z-index:1; }
+    .breadcrumb { display:flex; align-items:center; gap:.5rem; margin-bottom:1.5rem; font-size:.8rem; }
+    .breadcrumb a { color:rgba(255,255,255,.5); text-decoration:none; }
+    .breadcrumb a:hover { color:rgba(255,255,255,.9); }
+    .breadcrumb span { color:rgba(255,255,255,.3); }
+    .article-cat { display:inline-block; background:#1a7fd4; color:#fff; font-size:.72rem; font-weight:700; padding:.3rem .8rem; border-radius:4px; text-transform:uppercase; letter-spacing:.06em; margin-bottom:1rem; }
+    .article-hero h1 { font-family:'DM Sans',sans-serif; font-size:clamp(1.6rem,3.5vw,2.4rem); font-weight:800; color:#fff; line-height:1.15; letter-spacing:-.02em; margin-bottom:1rem; }
+    .article-meta { display:flex; align-items:center; gap:1.5rem; flex-wrap:wrap; }
+    .article-meta span { font-size:.82rem; color:rgba(255,255,255,.55); }
+    .article-meta strong { color:rgba(255,255,255,.8); }
+    .article-layout { max-width:1100px; margin:0 auto; padding:60px 5% 80px; display:grid; grid-template-columns:1fr 280px; gap:4rem; align-items:start; }
+    .article-body { min-width:0; }
+    .prose h2 { font-family:'DM Sans',sans-serif; font-size:1.4rem; font-weight:800; color:var(--navy); margin:2.5rem 0 .8rem; padding-bottom:.5rem; border-bottom:2px solid var(--blue); display:inline-block; }
+    .prose h3 { font-size:1.05rem; font-weight:700; color:var(--navy); margin:1.5rem 0 .5rem; }
+    .prose p { font-size:.97rem; color:#374151; line-height:1.85; margin-bottom:1rem; }
+    .prose ul,.prose ol { padding-left:1.5rem; margin-bottom:1rem; }
+    .prose li { font-size:.95rem; color:#374151; line-height:1.75; margin-bottom:.4rem; }
+    .prose strong { color:var(--navy); font-weight:700; }
+    .prose a { color:var(--blue); text-decoration:none; }
+    .prose a:hover { text-decoration:underline; }
+    .prose table { width:100%; border-collapse:collapse; margin:1.5rem 0; font-size:.88rem; }
+    .prose th { background:var(--navy); color:#fff; padding:.75rem 1rem; text-align:left; font-weight:600; }
+    .prose td { padding:.65rem 1rem; border-bottom:1px solid var(--border); color:#374151; }
+    .prose tr:nth-child(even) td { background:var(--off); }
+    .sidebar { position:sticky; top:90px; }
+    .sidebar-card { background:var(--off); border:1px solid var(--border); border-radius:14px; padding:1.5rem; margin-bottom:1.2rem; }
+    .sidebar-card h3 { font-family:'DM Sans',sans-serif; font-size:.95rem; font-weight:800; color:var(--navy); margin-bottom:1rem; }
+    .author-card { text-align:center; }
+    .author-avatar { width:70px; height:70px; border-radius:50%; background:linear-gradient(135deg,var(--navy),var(--blue)); display:flex; align-items:center; justify-content:center; font-size:2rem; margin:0 auto 1rem; }
+    .author-name { font-weight:700; font-size:.92rem; color:var(--navy); }
+    .author-role { font-size:.78rem; color:var(--slate); margin-top:.2rem; }
+    .author-cta { display:block; margin-top:1rem; background:var(--blue); color:#fff; text-decoration:none; padding:.6rem; border-radius:8px; font-size:.82rem; font-weight:700; text-align:center; transition:background .2s; }
+    .author-cta:hover { background:var(--blue-d); }
+    .cta-banner { background:linear-gradient(135deg,var(--navy),#1a4a8a); border-radius:16px; padding:2.5rem; margin-top:3rem; text-align:center; }
+    .cta-banner h3 { font-family:'DM Sans',sans-serif; font-size:1.2rem; font-weight:800; color:#fff; margin-bottom:.5rem; }
+    .cta-banner p { color:rgba(255,255,255,.6); font-size:.88rem; margin-bottom:1.2rem; }
+    .cta-banner a { background:var(--blue); color:#fff; text-decoration:none; padding:.75rem 1.5rem; border-radius:10px; font-weight:700; font-size:.9rem; display:inline-block; transition:background .2s; }
+    .cta-banner a:hover { background:var(--blue-d); }
+    footer { background:var(--navy); padding:30px 5%; text-align:center; }
+    footer p { font-size:.82rem; color:rgba(255,255,255,.4); }
+    footer a { color:rgba(255,255,255,.5); text-decoration:none; margin:0 .7rem; }
+    footer a:hover { color:var(--blue-l); }
+    @media(max-width:900px) { .article-layout { grid-template-columns:1fr; } .sidebar { position:static; } }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="/" class="nav-logo">PLAN<span>EGY</span></a>
+  <a href="/blog" class="nav-back">← Zurück zum Blog</a>
+</nav>
+
+<div class="article-hero">
+  <div class="hero-inner">
+    <div class="breadcrumb">
+      <a href="/">Startseite</a>
+      <span>/</span>
+      <a href="/blog">Blog</a>
+      <span>/</span>
+      <span style="color:rgba(255,255,255,.7)">Digitale Zwillinge für Wärmenetze: Nutzen, Daten und Einstieg</span>
+    </div>
+    <div class="article-cat">Wärmeplanung</div>
+    <h1>Digitale Zwillinge für Wärmenetze: Nutzen, Daten und Einstieg</h1>
+    <div class="article-meta">
+      <span>📅 <strong>Dezember 2026</strong></span>
+      <span>⏱ <strong>13 Min. Lesezeit</strong></span>
+      <span>👤 <strong>Alexios Donas</strong>, PLANEGY</span>
+    </div>
+  </div>
+</div>
+
+<div class="article-layout">
+  <article class="article-body">
+    <div class="prose">
+      
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-20616/1797733892129_Technikerin-pruft-Temperaturfuhler-an-Fernwarmeleitung.jpeg" alt="Eine Technikerin überprüft den Temperatursensor an einer Fernwärmeleitung."></p>
+<p>Ein digitaler Zwilling bildet Ihr Wärmenetz oder Ihr Gemeindegebiet virtuell ab. Damit lassen sich Szenarien rechnen, Verluste finden und Ausbauentscheidungen begründen, bevor ein Bagger anrückt. Ob sich das lohnt, hängt kaum von der Software ab. Es hängt davon ab, ob Daten, Fragestellung und Förderlogik von Anfang an zusammenpassen. Eine Kommune, die ihren Wärmeplan nach WPG aufstellt, ein Stadtwerk vor dem Dekarbonisierungsfahrplan und ein Industriebetrieb mit eigenem Prozesswärmenetz brauchen dafür jemanden, der die technischen Optionen neutral bewertet und den Weg bis zum Förderbescheid kennt. Genau so arbeiten wir bei PLANEGY: technologieoffen, ohne eigene Produkte, von der Analyse bis zur Umsetzung.</p>
+<div data-blg-cta="after_tldr" data-blg-cta-layout="split" style="margin:28px 0;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;box-sizing:border-box;"><div style="border-radius:26px;padding:min(22px,3.2vw);background:radial-gradient(circle at 100% 0%,#d6e8f7 0 150px,rgba(255,255,255,0) 151px),radial-gradient(circle at 0% 100%,#d6e8f7 0 130px,rgba(255,255,255,0) 131px),linear-gradient(180deg,#e4f0fa 0%,#f1f7fc 100%);"><div style="background:#ffffff;border-radius:18px;box-shadow:0 12px 34px rgba(0,0,0,0.13);overflow:hidden;"><div style="display:flex;flex-wrap:wrap;"><div style="flex:1 0 36%;min-width:220px;box-sizing:border-box;padding:30px 76px 30px 26px;color:#ffffff;background:linear-gradient(104deg,#0c3c65 0%,#07233a 82%,rgba(0,0,0,0) 82.15%);"><div style="margin:0 0 14px;"><span style="display:inline-block;max-width:100%;box-sizing:border-box;border-radius:999px;padding:6px 13px;font-size:12px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;line-height:1.3;background:#ffffff;color:#0f4b7e;">PLANEGY</span></div><div style="font-size:12px;opacity:0.75;">planegy.de</div></div><div style="flex:999 1 300px;min-width:0;padding:30px 28px;"><div style="font-size:23px;font-weight:800;line-height:1.2;letter-spacing:-0.01em;color:#1f2937;margin:0;">Wärmenetze fundiert weiterentwickeln</div><div style="font-size:15px;line-height:1.55;color:#64748b;margin:0 0 22px;">PLANEGY bewertet Energietechnologien neutral und begleitet Kommunen und Unternehmen von der Analyse bis zur Umsetzung maßgeschneiderter Lösungen.</div><a href="https://planegy.de/leistungen" style="display:inline-flex;align-items:center;gap:9px;border-radius:10px;font-weight:700;font-size:15px;text-decoration:none;padding:13px 22px 13px 26px;background:#1A7FD4;color:#ffffff;">Kommunale Wärmeplanung<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="display:block;flex:0 0 auto;"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></div></div></div></div></div>
+<h2 id="kurz-gesagt" tabindex="-1">Kurz gesagt</h2>
+<ul>
+<li>Ein digitaler Zwilling unterscheidet sich vom digitalen Modell durch den automatisierten Datenaustausch in beide Richtungen. Er kann also auf das reale Netz zurückwirken.</li>
+<li>In der kommunalen Wärmeplanung werden Zwillinge vor allem in Bestands- und Potenzialanalyse und für Zielszenarien eingesetzt. Laut einer Bundesstudie nutzen rund 16 % der untersuchten Kommunen solche Werkzeuge, über 90 % davon extern betrieben.</li>
+<li>Im Netzbetrieb zeigt der Zwilling Wärmeverluste je Rohrabschnitt, hydraulische Kurzschlüsse und die Folgen einer Temperaturabsenkung.</li>
+<li>Der Nutzen steht und fällt mit Datenqualität, Messtechnik und klar vertraglich gesicherten Datenrechten.</li>
+<li>Machbarkeitsstudien für neue Wärmenetze fördert die BEW weiter mit 50 %. Die Förderung für Transformationspläne ist seit April 2026 bis auf industrielle Prozesswärmenetze eingestellt.</li>
+</ul>
+<h2 id="inhaltsverzeichnis" tabindex="-1">Inhaltsverzeichnis</h2>
+<ul>
+<li><a href="#modell-schatten-zwilling-worin-der-unterschied-liegt">Modell, Schatten, Zwilling: worin der Unterschied liegt</a></li>
+<li><a href="#wo-der-zwilling-in-der-kommunalen-warmeplanung-hilft">Wo der Zwilling in der kommunalen Wärmeplanung hilft</a></li>
+<li><a href="#im-netzbetrieb-vom-validierten-modell-zur-live-optimierung">Im Netzbetrieb: vom validierten Modell zur Live-Optimierung</a></li>
+<li><a href="#welche-daten-und-welche-technik-sie-brauchen">Welche Daten und welche Technik Sie brauchen</a></li>
+<li><a href="#forderung-und-pflichten-fur-warmenetzbetreiber">Förderung und Pflichten für Wärmenetzbetreiber</a></li>
+<li><a href="#so-gehen-sie-ein-zwillingsprojekt-an">So gehen Sie ein Zwillingsprojekt an</a></li>
+<li><a href="#warmeplanung-und-netzkonzept-aus-einer-hand">Wärmeplanung und Netzkonzept aus einer Hand</a></li>
+<li><a href="#unsere-sicht-auf-digitale-zwillinge">Unsere Sicht auf digitale Zwillinge</a></li>
+<li><a href="#haufige-fragen">Häufige Fragen</a></li>
+<li><a href="#quellen">Quellen</a></li>
+</ul>
+<h2 id="modell-schatten-zwilling-worin-der-unterschied-liegt" tabindex="-1">Modell, Schatten, Zwilling: worin der Unterschied liegt</h2>
+<p>Im Gespräch mit Softwareanbietern fällt das Wort „digitaler Zwilling“ schnell. Oft ist damit ein ordentliches GIS-Modell gemeint, also eine Karte mit Gebäuden, Leitungen und Wärmebedarfen. Das ist nützlich, aber noch kein Zwilling. Bayernwerk unterscheidet <a href="https://www.bayernwerk.de/content/dam/revu-global/bayernwerk/politik-bayern/Analysen-Innovationen/241001-digitaler-zwilling.pdf" rel="nofollow noopener noreferrer" target="_blank">drei Stufen nach der Art des Datenaustauschs</a>: Beim digitalen Modell wird manuell abgeglichen, beim digitalen Schatten fließen Daten automatisch vom realen System ins Modell, beim digitalen Zwilling fließen sie automatisch in beide Richtungen. Erst die letzte Stufe kann auf das reale Netz einwirken, etwa indem sie Vorlauftemperaturen oder Pumpenleistungen vorschlägt oder setzt.</p>
+<p>Das IEA-Programm für Fernwärme und -kälte beschreibt den Zwilling als <a href="https://nachhaltigwirtschaften.at/de/iea/publikationen/schriftenreihe-2024-41-iea-dhc-annex-ts4.pdf" rel="nofollow noopener noreferrer" target="_blank">computergestütztes Modell, das das Verhalten eines physischen Systems in Echtzeit nachbildet</a>, und nennt drei Entwicklungsschritte für Wärmenetze: von offline zu online, die Einbindung von Sensoren und Aktoren und schließlich bidirektionale Echtzeitdienste. Typische Anwendungen sind Überwachung, Fehlererkennung, Prognose und Betriebsoptimierung.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-20616/1797734004066_Drei-Stufen-des-digitalen-Warmenetz-Zwillings.jpeg" alt="Drei Stufen des digitalen Wärmenetz-Zwillings"></p>
+<p>Für Ihre Entscheidung heißt das: Fragen Sie nicht, ob ein Werkzeug „ein Zwilling ist“, sondern welche Stufe Sie für welche Aufgabe brauchen. Für einen Wärmeplan reicht in der Regel ein sauber gepflegtes, datenbasiertes Modell, das Szenarien rechnet. Für die Live-Optimierung eines Fernwärmenetzes brauchen Sie Messdaten in Echtzeit und eine Rückkopplung in die Leittechnik. Wer beides verwechselt, zahlt für Funktionen, die er nicht nutzt, oder merkt zu spät, dass das gekaufte Modell die eigentliche Frage nicht beantwortet.</p>
+<h2 id="wo-der-zwilling-in-der-kommunalen-warmeplanung-hilft" tabindex="-1">Wo der Zwilling in der kommunalen Wärmeplanung hilft</h2>
+<p>Das Wärmeplanungsgesetz verpflichtet die Länder, Wärmepläne bis zum 30. Juni 2026 für Gemeinden mit mehr als 100.000 Einwohnern und bis zum 30. Juni 2028 für alle übrigen sicherzustellen. Für Gemeinden unter 10.000 Einwohnern können die Länder ein vereinfachtes Verfahren vorsehen, und mehrere Gemeinden dürfen gemeinsam planen. Für die meisten Kommunen läuft die Uhr also noch, aber sie läuft: Bis Ende April 2025 lagen laut BBSR erst für <a href="https://www.bbsr.bund.de/BBSR/DE/veroeffentlichungen/sonderveroeffentlichungen/2026/zwillinge-waermeplanung-dl.pdf?__blob=publicationFile&amp;v=2" rel="nofollow noopener noreferrer" target="_blank">488 von rund 10.700 Kommunen Wärmepläne vor</a>, für etwa 5.000 weitere waren sie in Arbeit.</p>
+<p>Dieselbe Studie des Bundesinstituts für Bau-, Stadt- und Raumforschung zeigt, wo urbane digitale Zwillinge den größten Unterschied machen. Rund 16 % der 189 untersuchten Kommunen nutzen solche oder ähnliche Tools, meist in der Bestands- und Potenzialanalyse, und über 90 % greifen auf extern betriebene Lösungen zurück. Beim Zielszenario nach § 17 WPG erleichtert der Zwilling den Vergleich von Varianten, weil sich Eingangsgrößen wie Energieträgerpreise automatisch variieren und Flächenbedarfe etwa für Großwärmepumpen oder Wärmespeicher modellieren lassen. Die praktische Folge: Es bleiben weniger Prüfgebiete übrig, also Teilgebiete, bei denen am Ende niemand sagen kann, ob dort ein Wärmenetz oder eine dezentrale Lösung sinnvoller ist.</p>
+<p>Wie das konkret aussieht, zeigt der <a href="https://brandenburg.de/media_fast/4/2026-0721_KWP-SchwedtOder_Endbericht.pdf" rel="nofollow noopener noreferrer" target="_blank">Wärmeplan der Stadt Schwedt/Oder</a>. Die Daten wurden mindestens auf Baublockebene zusammengefasst und in einem GIS-basierten digitalen Zwilling dargestellt, der Bestand, Potenziale und Zielszenario kartografisch und zeitlich gestaffelt zeigt. Für den Fernwärmeausbau mit 75 neuen Hausanschlüssen, zusätzlich 102 GWh pro Jahr inklusive Netzverlusten und 6,4 km neuer Leitung nennt der Bericht Investitionskosten von 11,8 Mio. € netto, mit BEW-Förderung 7,1 Mio. €. Ein Stadtrat kann mit solchen Zahlen arbeiten, weil sie räumlich verortet und mit der Förderung verrechnet sind.</p>
+<p>In Schwalbach (Saar) dient der Zwilling laut BBSR als zentrales Arbeitswerkzeug: einheitliche Datenqualität, gemeinsames Arbeiten von Verwaltung und Planern, energetische Analysen direkt im Tool und interaktives Filtern, um Eignungsgebiete auszuweisen. Wer tiefer in die Frage einsteigen will, wo ein Netz wirtschaftlich trägt, findet die einzelnen Schritte in unserem Beitrag zur <a href="https://planegy.de/blog/warmenetz-potenzialanalyse" target="_blank" rel="noopener">Potenzialanalyse für Wärmenetze</a>.</p>
+<p>Für kleinere Gemeinden empfiehlt das BBSR in der Regel interkommunale oder kreisweite Lösungen und niedrigschwellige GIS-Werkzeuge statt eines eigenen Zwillings. Das passt zum Konvoi-Verfahren, das das WPG ausdrücklich zulässt: Mehrere Gemeinden teilen sich Datenbasis und Planer, und jede bekommt einen gesetzeskonformen Plan.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-20616/1797733957764_Wo-der-Zwilling-in-der-kommunalen-Warmeplanung-hilft.jpeg" alt="Wo der Zwilling in der kommunalen Wärmeplanung hilft"></p>
+<h2 id="im-netzbetrieb-vom-validierten-modell-zur-live-optimierung" tabindex="-1">Im Netzbetrieb: vom validierten Modell zur Live-Optimierung</h2>
+<p>Für Stadtwerke und Netzbetreiber beginnt der eigentliche Nutzen nach dem Wärmeplan. Die Stadtwerke Hanau haben ihren Zwilling <a href="https://www.fernwaerme-digital.de/fileadmin/Redakteure/fernwaerme-digital/Wissensportal/AGFW/260123_DigiHeat_Anwendungsf%C3%A4lle_SWHanau_V%C3%96.pdf" rel="nofollow noopener noreferrer" target="_blank">in zwei Stufen aufgebaut</a>: zuerst ein detailliertes, validiertes Netzmodell mit historischen Daten, danach die Einbindung von Live-Messdaten für Optimierungen im laufenden Betrieb. Perspektivisch soll das Modell die Kraftwerkseinsatzplanung unterstützen und teilautomatisiert Steuerbefehle ausgeben.</p>
+<p>Die Anwendungsfälle aus Hanau sind sehr greifbar. Die Simulation der Wärmeverluste je Rohrabschnitt, getrennt nach Stahlmantel-, Kunststoffmantel- und Kupferrohren, erlaubt es, Verluste und Sanierungskosten direkt gegenüberzustellen. Eine erste Analyse zeigte Auffälligkeiten an einer Transportleitung, die per Thermografie-Befliegung überprüft werden soll. Außerdem ließen sich hydraulische Kurzschlüsse erkennen, also Stellen, an denen heißes Vorlaufwasser ungenutzt in den Rücklauf gelangt. Werden sie beseitigt, sinkt die Rücklauftemperatur. Und die Absenkung der Vorlauftemperatur von 130 °C auf 90 bis 95 °C lässt sich vorab durchrechnen. Das ist die Voraussetzung dafür, Großwärmepumpen oder Abwärme überhaupt sinnvoll einzubinden.</p>
+<p>Ein Satz aus dem Hanauer Steckbrief trifft den Kern: Statische Auslegungsansätze weichen teils deutlich von den tatsächlichen Betriebszuständen ab, weshalb Ausbaupotenziale nicht ausgereizt werden. Erst reale Verbrauchsdaten der Abnahmestellen zeigen, wie viel Kapazität ein Strang wirklich noch hat. Für ein Stadtwerk, das Neukunden anschließen will, entscheidet das darüber, ob eine neue Leitung nötig ist oder die vorhandene genügt.</p>
+<p>Auch Forschungsprojekte zeigen den Effekt im laufenden Betrieb. Auf dem Campus Lichtwiese der TU Darmstadt mit 14 km Fernwärmenetz führte die <a href="https://www.tu-darmstadt.de/media-einrichtungen/eneff/dokumente_eneff/03ET1638_EnEff_Campus_Schlussbericht_TUDa.pdf" rel="nofollow noopener noreferrer" target="_blank">Live-Auswertung über den digitalen Zwilling</a> unter anderem dazu, dass fehlerhafte Energiezähler erkannt und ausgetauscht wurden. Im Vorhaben DingFESt koppelt das Fraunhofer ITWM <a href="https://www.itwm.fraunhofer.de/de/abteilungen/prozesse-materialien/energienetze-strom-waerme-gas/dingfest-fernwaermenetze.html" rel="nofollow noopener noreferrer" target="_blank">Strömungssimulation, Verbrauchsprognosen mit neuronalen Netzen und modellprädiktive Regelung</a>. Störungen werden früh erkannt, Wartungszyklen lassen sich bedarfsgerecht anpassen, und Betriebskosten und CO₂-Emissionen sinken.</p>
+<h2 id="welche-daten-und-welche-technik-sie-brauchen" tabindex="-1">Welche Daten und welche Technik Sie brauchen</h2>
+<p>Hier scheitern die meisten Projekte, und zwar nicht an der Software. Als Voraussetzungen nennt Bayernwerk hochwertige Daten zu Netzen und Prozessen, eine zuverlässige Netzbeobachtung in Echtzeit, Mess- und Steuertechnik an Kundenanlagen und Betriebsmitteln, stabile Sensorverbindungen und eine sichere Dateninfrastruktur. In vielen Netzen fehlt davon ein guter Teil. Die Leitungsdokumentation ist lückenhaft, Verlegejahre stehen nur in Papierakten, und die Übergabestationen liefern bestenfalls Monatswerte.</p>
+<p>Die Universität Duisburg-Essen beschreibt in ihrer Studie zur <a href="https://www.uni-due.de/imperia/md/content/energie/4m-studie-digitalisierung-in-waermenetzen.pdf" rel="nofollow noopener noreferrer" target="_blank">Digitalisierung in Wärmenetzen</a>, dass erst eine hochaufgelöste thermisch-hydraulische Simulation die vermeidbaren Verluste vom unvermeidbaren Rest trennt. Sinnvoll verknüpfen lassen sich dabei Rohrtyp und Hersteller, Verlegedatum, Störungsstatistik und Ergebnisse früherer Simulationen. Die gute Nachricht kommt aus dem DingFESt-Projekt: Weil die meisten Fernwärmenetze kaum Sensorik haben, werden Messpunkte dort nach dem Minimalitätsprinzip gesetzt, also genau dort, wo sie am meisten Information liefern. Sie müssen nicht das ganze Netz verkabeln, bevor der Zwilling etwas bringt.</p>
+<table>
+<thead>
+<tr>
+<th>Aufgabe</th>
+<th>Nötige Stufe</th>
+<th>Datenbasis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bestands- und Potenzialanalyse im Wärmeplan</td>
+<td>Digitales Modell (GIS)</td>
+<td>Gebäudedaten, Verbräuche, Schornsteinfegerdaten, Potenzialflächen</td>
+</tr>
+<tr>
+<td>Zielszenario und Eignungsgebiete nach § 17 WPG</td>
+<td>Modell mit Szenariorechnung</td>
+<td>wie oben, dazu Preis- und Technologieannahmen</td>
+</tr>
+<tr>
+<td>Machbarkeitsstudie für ein neues Netz</td>
+<td>Netzmodell mit thermisch-hydraulischer Simulation</td>
+<td>Trassen, Lastprofile, Erzeugeroptionen</td>
+</tr>
+<tr>
+<td>Verlustanalyse und Temperaturabsenkung im Bestand</td>
+<td>Validiertes Netzmodell (Schatten)</td>
+<td>historische Messdaten, Rohrdaten, Übergabestationen</td>
+</tr>
+<tr>
+<td>Live-Optimierung und Einsatzplanung</td>
+<td>Digitaler Zwilling</td>
+<td>Echtzeitmessung, Aktorik, sichere Leittechnik-Anbindung</td>
+</tr>
+</tbody>
+</table>
+<p>Ein Punkt gehört an den Anfang jedes Vertrags: die Datenrechte. Das BBSR empfiehlt Kommunen, bei der Zusammenarbeit mit Dienstleistern frühzeitig Datenrechte und Schnittstellen vertraglich zu sichern, denn ohne kommunale Datenhoheit bleibt der Nutzen fortschrittlicher Tools begrenzt. Klären Sie also vor der Vergabe, dass die Rohdaten, das Netzmodell und die Ergebnisse in offenen Formaten bei Ihnen bleiben. Sonst ist die Fortschreibung des Wärmeplans, die das WPG alle fünf Jahre verlangt, an ein bestimmtes Werkzeug gebunden.</p>
+<h2 id="forderung-und-pflichten-fur-warmenetzbetreiber" tabindex="-1">Förderung und Pflichten für Wärmenetzbetreiber</h2>
+<p>Der Zwilling ist auch ein Nachweisinstrument. Die Stadtwerke Hanau nutzen ihn ausdrücklich für technische Nachweise im Transformationsplan und im BEW-Antrag. Die Bundesförderung für effiziente Wärmenetze (BEW) ist das zentrale Bundesprogramm für Neubau und Umbau von Wärmenetzen, Antragsstelle ist das BAFA. Ihre Spielregeln haben sich 2026 geändert.</p>
+<p>Die Förderung von Transformationsplänen über Modul 1 wurde <a href="https://www.bafa.de/SharedDocs/Kurzmeldungen/DE/Energie/20260205_bew_transformationsplaene.html" rel="nofollow noopener noreferrer" target="_blank">zum 1. April 2026 eingestellt</a>, mit einer Ausnahme für industrielle Prozesswärmenetze. Grund ist die gesetzliche Pflicht aus dem WPG, Wärmenetzausbau- und -dekarbonisierungsfahrpläne zum 31. Dezember 2026 vorzulegen. Was gesetzlich gefordert ist, fördert der Bund nicht mehr. Weiter gefördert werden Machbarkeitsstudien für neue Wärmenetze und Planungsleistungen in Anlehnung an die Leistungsphasen 2 bis 4 der HOAI, auch für Transformationsprojekte. In Modul 1 beträgt der Zuschuss laut BAFA-Merkblatt <a href="https://www.bafa.de/SharedDocs/Downloads/DE/Energie/bew_merkblatt_3_1.pdf?__blob=publicationFile&amp;v=7" rel="nofollow noopener noreferrer" target="_blank">50 % der förderfähigen Ausgaben, höchstens 2.000.000 € pro Antrag</a>, in den Investitionsmodulen 2 und 3 sind es 40 %. Ein gefördertes Netz muss mindestens 17 Gebäude oder 101 Wohneinheiten versorgen, und ein neues Netz braucht mindestens 75 % Wärme aus erneuerbaren Energien oder Abwärme.</p>
+<p>Ein Detail aus dem Merkblatt kostet regelmäßig Geld: Untersuchungen, die die BEW-Kriterien nicht erfüllen, sind nicht förderfähig, auch nicht als Alternativszenario. Lassen sich solche Leistungen auf der Rechnung nicht klar abgrenzen, entfällt die Förderung für die gesamten Ausgaben. Wer also im Zwilling munter Varianten rechnen lässt, sollte vorher festlegen, welche davon in die förderfähige Studie gehören. Außerdem dürfen Liefer- und Leistungsverträge erst nach dem Zuwendungsbescheid geschlossen werden. Wie sich BEW mit KfW- und Landesprogrammen kombinieren lässt, erklären wir im Beitrag zum <a href="https://planegy.de/blog/fordermittel-kombinieren" target="_blank" rel="noopener">Kumulieren von Fördermitteln</a>. Die aktuellen Fassungen der Merkblätter und Antragswege prüfen Sie vor jeder Antragstellung direkt beim BAFA.</p>
+<h2 id="so-gehen-sie-ein-zwillingsprojekt-an" tabindex="-1">So gehen Sie ein Zwillingsprojekt an</h2>
+<p>Die Reihenfolge entscheidet darüber, ob am Ende ein tragfähiger Plan steht oder eine schöne Karte.</p>
+<ol>
+<li>Legen Sie die Entscheidung fest, die das Projekt vorbereiten soll: Wärmeplan, Machbarkeitsstudie, Fahrplan, Betriebsoptimierung. Daraus ergibt sich die nötige Stufe aus der Tabelle oben. Der häufigste Fehler ist, mit der Werkzeugauswahl zu beginnen. Wir setzen bei der kommunalen Wärmeplanung nach WPG und bei Anlagenkonzepten an dieser Frage an und bewerten alle Technologien neutral, von Nahwärme über BHKW bis BioLPG als Brückentechnologie.</li>
+<li>Erheben Sie die Daten und prüfen Sie ihre Qualität. Für Kommunen heißt das: Gebäude- und Verbrauchsdaten, Schornsteinfegerdaten, Netzdaten der Versorger. Für Netzbetreiber: Leitungsdokumentation, Übergabestationen, vorhandene Messpunkte. Lücken lassen sich gezielt mit wenigen, gut platzierten Sensoren schließen.</li>
+<li>Klären Sie Förderung und Fristen, bevor Sie beauftragen. Ein vorzeitig unterschriebener Vertrag kann die BEW-Förderung kosten. Die Identifizierung und Akquise von Fördermitteln aus BEW, KfW, BAFA und EU-Programmen gehört bei uns zum Leistungsumfang.</li>
+<li>Sichern Sie Datenrechte und Schnittstellen im Vertrag, damit Modell und Daten bei Ihnen bleiben und für Fortschreibung und Betrieb weiter nutzbar sind.</li>
+<li>Rechnen Sie Szenarien, die sich umsetzen lassen. Ein Zielszenario ist nur so gut wie die Annahmen zu Flächen, Genehmigung und Wirtschaftlichkeit. Wo Erzeugungsanlagen genehmigungsbedürftig sind, etwa nach der 4. BImSchV, begleiten wir das Genehmigungsverfahren.</li>
+<li>Bauen Sie den Zwilling schrittweise aus: erst das validierte Modell, dann Messdaten, dann die Rückkopplung in den Betrieb, so wie es Hanau vorgemacht hat.</li>
+</ol>
+<h2 id="warmeplanung-und-netzkonzept-aus-einer-hand" tabindex="-1">Wärmeplanung und Netzkonzept aus einer Hand</h2>
+<p>Wenn Sie Ihren Wärmeplan aufstellen, ein neues Nahwärmenetz prüfen oder den Fahrplan für ein bestehendes Netz vorbereiten, übernehmen wir die Arbeit von der Bestandsanalyse bis zur Umsetzung: kommunale Wärmeplanung nach WPG, technologieoffene Anlagenkonzeption, Genehmigungsverfahren und den vollständigen Förderservice, mit dem wir Förderungen bis zu 1,2 Millionen Euro gesichert haben.</p>
+<p><img src="https://csuxjmfbwmkxiegfpljm.supabase.co/storage/v1/object/public/blog-images/organization-20616/1783501985791_planegy.jpg" alt="PLANEGY"></p>
+<p>Kommunen finden unser Angebot unter <a href="https://planegy.de/kommunen" target="_blank" rel="noopener">Wärmeplanung für Kommunen</a>, Stadtwerke und Versorger unter <a href="https://planegy.de/stadtwerke" target="_blank" rel="noopener">Lösungen für Stadtwerke</a>. Alle Leistungen im Überblick stehen auf unserer Seite <a href="https://planegy.de/leistungen" target="_blank" rel="noopener">Leistungen von PLANEGY</a>.</p>
+<h2 id="unsere-sicht-auf-digitale-zwillinge" tabindex="-1">Unsere Sicht auf digitale Zwillinge</h2>
+<blockquote>
+<p>Ein digitaler Zwilling ist ein starkes Werkzeug, wenn er eine klare Frage beantwortet. Die Frage stellt aber nicht die Software. Ob ein Quartier an ein Wärmenetz geht, ob eine Großwärmepumpe, ein BHKW oder BioLPG die richtige Erzeugung ist und ob sich das Ganze mit BEW-Mitteln trägt, entscheidet sich an der Verbindung von Technik, Wirtschaftlichkeit und Genehmigungsrecht.</p>
+<p>Deshalb arbeiten wir technologieoffen und ohne eigene Produkte oder Herstellerinteressen. Für eine Kommune heißt das: Der Zwilling zeigt Eignungsgebiete, und wir sorgen dafür, dass daraus ein gesetzeskonformer Wärmeplan wird, dessen Zielszenario sich bauen, genehmigen und fördern lässt. Für ein Stadtwerk heißt das: Der Zwilling liefert die Nachweise, und wir bringen sie in die Form, die Fördergeber und Behörden verlangen.</p>
+<p>Unser Rat an jede Verwaltung und jeden Netzbetreiber: Fangen Sie mit der Entscheidung an, nicht mit der Plattform, und sichern Sie sich die Hoheit über Ihre Daten. Dann wird der Zwilling zu dem, was er sein soll, zur gemeinsamen Arbeitsgrundlage für die Wärmewende vor Ort.</p>
+<p><em>Alexios Donas</em></p>
+</blockquote>
+<h2 id="haufige-fragen" tabindex="-1">Häufige Fragen</h2>
+<h3 id="braucht-jede-kommune-fur-ihren-warmeplan-einen-digitalen-zwilling" tabindex="-1">Braucht jede Kommune für ihren Wärmeplan einen digitalen Zwilling?</h3>
+<p>Nein. Das WPG schreibt kein bestimmtes Werkzeug vor. Für kleinere Gemeinden empfiehlt das BBSR meist GIS-basierte Werkzeuge oder interkommunale Lösungen. Entscheidend ist, dass Bestandsanalyse, Potenzialanalyse und Zielszenario sauber und nachvollziehbar sind und die Daten für die Fortschreibung bei der Kommune bleiben.</p>
+<h3 id="was-kostet-ein-digitaler-zwilling-fur-ein-warmenetz" tabindex="-1">Was kostet ein digitaler Zwilling für ein Wärmenetz?</h3>
+<p>Das hängt von der Stufe ab: Ein GIS-Modell für die Wärmeplanung ist eine andere Größenordnung als ein Echtzeit-Zwilling mit Sensorik und Leittechnik-Anbindung. Für Machbarkeitsstudien und Planungsleistungen zu Wärmenetzen übernimmt die BEW 50 % der förderfähigen Ausgaben. Planen Sie die Förderung deshalb vor der Beauftragung ein.</p>
+<h3 id="kann-ich-den-digitalen-zwilling-aus-dem-warmeplan-spater-fur-das-warmenetz-weiterverwenden" tabindex="-1">Kann ich den digitalen Zwilling aus dem Wärmeplan später für das Wärmenetz weiterverwenden?</h3>
+<p>Teilweise. Gebäudedaten, Wärmebedarfe und Eignungsgebiete aus dem Wärmeplan sind eine gute Grundlage für die Machbarkeitsstudie. Für Netzauslegung und Betrieb braucht es zusätzlich ein thermisch-hydraulisches Netzmodell und Messdaten. Diese Weiterverwendung gelingt nur, wenn Datenrechte und offene Schnittstellen vertraglich gesichert sind.</p>
+<h3 id="welche-frist-gilt-fur-warmenetzbetreiber" tabindex="-1">Welche Frist gilt für Wärmenetzbetreiber?</h3>
+<p>Das WPG verpflichtet Betreiber bestehender Wärmenetze, Wärmenetzausbau- und -dekarbonisierungsfahrpläne vorzulegen. Das BAFA nennt dafür den 31. Dezember 2026. Für industrielle Prozesswärmenetze ist eine Verlängerung um vier Jahre vorgesehen. Prüfen Sie den aktuellen Stand für Ihr Netz im Gesetzestext.</p>
+<h3 id="lohnt-sich-ein-zwilling-auch-fur-ein-kleines-nahwarmenetz" tabindex="-1">Lohnt sich ein Zwilling auch für ein kleines Nahwärmenetz?</h3>
+<p>Für Planung und Machbarkeitsstudie ja, weil eine Simulation Trassen, Temperaturen und Erzeuger vorab vergleichbar macht. Ein voller Echtzeit-Zwilling rechnet sich vor allem dort, wo Verluste, Temperaturabsenkung oder mehrere Einspeiser im Spiel sind. Wir bewerten das je Netz neutral nach Aufwand und Nutzen.</p>
+<h2 id="quellen" tabindex="-1">Quellen</h2>
+<p><a href="https://www.bbsr.bund.de/BBSR/DE/veroeffentlichungen/sonderveroeffentlichungen/2026/zwillinge-waermeplanung-dl.pdf?__blob=publicationFile&amp;v=2" rel="nofollow noopener noreferrer" target="_blank">BBSR: Urbane digitale Zwillinge in der Wärmeplanung (2026)</a></p>
+<p><a href="https://www.bayernwerk.de/content/dam/revu-global/bayernwerk/politik-bayern/Analysen-Innovationen/241001-digitaler-zwilling.pdf" rel="nofollow noopener noreferrer" target="_blank">Bayernwerk: Digitaler Zwilling, zentraler Baustein im Energiesystem (2024)</a></p>
+<p><a href="https://nachhaltigwirtschaften.at/de/iea/publikationen/schriftenreihe-2024-41-iea-dhc-annex-ts4.pdf" rel="nofollow noopener noreferrer" target="_blank">IEA DHC Annex TS4: Digitalisierung in Fernwärme und -kälte (2024)</a></p>
+<p>§ 4 WPG: Pflicht zur Wärmeplanung</p>
+<p><a href="https://brandenburg.de/media_fast/4/2026-0721_KWP-SchwedtOder_Endbericht.pdf" rel="nofollow noopener noreferrer" target="_blank">Kommunaler Wärmeplan Schwedt/Oder, Endbericht (2026)</a></p>
+<p><a href="https://www.fernwaerme-digital.de/fileadmin/Redakteure/fernwaerme-digital/Wissensportal/AGFW/260123_DigiHeat_Anwendungsf%C3%A4lle_SWHanau_V%C3%96.pdf" rel="nofollow noopener noreferrer" target="_blank">DigiHeat: Anwendungsfälle der Stadtwerke Hanau</a></p>
+<p><a href="https://www.tu-darmstadt.de/media-einrichtungen/eneff/dokumente_eneff/03ET1638_EnEff_Campus_Schlussbericht_TUDa.pdf" rel="nofollow noopener noreferrer" target="_blank">TU Darmstadt: EnEff:Stadt Campus Lichtwiese II, Schlussbericht</a></p>
+<p><a href="https://www.itwm.fraunhofer.de/de/abteilungen/prozesse-materialien/energienetze-strom-waerme-gas/dingfest-fernwaermenetze.html" rel="nofollow noopener noreferrer" target="_blank">Fraunhofer ITWM: DingFESt, digitaler Zwilling für Fernwärmenetze</a></p>
+<p><a href="https://www.uni-due.de/imperia/md/content/energie/4m-studie-digitalisierung-in-waermenetzen.pdf" rel="nofollow noopener noreferrer" target="_blank">Universität Duisburg-Essen: Digitalisierung in Wärmenetzen (2020)</a></p>
+<p><a href="https://www.bafa.de/SharedDocs/Kurzmeldungen/DE/Energie/20260205_bew_transformationsplaene.html" rel="nofollow noopener noreferrer" target="_blank">BAFA: Änderung am Modul 1 der BEW (2026)</a></p>
+<p><a href="https://www.bafa.de/SharedDocs/Downloads/DE/Energie/bew_merkblatt_3_1.pdf?__blob=publicationFile&amp;v=7" rel="nofollow noopener noreferrer" target="_blank">BAFA: Merkblatt BEW, Fassung 3.1</a></p>
+<h2 id="empfehlungen" tabindex="-1">Empfehlungen</h2>
+<ul>
+<li><a href="https://planegy.de/blog/nahwaermenetze-planung-wirtschaftlichkeit" target="_blank" rel="noopener">Nahwärmenetze: Planung und Wirtschaftlichkeit</a></li>
+<li><a href="https://planegy.de/blog/dezentrale-vs-zentrale-warme" target="_blank" rel="noopener">Zentrale oder dezentrale Wärmeversorgung? Der Vergleich 2026</a></li>
+<li><a href="https://planegy.de/blog/warmenetz-verluste-reduzieren" target="_blank" rel="noopener">Wärmenetzverluste reduzieren: Die wirksamsten technischen Hebel</a></li>
+<li><a href="https://planegy.de/blog/energiedatenmanagement-aufbau" target="_blank" rel="noopener">Energiedatenmanagement aufbauen: Der 5-Schritte-Weg zur Praxis</a></li>
+</ul>
+    </div>
+    <div class="cta-banner">
+      <h3>Sie haben ein Energieprojekt?</h3>
+      <p>Beschreiben Sie uns kurz Ihre Ausgangssituation. Wir prüfen gemeinsam, ob und wie PLANEGY unterstützen kann.</p>
+      <a href="/kontakt">Projekt besprechen →</a>
+    </div>
+  </article>
+  <aside class="sidebar">
+    <div class="sidebar-card author-card">
+      <div class="author-avatar"><img src="alexios-donas.jpg" alt="Alexios Donas" style="width:100%;height:100%;border-radius:50%;object-fit:cover"></div>
+      <div class="author-name">Alexios Donas</div>
+      <div class="author-role">Energieberater & Gründer PLANEGY<br/>Zertifizierter Kommunaler Wärmemanager & European Energy Manager (EUREM)</div>
+      <a href="/kontakt" class="author-cta">Projekt besprechen</a>
+    </div>
+    <div class="sidebar-card">
+      <h3>📌 Leistungen</h3>
+      <a href="/leistungen" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Alle Leistungen</a>
+      <a href="/kommunen" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Für Kommunen</a>
+      <a href="/stadtwerke" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Für Stadtwerke</a>
+      <a href="/industrie" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Für Industrie &amp; Gewerbe</a>
+    </div>
+    <div class="sidebar-card">
+      <h3>📚 Mehr entdecken</h3>
+      <p style="font-size:.82rem;color:var(--slate);line-height:1.6">Weitere Fachartikel zu Energie, Wärmeplanung und Nachhaltigkeit im PLANEGY Blog.</p>
+      <a href="/blog" style="display:block;margin-top:.8rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Alle Artikel</a>
+    </div>
+  </aside>
+</div>
+
+<footer>
+  <p>
+    <a href="/">Startseite</a>
+    <a href="/leistungen">Leistungen</a>
+    <a href="/projekte">Projekte</a>
+    <a href="/blog">Blog</a>
+    <a href="/impressum">Impressum</a>
+    <a href="/datenschutz">Datenschutz</a>
+    <a href="#cookie-einstellungen" data-consent-settings>Cookie-Einstellungen</a>
+  </p>
+  <p style="margin-top:.8rem">© 2026 PLANEGY – Alexios Donas · Waiblingen</p>
+</footer>
+
+</body>
+</html>
