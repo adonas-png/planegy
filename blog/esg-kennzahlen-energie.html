@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ESG-Kennzahlen für Energie: Auswahl, Rechenweg, Nachweise – PLANEGY</title>
+  <meta name="description" content="Welche Energie-KPIs Banken, Kunden und CSRD verlangen und wie Sie Verbrauch und CO₂ sauber berechnen: mit Rechenbeispiel für Unternehmen und Kommunen." />
+  <meta name="author" content="Alexios Donas, PLANEGY" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="ESG-Kennzahlen für Energie: Auswahl, Rechenweg, Nachweise" />
+  <meta property="og:description" content="Welche Energie-KPIs Banken, Kunden und CSRD verlangen und wie Sie Verbrauch und CO₂ sauber berechnen: mit Rechenbeispiel für Unternehmen und Kommunen." />
+  <meta property="og:image" content="https://planegy.de/assets/og-planegy.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="PLANEGY, Ingenieurbüro für Energieplanung" />
+  <meta property="og:url" content="https://planegy.de/blog/esg-kennzahlen-energie" />
+  <meta property="og:site_name" content="PLANEGY" />
+  <meta property="og:locale" content="de_DE" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://planegy.de/assets/og-planegy.png" />
+  <link rel="canonical" href="https://planegy.de/blog/esg-kennzahlen-energie" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "mainEntityOfPage": { "@type": "WebPage", "@id": "https://planegy.de/blog/esg-kennzahlen-energie" },
+    "headline": "ESG-Kennzahlen für Energie: Auswahl, Rechenweg, Nachweise",
+    "author": { "@type": "Person", "name": "Alexios Donas" },
+    "publisher": { "@type": "Organization", "name": "PLANEGY", "url": "https://planegy.de" },
+    "datePublished": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "description": "Welche Energie-KPIs Banken, Kunden und CSRD verlangen und wie Sie Verbrauch und CO₂ sauber berechnen: mit Rechenbeispiel für Unternehmen und Kommunen."
+  }
+  </script>
+  <script src="/assets/consent.js" defer></script>
+  <link rel="stylesheet" href="/assets/fonts.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%231a7fd4'/><text y='.9em' font-size='75' x='12'>⚡</text></svg>" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --blue:#1a7fd4; --blue-l:#3b9ae1; --blue-d:#1565b0; --navy:#0d2b5e; --slate:#64748b; --border:#e2e8f0; --off:#f8fafc; }
+    html { scroll-behavior: smooth; }
+    body { font-family:'Inter',sans-serif; color:var(--navy); background:#fff; -webkit-font-smoothing:antialiased; }
+    nav { background:var(--navy); padding:0 5%; display:flex; align-items:center; justify-content:space-between; height:70px; position:sticky; top:0; z-index:100; }
+    .nav-logo { font-family:'DM Sans',sans-serif; font-size:1.4rem; font-weight:800; color:#fff; text-decoration:none; letter-spacing:-.5px; }
+    .nav-logo span { color:var(--blue-l); }
+    .nav-back { font-size:.85rem; color:rgba(255,255,255,.6); text-decoration:none; display:flex; align-items:center; gap:.4rem; transition:color .2s; }
+    .nav-back:hover { color:#fff; }
+    .article-hero { background:linear-gradient(135deg,#3b0764,#7c3aed); padding:70px 5% 60px; position:relative; overflow:hidden; }
+    .article-hero::before { content:"📊"; position:absolute; right:8%; top:50%; transform:translateY(-50%); font-size:14rem; opacity:.07; line-height:1; pointer-events:none; }
+    .hero-inner { max-width:860px; margin:0 auto; position:relative; z-index:1; }
+    .breadcrumb { display:flex; align-items:center; gap:.5rem; margin-bottom:1.5rem; font-size:.8rem; }
+    .breadcrumb a { color:rgba(255,255,255,.5); text-decoration:none; }
+    .breadcrumb a:hover { color:rgba(255,255,255,.9); }
+    .breadcrumb span { color:rgba(255,255,255,.3); }
+    .article-cat { display:inline-block; background:#7c3aed; color:#fff; font-size:.72rem; font-weight:700; padding:.3rem .8rem; border-radius:4px; text-transform:uppercase; letter-spacing:.06em; margin-bottom:1rem; }
+    .article-hero h1 { font-family:'DM Sans',sans-serif; font-size:clamp(1.6rem,3.5vw,2.4rem); font-weight:800; color:#fff; line-height:1.15; letter-spacing:-.02em; margin-bottom:1rem; }
+    .article-meta { display:flex; align-items:center; gap:1.5rem; flex-wrap:wrap; }
+    .article-meta span { font-size:.82rem; color:rgba(255,255,255,.55); }
+    .article-meta strong { color:rgba(255,255,255,.8); }
+    .article-layout { max-width:1100px; margin:0 auto; padding:60px 5% 80px; display:grid; grid-template-columns:1fr 280px; gap:4rem; align-items:start; }
+    .article-body { min-width:0; }
+    .prose h2 { font-family:'DM Sans',sans-serif; font-size:1.4rem; font-weight:800; color:var(--navy); margin:2.5rem 0 .8rem; padding-bottom:.5rem; border-bottom:2px solid var(--blue); display:inline-block; }
+    .prose h3 { font-size:1.05rem; font-weight:700; color:var(--navy); margin:1.5rem 0 .5rem; }
+    .prose p { font-size:.97rem; color:#374151; line-height:1.85; margin-bottom:1rem; }
+    .prose ul,.prose ol { padding-left:1.5rem; margin-bottom:1rem; }
+    .prose li { font-size:.95rem; color:#374151; line-height:1.75; margin-bottom:.4rem; }
+    .prose strong { color:var(--navy); font-weight:700; }
+    .prose a { color:var(--blue); text-decoration:none; }
+    .prose a:hover { text-decoration:underline; }
+    .prose table { width:100%; border-collapse:collapse; margin:1.5rem 0; font-size:.88rem; }
+    .prose th { background:var(--navy); color:#fff; padding:.75rem 1rem; text-align:left; font-weight:600; }
+    .prose td { padding:.65rem 1rem; border-bottom:1px solid var(--border); color:#374151; }
+    .prose tr:nth-child(even) td { background:var(--off); }
+    .sidebar { position:sticky; top:90px; }
+    .sidebar-card { background:var(--off); border:1px solid var(--border); border-radius:14px; padding:1.5rem; margin-bottom:1.2rem; }
+    .sidebar-card h3 { font-family:'DM Sans',sans-serif; font-size:.95rem; font-weight:800; color:var(--navy); margin-bottom:1rem; }
+    .author-card { text-align:center; }
+    .author-avatar { width:70px; height:70px; border-radius:50%; background:linear-gradient(135deg,var(--navy),var(--blue)); display:flex; align-items:center; justify-content:center; font-size:2rem; margin:0 auto 1rem; }
+    .author-name { font-weight:700; font-size:.92rem; color:var(--navy); }
+    .author-role { font-size:.78rem; color:var(--slate); margin-top:.2rem; }
+    .author-cta { display:block; margin-top:1rem; background:var(--blue); color:#fff; text-decoration:none; padding:.6rem; border-radius:8px; font-size:.82rem; font-weight:700; text-align:center; transition:background .2s; }
+    .author-cta:hover { background:var(--blue-d); }
+    .cta-banner { background:linear-gradient(135deg,var(--navy),#1a4a8a); border-radius:16px; padding:2.5rem; margin-top:3rem; text-align:center; }
+    .cta-banner h3 { font-family:'DM Sans',sans-serif; font-size:1.2rem; font-weight:800; color:#fff; margin-bottom:.5rem; }
+    .cta-banner p { color:rgba(255,255,255,.6); font-size:.88rem; margin-bottom:1.2rem; }
+    .cta-banner a { background:var(--blue); color:#fff; text-decoration:none; padding:.75rem 1.5rem; border-radius:10px; font-weight:700; font-size:.9rem; display:inline-block; transition:background .2s; }
+    .cta-banner a:hover { background:var(--blue-d); }
+    footer { background:var(--navy); padding:30px 5%; text-align:center; }
+    footer p { font-size:.82rem; color:rgba(255,255,255,.4); }
+    footer a { color:rgba(255,255,255,.5); text-decoration:none; margin:0 .7rem; }
+    footer a:hover { color:var(--blue-l); }
+    @media(max-width:900px) { .article-layout { grid-template-columns:1fr; } .sidebar { position:static; } }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="/" class="nav-logo">PLAN<span>EGY</span></a>
+  <a href="/blog" class="nav-back">← Zurück zum Blog</a>
+</nav>
+
+<div class="article-hero">
+  <div class="hero-inner">
+    <div class="breadcrumb">
+      <a href="/">Startseite</a>
+      <span>/</span>
+      <a href="/blog">Blog</a>
+      <span>/</span>
+      <span style="color:rgba(255,255,255,.7)">ESG-Kennzahlen für Energie: Auswahl, Rechenweg, Nachweise</span>
+    </div>
+    <div class="article-cat">ESG / CSRD</div>
+    <h1>ESG-Kennzahlen für Energie: Auswahl, Rechenweg, Nachweise</h1>
+    <div class="article-meta">
+      <span>📅 <strong>Dezember 2026</strong></span>
+      <span>⏱ <strong>14 Min. Lesezeit</strong></span>
+      <span>👤 <strong>Alexios Donas</strong>, PLANEGY</span>
+    </div>
+  </div>
+</div>
+
+<div class="article-layout">
+  <article class="article-body">
+    <div class="prose">
+      
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-20616/1797867063901_Mitarbeiter-pruft-Gaszahler-als-Energiedatengrundlage.jpeg" alt="Ein Mitarbeiter überprüft den Gaszähler als Grundlage für die Energiedatenerfassung."></p>
+<p>Eine einzige Zahl entscheidet, wie groß Ihr CO₂-Fußabdruck aus Strom aussieht: der Emissionsfaktor. Für den deutschen Strommix hat das Umweltbundesamt für 2025 <a href="https://www.umweltbundesamt.de/system/files/medien/11850/publikationen/2026-03/16_2026_CC.pdf" rel="nofollow noopener noreferrer" target="_blank">geschätzte 344 g CO₂ je Kilowattstunde</a> veröffentlicht, nach 379 g im Jahr 2023. Der Wert wird jedes Jahr neu berechnet. Wer mit einem veralteten Faktor rechnet, liefert der Bank oder dem Großkunden eine falsche Zahl, ohne es zu merken. Die wichtigsten ESG-Kennzahlen im Energiebereich sind schnell aufgezählt: Gesamtenergieverbrauch in MWh, Anteil erneuerbarer Energie, Scope-1- und Scope-2-Emissionen in Tonnen CO₂-Äquivalent und eine Intensitätskennzahl. Schwer wird es bei der Datenkette dahinter: Welche Zählerwerte gehen ein, welcher Faktor gilt, wie lässt sich das prüfen, und was folgt daraus für Anlagen und Investitionen? Hier lohnt sich eine Beratung, die Reporting, Technik und Fördermittel zusammen denkt. PLANEGY verbindet automatisiertes ESG- und CSRD-Reporting mit KPI-Dashboards und ERP-Anbindung und bewertet die Energietechnik dahinter technologieoffen.</p>
+<div data-blg-cta="after_tldr" data-blg-cta-layout="split" style="margin:28px 0;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;box-sizing:border-box;"><div style="border-radius:26px;padding:min(22px,3.2vw);background:radial-gradient(circle at 100% 0%,#d6e8f7 0 150px,rgba(255,255,255,0) 151px),radial-gradient(circle at 0% 100%,#d6e8f7 0 130px,rgba(255,255,255,0) 131px),linear-gradient(180deg,#e4f0fa 0%,#f1f7fc 100%);"><div style="background:#ffffff;border-radius:18px;box-shadow:0 12px 34px rgba(0,0,0,0.13);overflow:hidden;"><div style="display:flex;flex-wrap:wrap;"><div style="flex:1 0 36%;min-width:220px;box-sizing:border-box;padding:30px 76px 30px 26px;color:#ffffff;background:linear-gradient(104deg,#0c3c65 0%,#07233a 82%,rgba(0,0,0,0) 82.15%);"><div style="margin:0 0 14px;"><span style="display:inline-block;max-width:100%;box-sizing:border-box;border-radius:999px;padding:6px 13px;font-size:12px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;line-height:1.3;background:#ffffff;color:#0f4b7e;">PLANEGY</span></div><div style="font-size:12px;opacity:0.75;">planegy.de</div></div><div style="flex:999 1 300px;min-width:0;padding:30px 28px;"><div style="font-size:23px;font-weight:800;line-height:1.2;letter-spacing:-0.01em;color:#1f2937;margin:0;">Energiedaten verlässlich auswerten</div><div style="font-size:15px;line-height:1.55;color:#64748b;margin:0 0 22px;">PLANEGY verbindet automatisiertes ESG- und CSRD-Reporting mit KPI-Dashboards und technologieoffener Bewertung der Energietechnik.</div><a href="https://planegy.de/leistungen" style="display:inline-flex;align-items:center;gap:9px;border-radius:10px;font-weight:700;font-size:15px;text-decoration:none;padding:13px 22px 13px 26px;background:#1A7FD4;color:#ffffff;">ESG &amp; Nachhaltigkeit<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="display:block;flex:0 0 auto;"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></div></div></div></div></div>
+<h2 id="kurz-gesagt" tabindex="-1">Kurz gesagt</h2>
+<ul>
+<li>Zu den Kernkennzahlen gehören der Gesamtenergieverbrauch (Strom und Brennstoffe, erneuerbar und nicht erneuerbar), die Scope-1- und standortbezogenen Scope-2-Emissionen sowie eine Intensität je Umsatz oder je Einwohner.</li>
+<li>Jede Emissionszahl entsteht aus Verbrauchsdaten mal Emissionsfaktor. Für Strom hat das UBA für 2025 einen geschätzten Faktor von 344 g CO₂/kWh veröffentlicht, die Liste wird jährlich fortgeschrieben.</li>
+<li>Auch Mittelständler ohne Berichtspflicht brauchen diese Zahlen, weil Banken und berichtspflichtige Kunden sie abfragen. Seit dem Omnibus-Paket begrenzt ein freiwilliger EU-Standard, was Kunden von Zulieferern mit bis zu 1.000 Beschäftigten verlangen dürfen.</li>
+<li>Kommunen bilanzieren nach BISKO und steuern mit Indikatoren wie Emissionen je Einwohner oder dem Anteil erneuerbarer Wärme.</li>
+<li>Eine Kennzahl ist nur so gut wie ihr Nachweis: Primärdaten, dokumentierte Faktoren und ein Prüfpfad.</li>
+</ul>
+<h2 id="inhaltsverzeichnis" tabindex="-1">Inhaltsverzeichnis</h2>
+<ul>
+<li><a href="#warum-jeder-nach-ihren-energiedaten-fragt">Warum jeder nach Ihren Energiedaten fragt</a></li>
+<li><a href="#die-kernkennzahlen-und-wer-sie-verlangt">Die Kernkennzahlen und wer sie verlangt</a></li>
+<li><a href="#von-der-gasrechnung-zur-tonne-co-ein-rechenbeispiel">Von der Gasrechnung zur Tonne CO₂: ein Rechenbeispiel</a></li>
+<li><a href="#datenquellen-faktoren-und-nachweise-die-eine-prufung-uberstehen">Datenquellen, Faktoren und Nachweise, die eine Prüfung überstehen</a></li>
+<li><a href="#welche-kennzahlen-zu-welchem-betrieb-passen">Welche Kennzahlen zu welchem Betrieb passen</a></li>
+<li><a href="#vom-bericht-zur-steuerung">Vom Bericht zur Steuerung</a></li>
+<li><a href="#unsere-sicht-auf-energiekennzahlen">Unsere Sicht auf Energiekennzahlen</a></li>
+<li><a href="#esg-reporting-und-energieberatung-aus-einer-hand">ESG-Reporting und Energieberatung aus einer Hand</a></li>
+<li><a href="#haufige-fragen">Häufige Fragen</a></li>
+<li><a href="#quellen">Quellen</a></li>
+</ul>
+<h2 id="warum-jeder-nach-ihren-energiedaten-fragt" tabindex="-1">Warum jeder nach Ihren Energiedaten fragt</h2>
+<p>Die meisten Mittelständler sehen ESG-Energiekennzahlen zum ersten Mal in einem Fragebogen: Die Hausbank will vor der Kreditverlängerung den CO₂-Ausstoß wissen, ein Automobilzulieferer fragt nach dem Anteil an Grünstrom. Auch Unternehmen, die selbst nicht berichtspflichtig sind, brauchen deshalb zunehmend <a href="https://www.carmen-ev.de/wp-content/uploads/2025/12/Hintergrundpapier_Nachhaltigkeitsberichterstattung-und-Klimamanagement-im-Unternehmen.pdf" rel="nofollow noopener noreferrer" target="_blank">strukturierte Nachhaltigkeitsdaten</a>, weil berichtspflichtige Kunden, Banken und Versicherungen sie in der Lieferkette einfordern.</p>
+<p>Die EU hat den Kreis der Berichtspflichtigen mit der Omnibus-Richtlinie deutlich verkleinert. Künftig berichten nur noch Unternehmen, die <a href="https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=OJ%3AL_202600470" rel="nofollow noopener noreferrer" target="_blank">mehr als 450 Mio. € Umsatz und mehr als 1.000 Beschäftigte</a> haben, beides zugleich. Dieselbe Richtlinie schützt Unternehmen mit bis zu 1.000 Beschäftigten in der Lieferkette: Sie dürfen Anfragen ablehnen, die über einen freiwilligen EU-Standard hinausgehen, und der Kunde muss sie auf dieses Recht hinweisen. Deutschland muss die Änderungen bis zum 19. März 2027 in nationales Recht umsetzen.</p>
+<p>Für die Praxis heißt das: Die Fragebögen bleiben, sie werden aber einheitlicher. Grundlage des freiwilligen Standards ist der VSME, der Berichtsstandard der EU für kleine und mittlere Unternehmen. Im Kern seines Energieteils stehen <a href="https://ec.europa.eu/finance/docs/law/250730-recommendation-vsme-annex-1_de.pdf" rel="nofollow noopener noreferrer" target="_blank">Gesamtenergieverbrauch in MWh, Scope 1 und standortbezogenes Scope 2</a>. Wer diese Zahlen einmal sauber aufbaut, beantwortet den Großteil der Kundenanfragen aus einem Datensatz.</p>
+<p>Dazu kommen Pflichten, die mit Berichterstattung nichts zu tun haben und trotzdem dieselben Daten brauchen. Das Energieeffizienzgesetz (EnEfG) verlangt ab einem durchschnittlichen Gesamtendenergieverbrauch von mehr als 7,5 GWh pro Jahr ein Energie- oder Umweltmanagementsystem. Ab mehr als 2,5 GWh müssen Sie Umsetzungspläne für wirtschaftliche Einsparmaßnahmen erstellen, bestätigen lassen und veröffentlichen. Stadtwerke und kommunale Versorger bekommen schließlich eigene Abfragen der Banken. Der <a href="https://www.voeb.de/fileadmin/Dateien/Fachthemen/Sustainable_Finance/ESG_Handreichung_Stadtwerke_Versorger2025.pdf" rel="nofollow noopener noreferrer" target="_blank">ESG-Datenkatalog des VÖB</a> soll verhindern, dass Versorger dieselben Daten mehrfach in unterschiedlichen Formaten liefern.</p>
+<h2 id="die-kernkennzahlen-und-wer-sie-verlangt" tabindex="-1">Die Kernkennzahlen und wer sie verlangt</h2>
+<p>Viele KPI-Listen kursieren mit 40 und mehr Einträgen. Für den Energieteil reichen wenige Kennzahlen, wenn sie richtig abgegrenzt sind. Die Tabelle zeigt, welche Größe in welchem Rahmen gefragt ist.</p>
+<table>
+<thead>
+<tr>
+<th>Kennzahl</th>
+<th>Einheit</th>
+<th>Woher die Daten kommen</th>
+<th>Gefragt in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gesamtenergieverbrauch, aufgeteilt nach Strom und Brennstoffen</td>
+<td>MWh</td>
+<td>Energierechnungen, Zähler, Tankbelege</td>
+<td>VSME, ESRS E1, EnEfG</td>
+</tr>
+<tr>
+<td>Anteil erneuerbarer Energie</td>
+<td>% bzw. MWh</td>
+<td>Stromkennzeichnung, Herkunftsnachweise, PV-Eigenverbrauch</td>
+<td>VSME, ESRS E1, Bankenfragebögen</td>
+</tr>
+<tr>
+<td>Scope-1-Emissionen</td>
+<td>t CO₂e</td>
+<td>Brennstoffmengen × Emissionsfaktor, Kältemittelverluste</td>
+<td>VSME, ESRS E1, VÖB-Katalog</td>
+</tr>
+<tr>
+<td>Scope-2-Emissionen (standortbezogen)</td>
+<td>t CO₂e</td>
+<td>Strom, Fernwärme, Dampf × Emissionsfaktor</td>
+<td>VSME, ESRS E1</td>
+</tr>
+<tr>
+<td>THG-Intensität</td>
+<td>t CO₂e je Mio. € Umsatz</td>
+<td>Emissionen ÷ Umsatz</td>
+<td>Banken, ESRS E1</td>
+</tr>
+<tr>
+<td>Energieintensität</td>
+<td>MWh je Mio. € Umsatz oder je Stück</td>
+<td>Verbrauch ÷ Bezugsgröße</td>
+<td>interne Steuerung, EMAS, ISO 50001</td>
+</tr>
+<tr>
+<td>Endenergie und Emissionen je Einwohner</td>
+<td>kWh/EW, t CO₂e/EW</td>
+<td>BISKO-Bilanz</td>
+<td>Kommunen</td>
+</tr>
+</tbody>
+</table>
+<p>Zwei Begriffe tauchen überall auf. Scope 1 umfasst die Emissionen aus Quellen, die Ihnen gehören oder die Sie kontrollieren: den Gaskessel, das Blockheizkraftwerk, die Diesel-Flotte. Scope 2 sind die Emissionen aus <a href="https://www.umweltbundesamt.de/system/files/medien/479/publikationen/2026-05/UBA_Leitfaden%20fuer%20Klimamanagement%20in%20Unternehmen_0.pdf" rel="nofollow noopener noreferrer" target="_blank">eingekauftem Strom, Fernwärme, Druckluft und Dampf</a>, die bei einem anderen Betreiber entstehen. Scope 3 deckt die übrige Wertschöpfungskette ab. Wie Sie alle drei Bereiche abgrenzen und senken, erklärt unser Beitrag zu <a href="https://planegy.de/blog/scope-1-2-3" target="_blank" rel="noopener">Scope 1, 2 und 3</a>.</p>
+<p>Für große, berichtspflichtige Unternehmen gilt eine Besonderheit. Der Klimastandard ESRS E1 ist anders als die meisten Themen nicht frei abwählbar: Wer Klimawandel für nicht wesentlich hält, muss das <a href="https://www.bfm-bayreuth.de/wp-content/uploads/2025/12/KliK_Praxisleitfaden_Nachhaltigkeitsberichterstattung_fuer_KMU.pdf" rel="nofollow noopener noreferrer" target="_blank">ausführlich begründen</a>. Außerdem muss er offenlegen, wie die Kennzahlen berechnet wurden, welche Annahmen gelten und welchen Anwendungsbereich sie haben. Wie die Energieangaben im CSRD-Bericht im Detail aussehen, beschreiben wir in <a href="https://planegy.de/blog/energieverbrauch-csrd-bericht" target="_blank" rel="noopener">Energieverbrauch im CSRD-Bericht</a>.</p>
+<h2 id="von-der-gasrechnung-zur-tonne-co-ein-rechenbeispiel" tabindex="-1">Von der Gasrechnung zur Tonne CO₂: ein Rechenbeispiel</h2>
+<p>Jede Emissionskennzahl braucht zwei Datenarten, nämlich <a href="https://www.umweltbundesamt.de/system/files/medien/479/publikationen/2026-05/UBA_Leitfaden%20fuer%20Klimamanagement%20in%20Unternehmen_0.pdf" rel="nofollow noopener noreferrer" target="_blank">Verbrauchsdaten in kWh und Emissionsfaktoren</a> in kg CO₂-Äquivalent je kWh. Die Bilanz wird jährlich erstellt und richtet sich methodisch nach dem GHG Protocol, dem internationalen Standard für Treibhausgasbilanzen. Am Beispiel eines mittelständischen Metallverarbeiters mit 18 Mio. € Umsatz sieht das so aus.</p>
+<p>Der Betrieb verbraucht im Jahr 1.000 MWh Erdgas für Hallenheizung und Prozesswärme, bezieht 520 MWh Strom aus dem Netz und nutzt 80 MWh Strom aus der eigenen PV-Anlage. Laut Stromkennzeichnung des Versorgers stammen 40 % des Netzstroms aus erneuerbaren Quellen.</p>
+<ol>
+<li>Gesamtenergieverbrauch: 1.000 + 520 + 80 = 1.600 MWh. Den selbst erzeugten PV-Strom zählen Sie als Stromverbrauch mit.</li>
+<li>Erneuerbarer Anteil: 80 MWh PV plus 40 % von 520 MWh (208 MWh) ergibt 288 MWh, also 18 % des Gesamtverbrauchs. Der erneuerbare Anteil darf laut VSME-Leitlinien über <a href="https://ec.europa.eu/finance/docs/law/250730-recommendation-vsme-annex-2_de.pdf" rel="nofollow noopener noreferrer" target="_blank">Herkunftsnachweise oder die Stromzusammensetzung auf der Rechnung</a> belegt werden.</li>
+<li>Scope 1: 1.000 MWh × 0,266 t CO₂e/MWh = 266 t. Diesen Faktor verwendet die Stadt Karlsruhe in ihrem <a href="https://www.karlsruhe.de/fileadmin/user_upload/03_Umwelt_Klima/031_Klimaschutz_und_Klimawandel/Leitfaden_Treibhausgasbilanzen_fuer_Unternehmen_DA5-Digitalversion.pdf" rel="nofollow noopener noreferrer" target="_blank">Leitfaden für Treibhausgasbilanzen</a> für Erdgas.</li>
+<li>Scope 2 standortbezogen: 520 MWh × 0,352 t CO₂e/MWh = rund 183 t. Die 352 g CO₂-Äquivalent je kWh sind der Treibhausgasfaktor des Strommix 2025 ohne Vorketten aus der <a href="https://www.umweltbundesamt.de/system/files/medien/11850/publikationen/2026-03/16_2026_CC.pdf" rel="nofollow noopener noreferrer" target="_blank">UBA-Veröffentlichung vom März 2026</a>. Mit Vorketten, also inklusive Förderung und Transport der Brennstoffe, wären es 406 g.</li>
+<li>Intensitäten: 449 t ÷ 18 Mio. € ergibt knapp 25 t CO₂e je Mio. € Umsatz, 1.600 MWh ÷ 18 Mio. € rund 89 MWh je Mio. € Umsatz.</li>
+</ol>
+<p>Zwei Stellen gehen in der Praxis regelmäßig schief. Bei der ersten ändert schon der Emissionsfaktor das Ergebnis spürbar. Das BISKO-Methodenpapier für Kommunen führt für Erdgas einen Faktor von <a href="https://www.klimaschutz.de/sites/default/files/mediathek/dokumente/BISKO_Methodenpapier.pdf" rel="nofollow noopener noreferrer" target="_blank">0,242 t CO₂e/MWh für 2024</a> auf, mit anderer Systematik. Damit sänke Scope 1 im Beispiel um 24 t. Laut demselben Papier können kommunale Bilanzen je nach Faktorwahl um bis zu 20 % voneinander abweichen. Entscheidend ist deshalb, dass Sie einen passenden Faktor wählen, die Quelle dokumentieren und im Folgejahr dieselbe Systematik verwenden. Wie Sie Faktoren auswählen und gegenüber Prüfern belegen, steht in unserem Beitrag zu <a href="https://planegy.de/blog/emissionsfaktoren-auswahl-csrd" target="_blank" rel="noopener">Emissionsfaktoren für die CSRD</a>.</p>
+<p>Die zweite Stelle betrifft Betriebe mit eigener Erzeugung, etwa mit einem BHKW. Das Erdgas fürs BHKW zählt beim Brennstoffverbrauch, der daraus erzeugte Strom und die Wärme werden <a href="https://ec.europa.eu/finance/docs/law/250730-recommendation-vsme-annex-2_de.pdf" rel="nofollow noopener noreferrer" target="_blank">nicht noch einmal erfasst</a>. Strom, den Sie ins Netz einspeisen oder an Dritte verkaufen, dürfen Sie nicht mit dem eigenen Verbrauch verrechnen. Wer hier doppelt zählt, meldet einen Verbrauch, der in keinem Energieaudit standhält.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-20616/1797867094174_Von-der-Gasrechnung-zur-Tonne-CO-ein-Rechenbeispiel.jpeg" alt="Von der Gasrechnung zur Tonne CO₂: ein Rechenbeispiel"></p>
+<h2 id="datenquellen-faktoren-und-nachweise-die-eine-prufung-uberstehen" tabindex="-1">Datenquellen, Faktoren und Nachweise, die eine Prüfung überstehen</h2>
+<p>Für Scope 1 und 2 sollten Sie mit Primärdaten arbeiten, also mit <a href="https://www.nachhaltigkeitsstrategie.de/fileadmin/resources/Imagebilder/Wirtschaft/Publikationen/00_Unternehmen_machen_Klimaschutz/Leitfaden_THG-Bilanz/2025-05-08_UMK_In-5-Schritten-zur-THG-Bilanzierung_Schritt-3_UA.pdf" rel="nofollow noopener noreferrer" target="_blank">Zählerwerten, Füllständen, Rechnungen und Messungen</a>. Durchschnitts- und Pauschalwerte sind erst bei Scope 3 vertretbar. Das Umweltministerium Baden-Württemberg empfiehlt außerdem das Vier-Augen-Prinzip und verteilt die Erhebung auf Buchhaltung, Gebäudemanagement und Logistik. So sieht es in jedem Betrieb ohnehin aus: Die Gasrechnung liegt in der Buchhaltung, die Tankkarte im Fuhrpark und der PV-Ertrag im Wechselrichter-Portal. Ohne klare Zuständigkeit fehlt im März irgendeine Zahl.</p>
+<p>Für die Faktoren gibt es inzwischen eine verlässliche Grundlage. Das Umweltbundesamt veröffentlicht seit 2025 eine <a href="https://www.umweltbundesamt.de/themen/wirtschaft-konsum/wirtschaft-umwelt/umwelt-energiemanagement/emissionsfaktoren-zur-treibhausgasbilanzierung-von" rel="nofollow noopener noreferrer" target="_blank">einheitliche, qualitätsgesicherte Liste von Emissionsfaktoren</a> für die Treibhausgasbilanz von Organisationen. Sie enthält Faktoren für fossile und erneuerbare Brennstoffe, Strom, Fernwärme, Verkehr und Kältemittel, ist auf Scope 1 und 2 ausgerichtet und wird regelmäßig fortgeschrieben. Hintergrund war laut UBA, dass viele bisher genutzte Faktoren für andere Länder gedacht waren oder keine nachvollziehbare Methodik hatten. In der Bilanz sollten Sie deshalb immer die Version und das Bezugsjahr des Faktors vermerken.</p>
+<p>Kommunen arbeiten mit einem eigenen Raster. BISKO, die Bilanzierungs-Systematik Kommunal, bewertet die Datengüte in vier Stufen, von <a href="https://www.klimaschutz.de/sites/default/files/mediathek/dokumente/BISKO_Methodenpapier.pdf" rel="nofollow noopener noreferrer" target="_blank">A für regionale Primärdaten bis D für bundesweite Kennwerte</a>. Aus dem Anteil der Energieträger ergibt sich eine Gesamtdatengüte in Prozent. Strom und Erdgas liefern die Verteilnetzbetreiber in Güte A, Fernwärme die Versorger. Heizöl, Biomasse und Wärmepumpen müssen Sie dagegen über <a href="https://www.klimaschutz.de/sites/default/files/mediathek/dokumente/Agentur_Leitfaden_Datenbeschaffung_2024.pdf" rel="nofollow noopener noreferrer" target="_blank">Schornsteinfegerdaten, Förderstatistiken und Hochrechnungen</a> erschließen. Genau diese nicht leitungsgebundenen Energieträger entscheiden in ländlichen Gemeinden oft über die Qualität der Bilanz.</p>
+<p>Wer die Daten nicht jedes Jahr per Hand in Tabellen zusammenträgt, braucht eine saubere Datenarchitektur: Zählerdaten, ERP und Faktorenliste fließen automatisch zusammen, und jede Zahl lässt sich bis zum Beleg zurückverfolgen. Den Aufbau beschreiben wir in <a href="https://planegy.de/blog/esg-datenarchitektur-energie" target="_blank" rel="noopener">ESG-Datenarchitektur für Energiedaten</a>, die Auswahl der passenden Dashboard-Kennzahlen in ESG-Dashboard-KPIs.</p>
+<h2 id="welche-kennzahlen-zu-welchem-betrieb-passen" tabindex="-1">Welche Kennzahlen zu welchem Betrieb passen</h2>
+<p>Die Grundkennzahlen sind für alle gleich. Bei der Bezugsgröße, der Detailtiefe und den Zusatzkennzahlen unterscheiden sich die Fälle deutlich.</p>
+<h3 id="kleine-und-mittlere-unternehmen" tabindex="-1">Kleine und mittlere Unternehmen</h3>
+<p>Sie beginnen mit den VSME-Kerndaten: Gesamtenergie nach Strom und Brennstoffen, erneuerbarer Anteil, Scope 1 und standortbezogenes Scope 2. Damit beantworten Sie die meisten Kunden- und Bankenanfragen. Für die eigene Steuerung kommt eine Intensität hinzu. Umsatz als Bezugsgröße ist für Banken praktisch. Für die Werksleitung sagt eine Kennzahl je produzierter Tonne oder je Quadratmeter beheizter Fläche mehr, weil Preiseffekte sie nicht verzerren. Unser Rat: Berichten Sie die Umsatzintensität und steuern Sie mit der Mengenintensität.</p>
+<h3 id="industriebetriebe" tabindex="-1">Industriebetriebe</h3>
+<p>Ab 2,5 GWh und erst recht ab 7,5 GWh Jahresverbrauch hängen ESG-Kennzahlen und gesetzliche Pflichten direkt zusammen. Das Energiemanagementsystem nach EnEfG muss zusätzlich Prozesstemperaturen, Abwärmequellen und Wärmemengen erfassen und Einsparmaßnahmen nach DIN EN 17463 wirtschaftlich bewerten. Sinnvoll sind deshalb Kennzahlen je Anlage: der Wirkungsgrad des Dampferzeugers, der spezifische Druckluftverbrauch, die genutzte Abwärme in MWh. Daraus wird ein Bericht, der Investitionen begründet. Ansatzpunkte für Großverbraucher zeigt unser Beitrag zur <a href="https://planegy.de/blog/dampferzeuger-effizienz" target="_blank" rel="noopener">Effizienz von Dampferzeugern</a>.</p>
+<h3 id="stadte-und-gemeinden" tabindex="-1">Städte und Gemeinden</h3>
+<p>Kommunen bilanzieren den Endenergieverbrauch nach Sektoren: Haushalte, Gewerbe, Industrie, kommunale Einrichtungen und Verkehr. Daraus leiten sie Indikatoren wie <a href="https://repository.difu.de/server/api/core/bitstreams/5251738c-9b90-43aa-9837-2ae26b774d82/content" rel="nofollow noopener noreferrer" target="_blank">Emissionen je Einwohner, den Anteil erneuerbarer Energie an Strom und Wärme und den Endenergieverbrauch je Einwohner</a> ab. Die Bilanz sollte mindestens alle fünf Jahre fortgeschrieben werden, besser alle drei Jahre, Großstädte alle zwei Jahre. Mit der kommunalen Wärmeplanung bekommt der Anteil erneuerbarer Wärme zusätzliches Gewicht, denn mit ihm messen Sie, ob der Wärmeplan wirkt. Wie beides zusammenhängt, zeigt unsere Seite zur <a href="https://planegy.de/kommunen" target="_blank" rel="noopener">Wärmeplanung für Kommunen</a>.</p>
+<h3 id="stadtwerke-und-energieversorger" tabindex="-1">Stadtwerke und Energieversorger</h3>
+<p>Versorger haben die komplizierteste Bilanz, weil sie selbst erzeugen und Energie weiterverkaufen. Der VÖB-Katalog verlangt Scope 1 <a href="https://www.voeb.de/fileadmin/Dateien/Fachthemen/Sustainable_Finance/ESG_Handreichung_Stadtwerke_Versorger2025.pdf" rel="nofollow noopener noreferrer" target="_blank">aufgeschlüsselt nach Stromerzeugung, Fernwärme, Fernkälte, ÖPNV-Fuhrpark und Abfallverwertung</a>. Zugekaufte Energie, die an Kunden geht, gehört in Scope 3. Für nicht berichtspflichtige Stadtwerke ist Scope 3 freiwillig. Für die Bank zählt daneben der Pfad: Wie sinkt der Emissionsfaktor der eigenen Fernwärme bis 2030 und 2035? Dafür muss man die Erzeugungsoptionen technologieoffen durchrechnen, wie auf unserer Seite für <a href="https://planegy.de/stadtwerke" target="_blank" rel="noopener">Stadtwerke und Energieversorger</a> beschrieben.</p>
+<h2 id="vom-bericht-zur-steuerung" tabindex="-1">Vom Bericht zur Steuerung</h2>
+<p>Eine Kennzahl, die nur einmal im Jahr in einem PDF steht, senkt keine einzige Tonne. Sie wirkt erst, wenn sie mit einem Ziel und einer Maßnahme verknüpft ist. Im Beispiel oben kommen 266 der 449 Tonnen aus dem Erdgas. Der Hebel liegt also bei der Wärme, beim Strom erst danach. Im nächsten Schritt rechnen Sie die Optionen durch, etwa Wärmepumpe, Anschluss an ein Nahwärmenetz, BHKW oder einen erneuerbaren Brennstoff, jeweils mit Investition, Betriebskosten, Emissionsminderung und Förderquote.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-20616/1797867133298_Anteil-des-Erdgases-an-449-Tonnen-CO-.jpeg" alt="Anteil des Erdgases an 449 Tonnen CO₂"></p>
+<p>An dieser Stelle entscheidet sich, ob die Analyse neutral ist. Ein Hersteller wird seine eigene Technik empfehlen. Eine Bewertung ohne eigenes Produktinteresse vergleicht die Optionen auf derselben Datenbasis. Für die ESG-Kennzahl selbst ist dann noch der CO₂-Preis wichtig, weil er die Wirtschaftlichkeit fossiler Wärme Jahr für Jahr verändert. Rechenbeispiele dazu finden Sie in unserem Beitrag zum <a href="https://planegy.de/blog/co2-preis-deutschland" target="_blank" rel="noopener">CO₂-Preis in Deutschland</a>.</p>
+<p>Für die laufende Kontrolle reichen wenige Kacheln: Verbrauch und Emissionen gegenüber dem Vorjahr, die Intensität gegenüber dem Zielpfad, der Umsetzungsstand der Maßnahmen. Monatliche Zählerdaten zeigen Ausreißer früh, etwa einen Kompressor, der am Wochenende durchläuft. Wer ISO 50001 oder EMAS anstrebt, braucht ohnehin solche Energieleistungskennzahlen. Wie Sie sie für EMAS auswählen, beschreiben wir unter <a href="https://planegy.de/blog/emas-energiekennzahlen-auswahlen" target="_blank" rel="noopener">EMAS-Energiekennzahlen auswählen</a>.</p>
+<h2 id="unsere-sicht-auf-energiekennzahlen" tabindex="-1">Unsere Sicht auf Energiekennzahlen</h2>
+<blockquote>
+<p>Wir halten die meisten ESG-Kennzahlensets für zu lang und zu wenig verbunden. Ein Unternehmen braucht im Energiebereich eine Handvoll Zahlen, die stimmen, sich jedes Jahr gleich berechnen lassen und bis zur Rechnung zurückverfolgbar sind. Dazu braucht es eine Datenkette, die nicht an einer einzelnen Excel-Datei und an einer einzelnen Person hängt.</p>
+<p>Unser Ansatz ist deshalb, Reporting und Technik in einem Projekt zu verbinden. Wir bauen automatisierte ESG- und CSRD-Dashboards mit Anbindung an das ERP-System auf und nutzen dieselben Daten, um Energieanlagen technologieoffen zu bewerten: Nahwärme, BHKW, Dampferzeuger oder BioLPG als Brückentechnologie, mit der sich laut unseren Projektwerten bis zu 90 % CO₂ einsparen lassen. Weil wir keine eigenen Produkte verkaufen, vergleichen wir alle Optionen neutral.</p>
+<p>Den größten Unterschied machen die Fördermittel. Eine saubere Energie- und Emissionsbilanz ist die Grundlage für Anträge bei BEW, KfW, BAFA oder EU-Programmen. Wir identifizieren passende Programme und begleiten die Akquise, bei Förderungen bis zu 1,2 Mio. €. So wird aus einer Berichtspflicht ein Investitionsplan, der sich rechnet.</p>
+<p><em>Alexios Donas</em></p>
+</blockquote>
+<h2 id="esg-reporting-und-energieberatung-aus-einer-hand" tabindex="-1">ESG-Reporting und Energieberatung aus einer Hand</h2>
+<p>Wenn Sie Ihre Energiekennzahlen nicht nur berichten, sondern auch senken wollen, unterstützen wir Sie über den gesamten Weg: Energieaudit nach EN 16247, KPI-Mapping auf ESRS und VSME, automatisiertes Dashboard mit ERP-Integration, technologieoffene Anlagenkonzeption, Genehmigung und Förderservice. Kommunen erhalten bei uns die Wärmeplanung nach WPG, Unternehmen auf Wunsch ein laufendes Klimaschutzmanagement im Abo.</p>
+<p><img src="https://csuxjmfbwmkxiegfpljm.supabase.co/storage/v1/object/public/blog-images/organization-20616/1783501985791_planegy.jpg" alt="PLANEGY"></p>
+<p>Alle Leistungen im Überblick finden Sie auf unserer Seite <a href="https://planegy.de/leistungen" target="_blank" rel="noopener">Leistungen von PLANEGY</a>. Für die kontinuierliche Betreuung gibt es das <a href="https://planegy.de/klimamanager-service" target="_blank" rel="noopener">Klimaschutzmanagement im Abo</a>.</p>
+<h2 id="haufige-fragen" tabindex="-1">Häufige Fragen</h2>
+<h3 id="muss-mein-mittelstandisches-unternehmen-esg-energiekennzahlen-berichten" tabindex="-1">Muss mein mittelständisches Unternehmen ESG-Energiekennzahlen berichten?</h3>
+<p>Gesetzlich berichtspflichtig sind nach der Omnibus-Richtlinie nur Unternehmen mit mehr als 450 Mio. € Umsatz und mehr als 1.000 Beschäftigten. In der Praxis fragen Banken und berichtspflichtige Kunden die Daten trotzdem ab. Wenn Sie Energieverbrauch, erneuerbaren Anteil sowie Scope 1 und 2 nach dem VSME-Schema aufbereiten, decken Sie den Rahmen ab, den Kunden von geschützten Zulieferern verlangen dürfen.</p>
+<h3 id="welchen-emissionsfaktor-nehme-ich-fur-strom" tabindex="-1">Welchen Emissionsfaktor nehme ich für Strom?</h3>
+<p>Für den standortbezogenen Scope-2-Wert nutzen Sie den Faktor des deutschen Strommix aus der jeweils aktuellen UBA-Veröffentlichung. Für 2025 lag der Treibhausgasfaktor ohne Vorketten bei 352 g CO₂-Äquivalent je kWh. Der Wert wird jährlich neu veröffentlicht. Vermerken Sie deshalb Bezugsjahr und Quelle und prüfen Sie vor jeder Bilanz die neueste Ausgabe.</p>
+<h3 id="zahlt-okostrom-als-null-emissionen" tabindex="-1">Zählt Ökostrom als null Emissionen?</h3>
+<p>Im standortbezogenen Scope 2, den der VSME verlangt, rechnen Sie mit dem durchschnittlichen Netzfaktor, unabhängig vom Tarif. Der Grünstromvertrag erhöht aber Ihren ausgewiesenen Anteil erneuerbarer Energie, wenn Sie ihn über Herkunftsnachweise oder die Stromkennzeichnung belegen. In einem marktbasierten Scope-2-Wert, den große Unternehmen zusätzlich angeben, wirkt er sich direkt auf die Emissionen aus.</p>
+<h3 id="wie-oft-sollte-eine-kommune-ihre-energie-und-co-bilanz-aktualisieren" tabindex="-1">Wie oft sollte eine Kommune ihre Energie- und CO₂-Bilanz aktualisieren?</h3>
+<p>Das BISKO-Methodenpapier empfiehlt mindestens alle fünf Jahre, besser alle drei Jahre und für Großstädte alle zwei Jahre. Wer eine kommunale Wärmeplanung umsetzt, profitiert von kürzeren Abständen, weil sich der Fortschritt beim Anteil erneuerbarer Wärme sonst kaum zeigen lässt.</p>
+<h3 id="was-ist-der-unterschied-zwischen-energieaudit-und-esg-kennzahlen" tabindex="-1">Was ist der Unterschied zwischen Energieaudit und ESG-Kennzahlen?</h3>
+<p>Das Energieaudit nach EN 16247 untersucht, wo im Betrieb Energie verbraucht wird und welche Maßnahmen sich wirtschaftlich lohnen. ESG-Kennzahlen fassen das Ergebnis in vergleichbare Größen für Bericht, Bank und Kunden. Beides baut auf denselben Verbrauchsdaten auf. Deshalb lohnt es sich, Audit und Reporting gemeinsam aufzusetzen.</p>
+<h2 id="quellen" tabindex="-1">Quellen</h2>
+<ul>
+<li><a href="https://www.umweltbundesamt.de/system/files/medien/11850/publikationen/2026-03/16_2026_CC.pdf" rel="nofollow noopener noreferrer" target="_blank">UBA: Entwicklung der spezifischen Treibhausgas-Emissionen des deutschen Strommix 1990–2025 (März 2026)</a></li>
+<li><a href="https://www.umweltbundesamt.de/system/files/medien/479/publikationen/2026-05/UBA_Leitfaden%20fuer%20Klimamanagement%20in%20Unternehmen_0.pdf" rel="nofollow noopener noreferrer" target="_blank">UBA: Klimamanagement in Unternehmen. Leitfaden für die Praxis (2026)</a></li>
+<li><a href="https://www.umweltbundesamt.de/themen/wirtschaft-konsum/wirtschaft-umwelt/umwelt-energiemanagement/emissionsfaktoren-zur-treibhausgasbilanzierung-von" rel="nofollow noopener noreferrer" target="_blank">UBA: Emissionsfaktoren zur Treibhausgasbilanzierung von Organisationen</a></li>
+<li><a href="https://www.carmen-ev.de/wp-content/uploads/2025/12/Hintergrundpapier_Nachhaltigkeitsberichterstattung-und-Klimamanagement-im-Unternehmen.pdf" rel="nofollow noopener noreferrer" target="_blank">C.A.R.M.E.N. e.V.: Nachhaltigkeitsberichterstattung und Klimamanagement im Unternehmen (Dezember 2025)</a></li>
+<li><a href="https://eur-lex.europa.eu/legal-content/DE/TXT/PDF/?uri=OJ%3AL_202600470" rel="nofollow noopener noreferrer" target="_blank">Richtlinie (EU) 2026/470 (Omnibus I), Amtsblatt der EU</a></li>
+<li><a href="https://ec.europa.eu/finance/docs/law/250730-recommendation-vsme-annex-1_de.pdf" rel="nofollow noopener noreferrer" target="_blank">Europäische Kommission: VSME-Standard, Anhang 1</a></li>
+<li><a href="https://ec.europa.eu/finance/docs/law/250730-recommendation-vsme-annex-2_de.pdf" rel="nofollow noopener noreferrer" target="_blank">Europäische Kommission: VSME-Leitlinien, Anhang 2</a></li>
+<li><a href="https://www.voeb.de/fileadmin/Dateien/Fachthemen/Sustainable_Finance/ESG_Handreichung_Stadtwerke_Versorger2025.pdf" rel="nofollow noopener noreferrer" target="_blank">VÖB: Branchenspezifische Handreichung zum ESG-Datenkatalog für Stadtwerke und Versorger (2025)</a></li>
+<li><a href="https://www.bfm-bayreuth.de/wp-content/uploads/2025/12/KliK_Praxisleitfaden_Nachhaltigkeitsberichterstattung_fuer_KMU.pdf" rel="nofollow noopener noreferrer" target="_blank">KliK Bayreuth: Praxisleitfaden Nachhaltigkeitsberichterstattung für KMU</a></li>
+<li><a href="https://www.karlsruhe.de/fileadmin/user_upload/03_Umwelt_Klima/031_Klimaschutz_und_Klimawandel/Leitfaden_Treibhausgasbilanzen_fuer_Unternehmen_DA5-Digitalversion.pdf" rel="nofollow noopener noreferrer" target="_blank">Stadt Karlsruhe: Treibhausgasbilanzen für Unternehmen</a></li>
+<li><a href="https://www.nachhaltigkeitsstrategie.de/fileadmin/resources/Imagebilder/Wirtschaft/Publikationen/00_Unternehmen_machen_Klimaschutz/Leitfaden_THG-Bilanz/2025-05-08_UMK_In-5-Schritten-zur-THG-Bilanzierung_Schritt-3_UA.pdf" rel="nofollow noopener noreferrer" target="_blank">Umweltministerium Baden-Württemberg: In 5 Schritten zur THG-Bilanzierung, Schritt 3</a></li>
+<li><a href="https://www.klimaschutz.de/sites/default/files/mediathek/dokumente/BISKO_Methodenpapier.pdf" rel="nofollow noopener noreferrer" target="_blank">Agentur für kommunalen Klimaschutz: BISKO-Methodenpapier (Juni 2026)</a></li>
+<li><a href="https://repository.difu.de/server/api/core/bitstreams/5251738c-9b90-43aa-9837-2ae26b774d82/content" rel="nofollow noopener noreferrer" target="_blank">Difu: BISKO-Methodenpapier, Repository-Fassung</a></li>
+<li><a href="https://www.klimaschutz.de/sites/default/files/mediathek/dokumente/Agentur_Leitfaden_Datenbeschaffung_2024.pdf" rel="nofollow noopener noreferrer" target="_blank">Agentur für kommunalen Klimaschutz: Leitfaden Datenbeschaffung Schritt für Schritt (2024)</a></li>
+</ul>
+<h2 id="empfehlungen" tabindex="-1">Empfehlungen</h2>
+<ul>
+<li><a href="https://planegy.de/blog/energieverbrauch-csrd-bericht" target="_blank" rel="noopener">Energieverbrauch im CSRD-Bericht: Angaben, Regeln, Rechenweg</a></li>
+<li><a href="https://planegy.de/blog/esg-datenarchitektur-energie" target="_blank" rel="noopener">ESG-Datenarchitektur für Energiedaten: Aufbau in fünf Schritten</a></li>
+<li><a href="https://planegy.de/blog/emissionsfaktoren-auswahl-csrd" target="_blank" rel="noopener">Emissionsfaktoren für die CSRD richtig auswählen und belegen</a></li>
+</ul>
+    </div>
+    <div class="cta-banner">
+      <h3>Sie haben ein Energieprojekt?</h3>
+      <p>Beschreiben Sie uns kurz Ihre Ausgangssituation. Wir prüfen gemeinsam, ob und wie PLANEGY unterstützen kann.</p>
+      <a href="/kontakt">Projekt besprechen →</a>
+    </div>
+  </article>
+  <aside class="sidebar">
+    <div class="sidebar-card author-card">
+      <div class="author-avatar"><img src="alexios-donas.jpg" alt="Alexios Donas" style="width:100%;height:100%;border-radius:50%;object-fit:cover"></div>
+      <div class="author-name">Alexios Donas</div>
+      <div class="author-role">Energieberater & Gründer PLANEGY<br/>Zertifizierter Kommunaler Wärmemanager & European Energy Manager (EUREM)</div>
+      <a href="/kontakt" class="author-cta">Projekt besprechen</a>
+    </div>
+    <div class="sidebar-card">
+      <h3>📌 Leistungen</h3>
+      <a href="/leistungen" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Alle Leistungen</a>
+      <a href="/kommunen" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Für Kommunen</a>
+      <a href="/stadtwerke" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Für Stadtwerke</a>
+      <a href="/industrie" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Für Industrie &amp; Gewerbe</a>
+    </div>
+    <div class="sidebar-card">
+      <h3>📚 Mehr entdecken</h3>
+      <p style="font-size:.82rem;color:var(--slate);line-height:1.6">Weitere Fachartikel zu Energie, Wärmeplanung und Nachhaltigkeit im PLANEGY Blog.</p>
+      <a href="/blog" style="display:block;margin-top:.8rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Alle Artikel</a>
+    </div>
+  </aside>
+</div>
+
+<footer>
+  <p>
+    <a href="/">Startseite</a>
+    <a href="/leistungen">Leistungen</a>
+    <a href="/projekte">Projekte</a>
+    <a href="/blog">Blog</a>
+    <a href="/impressum">Impressum</a>
+    <a href="/datenschutz">Datenschutz</a>
+    <a href="#cookie-einstellungen" data-consent-settings>Cookie-Einstellungen</a>
+  </p>
+  <p style="margin-top:.8rem">© 2026 PLANEGY – Alexios Donas · Waiblingen</p>
+</footer>
+
+</body>
+</html>
