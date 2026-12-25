@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solarthermie-Großanlage: Wirtschaftlichkeit richtig rechnen – PLANEGY</title>
+  <meta name="description" content="Wann sich eine Solarthermie-Großanlage rechnet: Kosten, Erträge, Förderung nach BEW und EEW und ein durchgerechnetes Beispiel für Wärmenetz und Industrie." />
+  <meta name="author" content="Alexios Donas, PLANEGY" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Solarthermie-Großanlage: Wirtschaftlichkeit richtig rechnen" />
+  <meta property="og:description" content="Wann sich eine Solarthermie-Großanlage rechnet: Kosten, Erträge, Förderung nach BEW und EEW und ein durchgerechnetes Beispiel für Wärmenetz und Industrie." />
+  <meta property="og:image" content="https://planegy.de/assets/og-planegy.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="PLANEGY, Ingenieurbüro für Energieplanung" />
+  <meta property="og:url" content="https://planegy.de/blog/solarthermie-grossanlage-wirtschaftlichkeit" />
+  <meta property="og:site_name" content="PLANEGY" />
+  <meta property="og:locale" content="de_DE" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://planegy.de/assets/og-planegy.png" />
+  <link rel="canonical" href="https://planegy.de/blog/solarthermie-grossanlage-wirtschaftlichkeit" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "mainEntityOfPage": { "@type": "WebPage", "@id": "https://planegy.de/blog/solarthermie-grossanlage-wirtschaftlichkeit" },
+    "headline": "Solarthermie-Großanlage: Wirtschaftlichkeit richtig rechnen",
+    "author": { "@type": "Person", "name": "Alexios Donas" },
+    "publisher": { "@type": "Organization", "name": "PLANEGY", "url": "https://planegy.de" },
+    "datePublished": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "description": "Wann sich eine Solarthermie-Großanlage rechnet: Kosten, Erträge, Förderung nach BEW und EEW und ein durchgerechnetes Beispiel für Wärmenetz und Industrie."
+  }
+  </script>
+  <script src="/assets/consent.js" defer></script>
+  <link rel="stylesheet" href="/assets/fonts.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%231a7fd4'/><text y='.9em' font-size='75' x='12'>⚡</text></svg>" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --blue:#1a7fd4; --blue-l:#3b9ae1; --blue-d:#1565b0; --navy:#0d2b5e; --slate:#64748b; --border:#e2e8f0; --off:#f8fafc; }
+    html { scroll-behavior: smooth; }
+    body { font-family:'Inter',sans-serif; color:var(--navy); background:#fff; -webkit-font-smoothing:antialiased; }
+    nav { background:var(--navy); padding:0 5%; display:flex; align-items:center; justify-content:space-between; height:70px; position:sticky; top:0; z-index:100; }
+    .nav-logo { font-family:'DM Sans',sans-serif; font-size:1.4rem; font-weight:800; color:#fff; text-decoration:none; letter-spacing:-.5px; }
+    .nav-logo span { color:var(--blue-l); }
+    .nav-back { font-size:.85rem; color:rgba(255,255,255,.6); text-decoration:none; display:flex; align-items:center; gap:.4rem; transition:color .2s; }
+    .nav-back:hover { color:#fff; }
+    .article-hero { background:linear-gradient(135deg,#0d2b5e,#1a7fd4); padding:70px 5% 60px; position:relative; overflow:hidden; }
+    .article-hero::before { content:"⚡"; position:absolute; right:8%; top:50%; transform:translateY(-50%); font-size:14rem; opacity:.07; line-height:1; pointer-events:none; }
+    .hero-inner { max-width:860px; margin:0 auto; position:relative; z-index:1; }
+    .breadcrumb { display:flex; align-items:center; gap:.5rem; margin-bottom:1.5rem; font-size:.8rem; }
+    .breadcrumb a { color:rgba(255,255,255,.5); text-decoration:none; }
+    .breadcrumb a:hover { color:rgba(255,255,255,.9); }
+    .breadcrumb span { color:rgba(255,255,255,.3); }
+    .article-cat { display:inline-block; background:#1a7fd4; color:#fff; font-size:.72rem; font-weight:700; padding:.3rem .8rem; border-radius:4px; text-transform:uppercase; letter-spacing:.06em; margin-bottom:1rem; }
+    .article-hero h1 { font-family:'DM Sans',sans-serif; font-size:clamp(1.6rem,3.5vw,2.4rem); font-weight:800; color:#fff; line-height:1.15; letter-spacing:-.02em; margin-bottom:1rem; }
+    .article-meta { display:flex; align-items:center; gap:1.5rem; flex-wrap:wrap; }
+    .article-meta span { font-size:.82rem; color:rgba(255,255,255,.55); }
+    .article-meta strong { color:rgba(255,255,255,.8); }
+    .article-layout { max-width:1100px; margin:0 auto; padding:60px 5% 80px; display:grid; grid-template-columns:1fr 280px; gap:4rem; align-items:start; }
+    .article-body { min-width:0; }
+    .prose h2 { font-family:'DM Sans',sans-serif; font-size:1.4rem; font-weight:800; color:var(--navy); margin:2.5rem 0 .8rem; padding-bottom:.5rem; border-bottom:2px solid var(--blue); display:inline-block; }
+    .prose h3 { font-size:1.05rem; font-weight:700; color:var(--navy); margin:1.5rem 0 .5rem; }
+    .prose p { font-size:.97rem; color:#374151; line-height:1.85; margin-bottom:1rem; }
+    .prose ul,.prose ol { padding-left:1.5rem; margin-bottom:1rem; }
+    .prose li { font-size:.95rem; color:#374151; line-height:1.75; margin-bottom:.4rem; }
+    .prose strong { color:var(--navy); font-weight:700; }
+    .prose a { color:var(--blue); text-decoration:none; }
+    .prose a:hover { text-decoration:underline; }
+    .prose table { width:100%; border-collapse:collapse; margin:1.5rem 0; font-size:.88rem; }
+    .prose th { background:var(--navy); color:#fff; padding:.75rem 1rem; text-align:left; font-weight:600; }
+    .prose td { padding:.65rem 1rem; border-bottom:1px solid var(--border); color:#374151; }
+    .prose tr:nth-child(even) td { background:var(--off); }
+    .sidebar { position:sticky; top:90px; }
+    .sidebar-card { background:var(--off); border:1px solid var(--border); border-radius:14px; padding:1.5rem; margin-bottom:1.2rem; }
+    .sidebar-card h3 { font-family:'DM Sans',sans-serif; font-size:.95rem; font-weight:800; color:var(--navy); margin-bottom:1rem; }
+    .author-card { text-align:center; }
+    .author-avatar { width:70px; height:70px; border-radius:50%; background:linear-gradient(135deg,var(--navy),var(--blue)); display:flex; align-items:center; justify-content:center; font-size:2rem; margin:0 auto 1rem; }
+    .author-name { font-weight:700; font-size:.92rem; color:var(--navy); }
+    .author-role { font-size:.78rem; color:var(--slate); margin-top:.2rem; }
+    .author-cta { display:block; margin-top:1rem; background:var(--blue); color:#fff; text-decoration:none; padding:.6rem; border-radius:8px; font-size:.82rem; font-weight:700; text-align:center; transition:background .2s; }
+    .author-cta:hover { background:var(--blue-d); }
+    .cta-banner { background:linear-gradient(135deg,var(--navy),#1a4a8a); border-radius:16px; padding:2.5rem; margin-top:3rem; text-align:center; }
+    .cta-banner h3 { font-family:'DM Sans',sans-serif; font-size:1.2rem; font-weight:800; color:#fff; margin-bottom:.5rem; }
+    .cta-banner p { color:rgba(255,255,255,.6); font-size:.88rem; margin-bottom:1.2rem; }
+    .cta-banner a { background:var(--blue); color:#fff; text-decoration:none; padding:.75rem 1.5rem; border-radius:10px; font-weight:700; font-size:.9rem; display:inline-block; transition:background .2s; }
+    .cta-banner a:hover { background:var(--blue-d); }
+    footer { background:var(--navy); padding:30px 5%; text-align:center; }
+    footer p { font-size:.82rem; color:rgba(255,255,255,.4); }
+    footer a { color:rgba(255,255,255,.5); text-decoration:none; margin:0 .7rem; }
+    footer a:hover { color:var(--blue-l); }
+    @media(max-width:900px) { .article-layout { grid-template-columns:1fr; } .sidebar { position:static; } }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="/" class="nav-logo">PLAN<span>EGY</span></a>
+  <a href="/blog" class="nav-back">← Zurück zum Blog</a>
+</nav>
+
+<div class="article-hero">
+  <div class="hero-inner">
+    <div class="breadcrumb">
+      <a href="/">Startseite</a>
+      <span>/</span>
+      <a href="/blog">Blog</a>
+      <span>/</span>
+      <span style="color:rgba(255,255,255,.7)">Solarthermie-Großanlage: Wirtschaftlichkeit richtig rechnen</span>
+    </div>
+    <div class="article-cat">Energie</div>
+    <h1>Solarthermie-Großanlage: Wirtschaftlichkeit richtig rechnen</h1>
+    <div class="article-meta">
+      <span>📅 <strong>Dezember 2026</strong></span>
+      <span>⏱ <strong>14 Min. Lesezeit</strong></span>
+      <span>👤 <strong>Alexios Donas</strong>, PLANEGY</span>
+    </div>
+  </div>
+</div>
+
+<div class="article-layout">
+  <article class="article-body">
+    <div class="prose">
+      
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-20616/1798027324258_Gro-es-Solarthermiefeld-mit-langen-Kollektorreihen.jpeg" alt="Großes Solarthermiefeld mit langen Kollektorreihen"></p>
+<p>Eine Solarthermie-Großanlage ist wirtschaftlich, wenn ihre Wärme im Sommer vollständig gebraucht wird, das System mit niedrigen Temperaturen auskommt und die verdrängte Kilowattstunde teurer ist als die solare. In unserem Rechenbeispiel mit 10.000 m² Kollektorfläche und 40 % Zuschuss liegt diese Schwelle bei einem Brennstoffpreis von rund 42 €/MWh. Ob Ihr Betrieb oder Ihr Wärmenetz darüber liegt, zeigt nur der Vergleich mit dem, was heute im Heizhaus steht, und mit allen anderen Techniken, die infrage kommen. Diesen Vergleich führen wir bei PLANEGY technologieoffen und ohne Herstellerinteresse.</p>
+<div data-blg-cta="after_tldr" data-blg-cta-layout="banner" style="margin:28px 0;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;box-sizing:border-box;"><div style="border-radius:26px;padding:min(22px,3.2vw);background:radial-gradient(circle at 100% 0%,#d6e8f7 0 150px,rgba(255,255,255,0) 151px),radial-gradient(circle at 0% 100%,#d6e8f7 0 130px,rgba(255,255,255,0) 131px),linear-gradient(180deg,#e4f0fa 0%,#f1f7fc 100%);"><div style="background:#ffffff;border-radius:18px;box-shadow:0 12px 34px rgba(0,0,0,0.13);overflow:hidden;"><div style="padding:34px 30px;text-align:center;"><div style="margin:0 0 18px;"><span style="display:inline-block;max-width:100%;box-sizing:border-box;border-radius:999px;padding:6px 13px;font-size:12px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;line-height:1.3;background:#1A7FD4;color:#ffffff;">PLANEGY</span></div><div style="font-size:26px;font-weight:800;line-height:1.2;letter-spacing:-0.01em;color:#1f2937;margin:0;">Solarthermie im Energiesystem bewerten</div><div style="font-size:15px;line-height:1.55;color:#64748b;margin:0 0 24px;max-width:44em;margin-left:auto;margin-right:auto;">PLANEGY vergleicht Energietechnologien neutral und unterstützt Unternehmen und Kommunen von der Analyse bis zur Umsetzung passender Lösungen.</div><a href="https://planegy.de/leistungen" style="display:inline-flex;align-items:center;gap:9px;border-radius:10px;font-weight:700;font-size:15px;text-decoration:none;padding:13px 22px 13px 26px;background:#1A7FD4;color:#ffffff;">Energieanlagen<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="display:block;flex:0 0 auto;"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></div></div></div></div>
+<h2 id="kurz-gesagt" tabindex="-1">Kurz gesagt</h2>
+<ul>
+<li>Gute Kandidaten sind Wärmenetze und Betriebe mit Wärmebedarf bis in den Hochsommer und Temperaturen um 80 °C.</li>
+<li>Solare Deckungsanteile bis etwa 15 % kommen mit einem Speicher für wenige Tage aus. Für 50 % brauchen Sie einen Saisonspeicher.</li>
+<li>Der Bund bezuschusst Anlagen an Wärmenetzen mit 40 %, solare Prozesswärme je nach Unternehmensgröße mit 40 bis 60 %.</li>
+<li>Bleibt der vorhandene Kessel als Reserve stehen, spart Solarwärme nur Brennstoff und CO₂-Kosten, seine Fixkosten laufen weiter.</li>
+<li>Kollektorpreis, Ertrag und Zinssatz verschieben das Ergebnis stark. Rechnen Sie deshalb mehrere Fälle, bevor Sie eine Fläche sichern.</li>
+</ul>
+<h2 id="inhaltsverzeichnis" tabindex="-1">Inhaltsverzeichnis</h2>
+<ul>
+<li><a href="#wo-sich-grosse-solarthermie-rechnet">Wo sich große Solarthermie rechnet</a></li>
+<li><a href="#was-die-anlage-kostet-und-was-die-warme-kostet">Was die Anlage kostet und was die Wärme kostet</a></li>
+<li><a href="#der-richtige-vergleich-entscheidet-uber-das-ergebnis">Der richtige Vergleich entscheidet über das Ergebnis</a></li>
+<li><a href="#grosse-speicher-und-flache-aufeinander-abstimmen">Größe, Speicher und Fläche aufeinander abstimmen</a></li>
+<li><a href="#forderung-und-vorgaben-was-ende-2026-gilt">Förderung und Vorgaben: was Ende 2026 gilt</a></li>
+<li><a href="#in-funf-schritten-zur-belastbaren-entscheidung">In fünf Schritten zur belastbaren Entscheidung</a></li>
+<li><a href="#unsere-sicht-erst-das-system-dann-der-kollektor">Unsere Sicht: erst das System, dann der Kollektor</a></li>
+<li><a href="#ihre-anlage-technologieoffen-prufen-lassen">Ihre Anlage technologieoffen prüfen lassen</a></li>
+<li><a href="#haufige-fragen">Häufige Fragen</a></li>
+<li><a href="#quellen">Quellen</a></li>
+</ul>
+<h2 id="wo-sich-grosse-solarthermie-rechnet" tabindex="-1">Wo sich große Solarthermie rechnet</h2>
+<p>Kollektoren liefern am meisten, wenn viele Gebäude am wenigsten Wärme brauchen. Der Lastgang im Juli entscheidet deshalb mehr über das Projekt als der Jahresverbrauch. Ein Wärmenetz mit Warmwasserbedarf und Netzverlusten hat auch im Sommer eine Grundlast. Eine Molkerei, eine Wäscherei oder ein Betrieb mit Reinigungs- und Trocknungsprozessen hat sie ebenfalls, solange am Wochenende und in den Betriebsferien nicht alles stillsteht. Ein Verwaltungsgebäude mit reiner Raumheizung hat sie nicht.</p>
+<p>Der zweite Faktor ist die Temperatur. Je heißer das Wasser sein muss, desto mehr Wärme verliert der Kollektor an die Umgebung. Bei 80 °C im Vorlauf, 55 °C im Rücklauf und 15 % solarer Deckung sind <a href="https://www.solarwirtschaft.de/datawall/uploads/2025/09/BSW_Waermeplanung_mit_Solarthermie.pdf" rel="nofollow noopener noreferrer" target="_blank">430 bis 500 kWh nutzbare Wärme pro Quadratmeter Bruttokollektorfläche und Jahr</a> möglich. Die Bruttokollektorfläche ist die Außenfläche der Kollektoren, auf die sich die meisten Kosten- und Ertragsangaben beziehen. Achten Sie beim Vergleich von Angeboten darauf, dass alle Anbieter dieselbe Bezugsfläche verwenden.</p>
+<p>Wer die Rücklauftemperatur im Netz senken kann, sollte das vor der Auslegung des Kollektorfelds klären. Oft sind schlecht eingestellte Übergabestationen einzelner Kunden der Grund für einen heißen Rücklauf. Ihre Korrektur hilft später jeder Wärmequelle am Netz, auch einer Wärmepumpe.</p>
+<h3 id="was-gebaute-anlagen-liefern" tabindex="-1">Was gebaute Anlagen liefern</h3>
+<p>Die <a href="https://www.ritter-xl-solar.de/wp-content/uploads/Blaetterkatalog_Ritter_XL_Solar_V1-15_Gesamt-1.pdf" rel="nofollow noopener noreferrer" target="_blank">angegebenen Jahreserträge deutscher Anlagen</a> zeigen, in welchem Bereich ein seriöser Planwert liegen sollte. Den Ertrag je Quadratmeter haben wir, außer bei Senftenberg, aus Fläche und Jahresertrag errechnet.</p>
+<table>
+<thead>
+<tr>
+<th>Standort</th>
+<th>In Betrieb seit</th>
+<th>Kollektorfläche</th>
+<th>Jahresertrag</th>
+<th>Ertrag je m²</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Senftenberg</td>
+<td>2016</td>
+<td>8.300 m²</td>
+<td>4.000 MWh</td>
+<td>482 kWh</td>
+</tr>
+<tr>
+<td>Mühlhausen</td>
+<td>2021</td>
+<td>5.691 m²</td>
+<td>2.522 MWh</td>
+<td>rund 443 kWh</td>
+</tr>
+<tr>
+<td>Greifswald</td>
+<td>2022</td>
+<td>18.732 m²</td>
+<td>8.100 MWh</td>
+<td>rund 432 kWh</td>
+</tr>
+<tr>
+<td>Ammerbuch-Breitenholz</td>
+<td>2024</td>
+<td>2.045 m²</td>
+<td>795 MWh</td>
+<td>rund 389 kWh</td>
+</tr>
+<tr>
+<td>Tübingen-Au</td>
+<td>2025</td>
+<td>12.172 m²</td>
+<td>6.000 MWh</td>
+<td>rund 493 kWh</td>
+</tr>
+</tbody>
+</table>
+<p>Senftenberg kommt ohne Wärmespeicher aus, weil die Anlage nur etwa 4 % der Wärmemenge liefert und das Netz selbst als Puffer dient. Verspricht Ihnen ein Angebot deutlich mehr als 500 kWh/m², lassen Sie sich Netztemperaturen, Deckungsanteil und Wetterdaten der Simulation zeigen.</p>
+<h2 id="was-die-anlage-kostet-und-was-die-warme-kostet" tabindex="-1">Was die Anlage kostet und was die Wärme kostet</h2>
+<p>Die entscheidende Kennzahl sind die Wärmegestehungskosten: alle Kosten über die Lebensdauer, geteilt durch die gelieferte Wärme. Für solare Fernwärme nennt der Branchenverband AGFW <a href="https://www.solare-waermenetze.de/wp-content/uploads/2023/08/SolnetPlus_FAQSolareFernwaerme_AGFW.pdf" rel="nofollow noopener noreferrer" target="_blank">250 bis 480 €/m² Investition mit Preisstand 2020, 0,7 % Wartung pro Jahr und einen Strombedarf von 1 bis 1,5 % der Wärmemenge</a>. Daraus ergeben sich dort 55 bis 60 €/MWh vor Förderung, bei 5 % Zins, 25 Jahren Lebensdauer und ohne Grundstückskosten.</p>
+<p>Mit diesen Preisen von 2020 sollten Sie heute keine Entscheidung mehr begründen. Die Mitte 2026 gestartete Anlage Leipzig West hat <a href="https://www.solarserver.de/2026/06/18/solarthermie-leipzig-west-groesste-anlage-deutschlands/" rel="nofollow noopener noreferrer" target="_blank">rund 65.000 m² Kollektorfläche und einen prognostizierten Ertrag von rund 26 GWh im Jahr</a>. Investiert wurden <a href="https://www.leipzig.de/newsarchiv/news/deutschlands-groesste-solarthermie-anlage-geht-in-leipzig-in-den-betrieb" rel="nofollow noopener noreferrer" target="_blank">rund 40 Millionen Euro, davon rund 16 Millionen Euro Förderung</a>. Das sind etwa 615 €/m² für das ganze Projekt. Projektkosten und reine Anlagenkosten sind nicht dasselbe, und genau an dieser Stelle gehen viele erste Kalkulationen schief: Anbindeleitung, Speicher, Einbindung in die Heizzentrale, Erdarbeiten und Planung fehlen im Quadratmeterpreis.</p>
+<h3 id="rechenbeispiel-10000-m-am-warmenetz" tabindex="-1">Rechenbeispiel: 10.000 m² am Wärmenetz</h3>
+<p>Nehmen wir ein Netz mit 30.000 MWh Wärmeerzeugung im Jahr. Eine Anlage mit 10.000 m² und 450 kWh/m² liefert 4.500 MWh, also 15 % davon. Angesetzt sind 400 €/m² Investition, 25 Jahre Laufzeit, 5 % Zins, 0,7 % Wartung und 1,25 % Strombedarf zu angenommenen 200 €/MWh. Grundstück und Fixkosten der übrigen Erzeuger sind nicht enthalten.</p>
+<table>
+<thead>
+<tr>
+<th>Position</th>
+<th>Ohne Förderung</th>
+<th>Mit 40 % Zuschuss</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Investition nach Zuschuss</td>
+<td>4,0 Mio. €</td>
+<td>2,4 Mio. €</td>
+</tr>
+<tr>
+<td>Kapitalkosten pro Jahr</td>
+<td>283.800 €</td>
+<td>170.300 €</td>
+</tr>
+<tr>
+<td>Wartung pro Jahr</td>
+<td>28.000 €</td>
+<td>28.000 €</td>
+</tr>
+<tr>
+<td>Pumpenstrom pro Jahr</td>
+<td>11.250 €</td>
+<td>11.250 €</td>
+</tr>
+<tr>
+<td>Wärmegestehungskosten</td>
+<td>rund 72 €/MWh</td>
+<td>rund 47 €/MWh</td>
+</tr>
+</tbody>
+</table>
+<p>Der größte Teil der Kosten steht mit dem Bau fest. Das ist der eigentliche wirtschaftliche Reiz: Sie kaufen Wärme für 25 Jahre zu einem weitgehend bekannten Preis, während Gas- und CO₂-Kosten schwanken. Ein Fehler in der Auslegung bleibt Ihnen aus demselben Grund ebenso lange erhalten.</p>
+<p>So reagiert der geförderte Fall, wenn sich jeweils eine Annahme ändert:</p>
+<table>
+<thead>
+<tr>
+<th>Geänderte Annahme</th>
+<th>Wärmegestehungskosten</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ausgangsfall</td>
+<td>rund 47 €/MWh</td>
+</tr>
+<tr>
+<td>Ertrag 10 % niedriger</td>
+<td>rund 52 €/MWh</td>
+</tr>
+<tr>
+<td>Zins 3 % statt 5 %</td>
+<td>rund 39 €/MWh</td>
+</tr>
+<tr>
+<td>Zins 7 % statt 5 %</td>
+<td>rund 54 €/MWh</td>
+</tr>
+<tr>
+<td>Investition 600 statt 400 €/m²</td>
+<td>rund 69 €/MWh</td>
+</tr>
+</tbody>
+</table>
+<p>Die Investition bewegt das Ergebnis am stärksten. Holen Sie deshalb früh belastbare Angebote ein, die Anbindung und Speicher enthalten. Welche Mehrkosten gegenüber einer konventionellen Anlage überhaupt anzusetzen sind, erklärt unser Beitrag zur <a href="https://planegy.de/blog/investitionsmehrkosten-berechnung-erneuerbare" target="_blank" rel="noopener">Berechnung der Investitionsmehrkosten</a>.</p>
+<h2 id="der-richtige-vergleich-entscheidet-uber-das-ergebnis" tabindex="-1">Der richtige Vergleich entscheidet über das Ergebnis</h2>
+<p>Eine Solarthermieanlage verdient ihr Geld, indem sie andere Wärme verdrängt. Im Winter brauchen Sie weiterhin Kessel, Blockheizkraftwerk, Wärmepumpe oder Biomasse. Deren Abschreibung, Wartung und Leistungspreise laufen weiter, ob die Sonne scheint oder nicht. Setzen Sie der solaren Kilowattstunde den vollen Wärmepreis der Bestandsanlage gegenüber, rechnen Sie das Projekt schön.</p>
+<p>Bei einem Gaskessel ist der richtige Gegenwert der Arbeitspreis samt CO₂-Kosten und Abgaben, geteilt durch den Wirkungsgrad. Kostet Gas 60 €/MWh und arbeitet der Kessel mit 90 %, ist jede verdrängte Megawattstunde Wärme rund 67 € wert. In unserem Beispiel spart die Anlage damit 300.000 € Brennstoff im Jahr. Die Betriebskosten von 39.250 € deckt in den ersten zehn Jahren die Betriebsförderung, die wir weiter unten erklären. Nach acht Jahren ist der Eigenanteil von 2,4 Millionen Euro ohne Zinsen zurückverdient. Bei 40 €/MWh dauert es rund zwölfeinhalb Jahre.</p>
+<p>Verdrängt die Solarwärme dagegen günstige Abwärme, ist die Megawattstunde viel weniger wert. Bei einem Blockheizkraftwerk kommt der entgangene Stromerlös hinzu, wenn es im Sommer seltener läuft. Ein Betreiber, der nur den Gaspreis aus der letzten Rechnung in die Tabelle einträgt, übersieht das leicht.</p>
+<p><a href="https://planegy.de/blog/pv-power-to-heat-warmenetz" target="_blank" rel="noopener">Strom aus Photovoltaik mit Power-to-Heat</a> oder eine Großwärmepumpe konkurriert oft um dieselben Sommerstunden und dieselbe Fläche. Rechnen Sie diese Varianten im selben Modell, mit demselben Lastgang und demselben Zinssatz. Zwei getrennte Studien von zwei Anlagenanbietern lassen sich kaum vergleichen, weil jede ihre eigenen Annahmen mitbringt.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-20616/1798027411453_Der-richtige-Vergleich-entscheidet-uber-das-Ergebnis.jpeg" alt="Der richtige Vergleich entscheidet über das Ergebnis"></p>
+<h3 id="was-fur-industriebetriebe-anders-ist" tabindex="-1">Was für Industriebetriebe anders ist</h3>
+<p>Für Prozesswärme hat das Fraunhofer ISE 2025 Kombinationen aus Solarthermie und Gas gerechnet. Die Wärmekosten des Gesamtsystems sinken dort von <a href="https://www.ise.fraunhofer.de/content/dam/ise/de/downloads/pdf/2025_Solare_Prozesswaerme_fuer_die_deutsche_Industrie_Fraunhofer_ISE_BSW.pdf" rel="nofollow noopener noreferrer" target="_blank">fast 14 ct/kWh bei reinem Gas auf rund 8 ct/kWh bei hohen solaren Anteilen</a>. Bei 80 °C Vorlauf und 60 °C Rücklauf amortisiert sich die Anlage mit Förderung in unter fünf Jahren, im besten Fall in 3,2 Jahren. Bei 300 °C sind es vier bis zehn Jahre.</p>
+<p>Die reinen Solarkosten sind bei 20 bis 30 % Deckung am niedrigsten, im besten gerechneten Fall 2,7 ct/kWh. Vergleichen Sie diesen Wert nicht mit den 8 ct/kWh des Gesamtsystems, denn darin steckt auch das Gas für die sonnenarmen Stunden. Für Ihr Budget zählt der Systemwert.</p>
+<p>Prüfen Sie zuerst, welche Temperatur der Prozess tatsächlich braucht. Viele Betriebe verteilen Dampf, obwohl ein Reinigungsbad mit 60 °C heißem Wasser auskäme. Wird die Solarwärme direkt am Bad oder zur Vorwärmung von Speisewasser eingebunden, sinkt die nötige Kollektortemperatur und der Ertrag steigt.</p>
+<h2 id="grosse-speicher-und-flache-aufeinander-abstimmen" tabindex="-1">Größe, Speicher und Fläche aufeinander abstimmen</h2>
+<p>Die wirtschaftliche Größe ergibt sich aus der Sommerlast. Bis etwa 5 % Deckungsanteil reicht nach den AGFW-Angaben die direkte Einspeisung, eventuell mit kleinem Puffer. Bei rund 15 % sind etwa 0,2 m³ Speicher je Quadratmeter Kollektorfläche nötig, bei 50 % ein Saisonspeicher mit etwa 2 m³ je Quadratmeter. Für unsere Beispielanlage bedeutet das 2.000 m³ statt eines Bauwerks der Größenordnung 20.000 m³, sobald Sie die Fläche für höhere Deckung vergrößern.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-20616/1798027396019_Speicherbedarf-nach-solarem-Deckungsanteil-im-Vergleich.jpeg" alt="Speicherbedarf nach solarem Deckungsanteil im Vergleich"></p>
+<p>Ein zu großes Feld produziert an heißen Tagen Wärme, die niemand abnimmt. In Modellrechnungen für ländliche Netze in Schleswig-Holstein musste solare Wärme <a href="https://www.eksh.org/fileadmin/redakteure/downloads/foerderung/Abschlussberichte_HWT/SolWW-SH_ZNES_Forschungsergebnisse_2020531.pdf" rel="nofollow noopener noreferrer" target="_blank">bei hohen Deckungsgraden am häufigsten notgekühlt werden</a>. Jede weggekühlte Megawattstunde haben Sie bezahlt und nicht genutzt. Unsere Empfehlung für den Einstieg lautet daher: auf die Sommerlast auslegen, Platz für eine Erweiterung vorsehen und den Saisonspeicher nur dann rechnen, wenn auch andere Wärmequellen ihn nutzen. Wie sich das Speichervolumen herleiten lässt, steht im Beitrag zur <a href="https://planegy.de/blog/warmespeicher-dimensionierung" target="_blank" rel="noopener">Dimensionierung von Wärmespeichern</a>.</p>
+<p>Beim Kollektor gilt eine einfache Reihenfolge. Flach- und Vakuumröhrenkollektoren eignen sich für Netze bis rund 110 °C, darüber kommen Parabolrinnen infrage, die das Sonnenlicht bündeln. Bei niedriger Netztemperatur sollte der günstigere Preis je gelieferter Kilowattstunde entscheiden, nicht der höhere Wirkungsgrad im Datenblatt.</p>
+<p>Die Fläche ist häufig der Engpass. In Leipzig stehen die 65.000 m² Kollektoren auf rund 14 Hektar, das sind gut 2 m² Boden je Quadratmeter Kollektor. Für 10.000 m² sollten Sie also mit etwa zwei Hektar planen, möglichst nah an der Heizzentrale oder an einer Netzleitung mit ausreichendem Durchmesser. Eine billige Wiese in drei Kilometern Entfernung wird durch die Anbindeleitung schnell zur teuren.</p>
+<h2 id="forderung-und-vorgaben-was-ende-2026-gilt" tabindex="-1">Förderung und Vorgaben: was Ende 2026 gilt</h2>
+<p>Welches Programm passt, hängt davon ab, wohin die Wärme fließt. Für Wärmenetze ist die Bundesförderung für effiziente Wärmenetze (BEW) zuständig, für Produktionsprozesse die Bundesförderung für Energie- und Ressourceneffizienz in der Wirtschaft (EEW).</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>BEW: Wärmenetz</th>
+<th>EEW Modul 2: Prozesswärme</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Zuschuss</td>
+<td>40 %</td>
+<td>60 % für kleine, 50 % für mittlere, 40 % für große Unternehmen</td>
+</tr>
+<tr>
+<td>Höchstbetrag</td>
+<td>100 Mio. € pro Antrag</td>
+<td>20 Mio. € für zusammenhängende Maßnahmen</td>
+</tr>
+<tr>
+<td>Wichtigste Bedingung</td>
+<td>mehr als 16 Gebäude oder mehr als 100 Wohneinheiten</td>
+<td>mehr als 50 % der Wärme für Prozesse</td>
+</tr>
+<tr>
+<td>Betriebsförderung</td>
+<td>1 ct/kWh für bis zu zehn Jahre</td>
+<td>keine in diesem Modul genannt</td>
+</tr>
+</tbody>
+</table>
+<p>Die Konditionen finden Sie beim BAFA für <a href="https://www.bafa.de/DE/Energie/Energieeffizienz/Waermenetze/Effiziente_Waermenetze/effiziente_waermenetze.html" rel="nofollow noopener noreferrer" target="_blank">Wärmenetze</a> und für <a href="https://www.bafa.de/DE/Energie/Energieeffizienz/Energieeffizienz_und_Prozesswaerme/Modul2_Prozesswaerme/modul2_prozesswaerme_node.html" rel="nofollow noopener noreferrer" target="_blank">erneuerbare Prozesswärme</a>.</p>
+<h3 id="warmenetze-zuschuss-nur-bis-zur-wirtschaftlichkeitslucke" tabindex="-1">Wärmenetze: Zuschuss nur bis zur Wirtschaftlichkeitslücke</h3>
+<p>Die 40 % sind eine Obergrenze. Der Antragsteller muss nachweisen, dass sich das Vorhaben ohne Zuschuss gegenüber einer plausiblen Alternative nicht trägt, und bekommt höchstens diese Lücke bezahlt. Der Vergleich mit dem Referenzsystem ist damit zugleich Investitionsentscheidung und Förderunterlage. Widersprechen sich beide, gibt es Rückfragen.</p>
+<p>Für einzelne Maßnahmen in bestehenden Netzen brauchen Sie einen Transformationsplan, also einen Fahrplan zum treibhausgasneutralen Netz. Mit dem seit 1. April 2026 geltenden Merkblatt <a href="https://www.bafa.de/SharedDocs/Downloads/DE/Energie/bew_merkblatt_3_1.pdf?__blob=publicationFile&amp;v=7" rel="nofollow noopener noreferrer" target="_blank">endete die Förderung für das Erstellen dieser Pläne</a>. Planen Sie diese Kosten im eigenen Budget ein.</p>
+<p>Die Betriebsförderung von 1 ct/kWh ist auf die tatsächlichen Kosten für Strom und Wartung gedeckelt. Im Beispiel wären rechnerisch 45.000 € im Jahr möglich, ausgezahlt würden 39.250 €. Der Antrag muss vor der Inbetriebnahme gestellt sein, sonst verkürzt sich der Förderzeitraum.</p>
+<h3 id="prozesswarme-nachweise-fruh-einplanen" tabindex="-1">Prozesswärme: Nachweise früh einplanen</h3>
+<p>Warmwasser für Duschen und die Einspeisung in ein öffentliches Wärmenetz zählen in der Regel nicht als Prozess. Verlangt werden außerdem <a href="https://www.kfw.de/PDF/Download-Center/F%C3%B6rderprogramme-(Inlandsf%C3%B6rderung)/PDF-Dokumente/6000004390_M_295_Anlage_TMA_Modul2.pdf" rel="nofollow noopener noreferrer" target="_blank">zertifizierte Kollektoren, eine Jahressimulation des Ertrags und eine Planung nach VDI 3988</a>, der technischen Richtlinie für solare Prozesswärme. Ab 140 m² Kollektorfläche muss zusätzlich gemessen werden, wie viel Wärme in jeden Abnehmer fließt. Nachträglich eingebaute Zähler sind teurer als mitgeplante.</p>
+<h3 id="das-warmeplanungsgesetz-macht-erneuerbare-warme-zur-pflicht" tabindex="-1">Das Wärmeplanungsgesetz macht erneuerbare Wärme zur Pflicht</h3>
+<p>Jedes Wärmenetz muss ab 2030 mindestens 30 % und ab 2040 mindestens 80 % seiner Wärme aus erneuerbaren Energien oder unvermeidbarer Abwärme beziehen. Das Gesetz lässt auf Antrag Fristverlängerungen zu und nimmt Netze, die fast nur Prozesswärme liefern, von der Vorgabe für 2030 aus. Für neue Netze gelten seit März 2025 mindestens 65 %.</p>
+<p>Eine Solaranlage mit 15 % Deckung bringt ein fossil versorgtes Netz also zur Hälfte an das Ziel für 2030. Für die Rechnung heißt das: Ein unverändert weiterlaufender Gaskessel ist für viele Netze gar keine zulässige Referenz mehr. Vergleichen Sie Solarthermie mit anderen Wegen, dieselbe Quote zu erfüllen. Kommunen sollten geeignete Flächen schon in der <a href="https://planegy.de/kommunen" target="_blank" rel="noopener">kommunalen Wärmeplanung</a> sichern, bevor sie anders verplant sind.</p>
+<h2 id="in-funf-schritten-zur-belastbaren-entscheidung" tabindex="-1">In fünf Schritten zur belastbaren Entscheidung</h2>
+<ol>
+<li>Erfassen Sie den Wärmebedarf stündlich über ein ganzes Jahr, dazu Vor- und Rücklauftemperaturen. Monatswerte verdecken Wochenenden und Betriebsferien, und das Feld wird zu groß.</li>
+<li>Prüfen Sie Fläche, Anbindung und Baurecht gleichzeitig. Wir begleiten Genehmigungsverfahren für Energieanlagen. Was dabei auf Sie zukommt, steht in unserem Überblick zum <a href="https://planegy.de/blog/genehmigungsprozess-energieanlagen" target="_blank" rel="noopener">Genehmigungsprozess für Energieanlagen</a>.</li>
+<li>Rechnen Sie mindestens drei Varianten im selben Modell, zum Beispiel Solarthermie mit Restlastkessel, Großwärmepumpe und eine Kombination aus beiden. Wir bewerten dabei alle Optionen neutral, weil wir keine eigenen Produkte verkaufen.</li>
+<li>Legen Sie das Förderprogramm fest, bevor Sie Aufträge vergeben. Wir identifizieren passende Mittel aus BEW, KfW, BAFA und EU-Programmen und begleiten die Akquise.</li>
+<li>Bereiten Sie die Zahlen für die Entscheider auf. Basisfall, schlechter Fall und Annahmen gehören auf eine Seite, ergänzt um eine <a href="https://sharoncreek.com/blog/energy-project-feasibility" target="_blank" rel="noopener">Machbarkeitsprüfung für Banken und Gremien</a>, die Erlöse, Risiken und Verträge zusammenführt.</li>
+</ol>
+<p>Scheitert das Projekt schon im schlechten Fall des ersten Modells, haben Sie wenig Geld verloren. Teuer wird es, wenn die niedrige Sommerlast erst nach der Ausschreibung auffällt.</p>
+<h2 id="unsere-sicht-erst-das-system-dann-der-kollektor" tabindex="-1">Unsere Sicht: erst das System, dann der Kollektor</h2>
+<blockquote>
+<p>Wir halten die Frage „Lohnt sich Solarthermie?“ für zu eng gestellt. Entscheidend ist, welche Kombination von Erzeugern Ihren Wärmebedarf über das ganze Jahr sicher, genehmigungsfähig und bezahlbar deckt. Solarthermie kann darin einen starken Platz haben, vor allem im Sommer.</p>
+<p>Deshalb bewerten wir alle technischen Optionen neutral, vom Nahwärmesystem über das Blockheizkraftwerk bis zu BioLPG als Brückentechnologie. Wir bevorzugen keine eigenen Produkte und keine Herstellerinteressen. Für ein Projekt, das 25 Jahre laufen soll, ist diese Unabhängigkeit bares Geld wert.</p>
+<p>Technik, Wirtschaftlichkeit, Genehmigung und Förderung gehören für uns in eine Hand. Wer sie nacheinander abarbeitet, rechnet am Ende mit vier verschiedenen Annahmen. Wir begleiten Projekte von der Konzeption bis zur Umsetzung und bringen dafür mehr als 20 Jahre Erfahrung im Energiesektor mit.</p>
+<p><em>Alexios Donas</em></p>
+</blockquote>
+<h2 id="ihre-anlage-technologieoffen-prufen-lassen" tabindex="-1">Ihre Anlage technologieoffen prüfen lassen</h2>
+<p>PLANEGY unterstützt Industrie, Gewerbe, Kommunen und Energieversorger bei der Konzeption von Energieanlagen, im Genehmigungsverfahren und bei der Förderung. Mit unserem Förderservice erschließen wir Mittel bis zu 1,2 Millionen Euro.</p>
+<p><img src="https://csuxjmfbwmkxiegfpljm.supabase.co/storage/v1/object/public/blog-images/organization-20616/1783501985791_planegy.jpg" alt="PLANEGY"></p>
+<p>Einen Überblick geben unsere <a href="https://planegy.de/leistungen" target="_blank" rel="noopener">Leistungen für Energieanlagen und Wärmeplanung</a>. Für Produktionsbetriebe haben wir die Themen auf der Seite <a href="https://planegy.de/industrie" target="_blank" rel="noopener">Energieberatung für die Industrie</a> gebündelt.</p>
+<h2 id="haufige-fragen" tabindex="-1">Häufige Fragen</h2>
+<h3 id="rechnet-sich-eine-grossanlage-auch-in-norddeutschland" tabindex="-1">Rechnet sich eine Großanlage auch in Norddeutschland?</h3>
+<p>Ja, wenn Lastgang und Temperatur passen. Für Bremen errechnet die Fraunhofer-Studie bei hohen solaren Anteilen 30 bis 40 % niedrigere Wärmekosten des Gesamtsystems. Die Investitionsförderung wirkt in Regionen mit weniger direkter Sonne sogar am stärksten.</p>
+<h3 id="wie-lange-halt-eine-solarthermische-grossanlage" tabindex="-1">Wie lange hält eine solarthermische Großanlage?</h3>
+<p>In Wirtschaftlichkeitsrechnungen sind 20 bis 25 Jahre üblich. Für Prozesswärme wird häufig mit <a href="https://www.solarwirtschaft.de/datawall/uploads/2025/02/250130_Webinar_ProSolNetz_BSW-Solar_Hinsch.pdf" rel="nofollow noopener noreferrer" target="_blank">20 Jahren und 0,5 % Betriebskosten pro Jahr bei Vakuumröhren</a> gerechnet. Setzen Sie im Variantenvergleich für jede Technik ihre eigene Lebensdauer an und berücksichtigen Sie Ersatzinvestitionen.</p>
+<h3 id="ist-solarthermie-gunstiger-als-eine-grosswarmepumpe" tabindex="-1">Ist Solarthermie günstiger als eine Großwärmepumpe?</h3>
+<p>Im Sommer oft ja, weil sie nur 1 bis 1,5 % der Wärmemenge als Strom braucht. Die Wärmepumpe liefert dafür auch im Winter und benötigt weniger Fläche. In Netzen mit ausreichend Sommerlast und verfügbarer Fläche sollten Sie die Kombination beider Techniken als eigene Variante rechnen.</p>
+<h3 id="kann-ein-wohnquartier-die-forderung-fur-warmenetze-nutzen" tabindex="-1">Kann ein Wohnquartier die Förderung für Wärmenetze nutzen?</h3>
+<p>Ja, wenn das Netz mehr als 16 Gebäude oder mehr als 100 Wohneinheiten versorgt. Ein neues Netz muss für die Förderung zu mindestens 75 % aus erneuerbaren Energien und Abwärme gespeist werden. Worauf es bei kleineren Netzen ankommt, zeigt unser Beitrag zur <a href="https://planegy.de/blog/nahwaermenetze-planung-wirtschaftlichkeit" target="_blank" rel="noopener">Wirtschaftlichkeit von Nahwärmenetzen</a>.</p>
+<h2 id="quellen" tabindex="-1">Quellen</h2>
+<ul>
+<li><a href="https://www.solarwirtschaft.de/datawall/uploads/2025/09/BSW_Waermeplanung_mit_Solarthermie.pdf" rel="nofollow noopener noreferrer" target="_blank">BSW-Solar: Solarthermie für Wärmenetze (2025)</a></li>
+<li><a href="https://www.solarwirtschaft.de/datawall/uploads/2025/02/250130_Webinar_ProSolNetz_BSW-Solar_Hinsch.pdf" rel="nofollow noopener noreferrer" target="_blank">BSW-Solar: Kosteneffizienz durch die Sonne (2025)</a></li>
+<li><a href="https://www.solare-waermenetze.de/wp-content/uploads/2023/08/SolnetPlus_FAQSolareFernwaerme_AGFW.pdf" rel="nofollow noopener noreferrer" target="_blank">AGFW: Fragen und Antworten zur solaren Fernwärme (2023)</a></li>
+<li><a href="https://www.ise.fraunhofer.de/content/dam/ise/de/downloads/pdf/2025_Solare_Prozesswaerme_fuer_die_deutsche_Industrie_Fraunhofer_ISE_BSW.pdf" rel="nofollow noopener noreferrer" target="_blank">Fraunhofer ISE: Solare Prozesswärme für die deutsche Industrie (2025)</a></li>
+<li><a href="https://www.ritter-xl-solar.de/wp-content/uploads/Blaetterkatalog_Ritter_XL_Solar_V1-15_Gesamt-1.pdf" rel="nofollow noopener noreferrer" target="_blank">Ritter XL Solar: Anlagenkatalog (2025)</a></li>
+<li><a href="https://www.solarserver.de/2026/06/18/solarthermie-leipzig-west-groesste-anlage-deutschlands/" rel="nofollow noopener noreferrer" target="_blank">Solarserver: Solarthermie Leipzig West (2026)</a></li>
+<li><a href="https://www.leipzig.de/newsarchiv/news/deutschlands-groesste-solarthermie-anlage-geht-in-leipzig-in-den-betrieb" rel="nofollow noopener noreferrer" target="_blank">Stadt Leipzig: Solarthermie-Anlage geht in Betrieb (2026)</a></li>
+<li><a href="https://www.eksh.org/fileadmin/redakteure/downloads/foerderung/Abschlussberichte_HWT/SolWW-SH_ZNES_Forschungsergebnisse_2020531.pdf" rel="nofollow noopener noreferrer" target="_blank">EKSH: Abschlussbericht SolWW-SH (2022)</a></li>
+<li><a href="https://www.bafa.de/DE/Energie/Energieeffizienz/Waermenetze/Effiziente_Waermenetze/effiziente_waermenetze.html" rel="nofollow noopener noreferrer" target="_blank">BAFA: Bundesförderung für effiziente Wärmenetze</a></li>
+<li><a href="https://www.bafa.de/SharedDocs/Downloads/DE/Energie/bew_merkblatt_3_1.pdf?__blob=publicationFile&amp;v=7" rel="nofollow noopener noreferrer" target="_blank">BAFA: BEW-Merkblatt 3.1 (2026)</a></li>
+<li><a href="https://www.bafa.de/DE/Energie/Energieeffizienz/Energieeffizienz_und_Prozesswaerme/Modul2_Prozesswaerme/modul2_prozesswaerme_node.html" rel="nofollow noopener noreferrer" target="_blank">BAFA: EEW Modul 2, Prozesswärme aus erneuerbaren Energien</a></li>
+<li><a href="https://www.kfw.de/PDF/Download-Center/F%C3%B6rderprogramme-(Inlandsf%C3%B6rderung)/PDF-Dokumente/6000004390_M_295_Anlage_TMA_Modul2.pdf" rel="nofollow noopener noreferrer" target="_blank">KfW: Technische Mindestanforderungen zu Modul 2</a></li>
+</ul>
+<h2 id="empfehlungen" tabindex="-1">Empfehlungen</h2>
+<ul>
+<li><a href="https://planegy.de/blog/power-to-heat-wirtschaftlichkeit" target="_blank" rel="noopener">Power-to-Heat-Wirtschaftlichkeit: Wann sich die Anlage rechnet</a></li>
+<li><a href="https://planegy.de/blog/nahwaermenetze-planung-wirtschaftlichkeit" target="_blank" rel="noopener">Nahwärmenetze: Planung und Wirtschaftlichkeit</a></li>
+<li><a href="https://planegy.de/waermetechnik-rechner" target="_blank" rel="noopener">Wärmetechnik Rechner – Heizsysteme vergleichen</a></li>
+<li><a href="https://planegy.de/blog/investitionsmehrkosten-berechnung-erneuerbare" target="_blank" rel="noopener">Investitionsmehrkosten berechnen: So geht es bei erneuerbaren Anlagen</a></li>
+</ul>
+    </div>
+    <div class="cta-banner">
+      <h3>Sie haben ein Energieprojekt?</h3>
+      <p>Beschreiben Sie uns kurz Ihre Ausgangssituation. Wir prüfen gemeinsam, ob und wie PLANEGY unterstützen kann.</p>
+      <a href="/kontakt">Projekt besprechen →</a>
+    </div>
+  </article>
+  <aside class="sidebar">
+    <div class="sidebar-card author-card">
+      <div class="author-avatar"><img src="alexios-donas.jpg" alt="Alexios Donas" style="width:100%;height:100%;border-radius:50%;object-fit:cover"></div>
+      <div class="author-name">Alexios Donas</div>
+      <div class="author-role">Energieberater & Gründer PLANEGY<br/>Zertifizierter Kommunaler Wärmemanager & European Energy Manager (EUREM)</div>
+      <a href="/kontakt" class="author-cta">Projekt besprechen</a>
+    </div>
+    <div class="sidebar-card">
+      <h3>📌 Leistungen</h3>
+      <a href="/leistungen" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Alle Leistungen</a>
+      <a href="/kommunen" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Für Kommunen</a>
+      <a href="/stadtwerke" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Für Stadtwerke</a>
+      <a href="/industrie" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Für Industrie &amp; Gewerbe</a>
+    </div>
+    <div class="sidebar-card">
+      <h3>📚 Mehr entdecken</h3>
+      <p style="font-size:.82rem;color:var(--slate);line-height:1.6">Weitere Fachartikel zu Energie, Wärmeplanung und Nachhaltigkeit im PLANEGY Blog.</p>
+      <a href="/blog" style="display:block;margin-top:.8rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Alle Artikel</a>
+    </div>
+  </aside>
+</div>
+
+<footer>
+  <p>
+    <a href="/">Startseite</a>
+    <a href="/leistungen">Leistungen</a>
+    <a href="/projekte">Projekte</a>
+    <a href="/blog">Blog</a>
+    <a href="/impressum">Impressum</a>
+    <a href="/datenschutz">Datenschutz</a>
+    <a href="#cookie-einstellungen" data-consent-settings>Cookie-Einstellungen</a>
+  </p>
+  <p style="margin-top:.8rem">© 2026 PLANEGY – Alexios Donas · Waiblingen</p>
+</footer>
+
+</body>
+</html>
