@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ESG-Reporting automatisieren: So kommen Energiedaten in den Bericht – PLANEGY</title>
+  <meta name="description" content="ESG-Reporting automatisieren ab der Datenquelle: welche Daten sich eignen, wie Zähler und ERP angebunden werden und was ab Geschäftsjahr 2027 gilt." />
+  <meta name="author" content="Alexios Donas, PLANEGY" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="ESG-Reporting automatisieren: So kommen Energiedaten in den Bericht" />
+  <meta property="og:description" content="ESG-Reporting automatisieren ab der Datenquelle: welche Daten sich eignen, wie Zähler und ERP angebunden werden und was ab Geschäftsjahr 2027 gilt." />
+  <meta property="og:image" content="https://planegy.de/assets/og-planegy.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="PLANEGY, Ingenieurbüro für Energieplanung" />
+  <meta property="og:url" content="https://planegy.de/blog/esg-reporting-automatisierung" />
+  <meta property="og:site_name" content="PLANEGY" />
+  <meta property="og:locale" content="de_DE" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://planegy.de/assets/og-planegy.png" />
+  <link rel="canonical" href="https://planegy.de/blog/esg-reporting-automatisierung" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "mainEntityOfPage": { "@type": "WebPage", "@id": "https://planegy.de/blog/esg-reporting-automatisierung" },
+    "headline": "ESG-Reporting automatisieren: So kommen Energiedaten in den Bericht",
+    "author": { "@type": "Person", "name": "Alexios Donas" },
+    "publisher": { "@type": "Organization", "name": "PLANEGY", "url": "https://planegy.de" },
+    "datePublished": "2026-12-31",
+    "dateModified": "2026-12-31",
+    "description": "ESG-Reporting automatisieren ab der Datenquelle: welche Daten sich eignen, wie Zähler und ERP angebunden werden und was ab Geschäftsjahr 2027 gilt."
+  }
+  </script>
+  <script src="/assets/consent.js" defer></script>
+  <link rel="stylesheet" href="/assets/fonts.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%231a7fd4'/><text y='.9em' font-size='75' x='12'>⚡</text></svg>" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --blue:#1a7fd4; --blue-l:#3b9ae1; --blue-d:#1565b0; --navy:#0d2b5e; --slate:#64748b; --border:#e2e8f0; --off:#f8fafc; }
+    html { scroll-behavior: smooth; }
+    body { font-family:'Inter',sans-serif; color:var(--navy); background:#fff; -webkit-font-smoothing:antialiased; }
+    nav { background:var(--navy); padding:0 5%; display:flex; align-items:center; justify-content:space-between; height:70px; position:sticky; top:0; z-index:100; }
+    .nav-logo { font-family:'DM Sans',sans-serif; font-size:1.4rem; font-weight:800; color:#fff; text-decoration:none; letter-spacing:-.5px; }
+    .nav-logo span { color:var(--blue-l); }
+    .nav-back { font-size:.85rem; color:rgba(255,255,255,.6); text-decoration:none; display:flex; align-items:center; gap:.4rem; transition:color .2s; }
+    .nav-back:hover { color:#fff; }
+    .article-hero { background:linear-gradient(135deg,#3b0764,#7c3aed); padding:70px 5% 60px; position:relative; overflow:hidden; }
+    .article-hero::before { content:"📊"; position:absolute; right:8%; top:50%; transform:translateY(-50%); font-size:14rem; opacity:.07; line-height:1; pointer-events:none; }
+    .hero-inner { max-width:860px; margin:0 auto; position:relative; z-index:1; }
+    .breadcrumb { display:flex; align-items:center; gap:.5rem; margin-bottom:1.5rem; font-size:.8rem; }
+    .breadcrumb a { color:rgba(255,255,255,.5); text-decoration:none; }
+    .breadcrumb a:hover { color:rgba(255,255,255,.9); }
+    .breadcrumb span { color:rgba(255,255,255,.3); }
+    .article-cat { display:inline-block; background:#7c3aed; color:#fff; font-size:.72rem; font-weight:700; padding:.3rem .8rem; border-radius:4px; text-transform:uppercase; letter-spacing:.06em; margin-bottom:1rem; }
+    .article-hero h1 { font-family:'DM Sans',sans-serif; font-size:clamp(1.6rem,3.5vw,2.4rem); font-weight:800; color:#fff; line-height:1.15; letter-spacing:-.02em; margin-bottom:1rem; }
+    .article-meta { display:flex; align-items:center; gap:1.5rem; flex-wrap:wrap; }
+    .article-meta span { font-size:.82rem; color:rgba(255,255,255,.55); }
+    .article-meta strong { color:rgba(255,255,255,.8); }
+    .article-layout { max-width:1100px; margin:0 auto; padding:60px 5% 80px; display:grid; grid-template-columns:1fr 280px; gap:4rem; align-items:start; }
+    .article-body { min-width:0; }
+    .prose h2 { font-family:'DM Sans',sans-serif; font-size:1.4rem; font-weight:800; color:var(--navy); margin:2.5rem 0 .8rem; padding-bottom:.5rem; border-bottom:2px solid var(--blue); display:inline-block; }
+    .prose h3 { font-size:1.05rem; font-weight:700; color:var(--navy); margin:1.5rem 0 .5rem; }
+    .prose p { font-size:.97rem; color:#374151; line-height:1.85; margin-bottom:1rem; }
+    .prose ul,.prose ol { padding-left:1.5rem; margin-bottom:1rem; }
+    .prose li { font-size:.95rem; color:#374151; line-height:1.75; margin-bottom:.4rem; }
+    .prose strong { color:var(--navy); font-weight:700; }
+    .prose a { color:var(--blue); text-decoration:none; }
+    .prose a:hover { text-decoration:underline; }
+    .prose table { width:100%; border-collapse:collapse; margin:1.5rem 0; font-size:.88rem; }
+    .prose th { background:var(--navy); color:#fff; padding:.75rem 1rem; text-align:left; font-weight:600; }
+    .prose td { padding:.65rem 1rem; border-bottom:1px solid var(--border); color:#374151; }
+    .prose tr:nth-child(even) td { background:var(--off); }
+    .sidebar { position:sticky; top:90px; }
+    .sidebar-card { background:var(--off); border:1px solid var(--border); border-radius:14px; padding:1.5rem; margin-bottom:1.2rem; }
+    .sidebar-card h3 { font-family:'DM Sans',sans-serif; font-size:.95rem; font-weight:800; color:var(--navy); margin-bottom:1rem; }
+    .author-card { text-align:center; }
+    .author-avatar { width:70px; height:70px; border-radius:50%; background:linear-gradient(135deg,var(--navy),var(--blue)); display:flex; align-items:center; justify-content:center; font-size:2rem; margin:0 auto 1rem; }
+    .author-name { font-weight:700; font-size:.92rem; color:var(--navy); }
+    .author-role { font-size:.78rem; color:var(--slate); margin-top:.2rem; }
+    .author-cta { display:block; margin-top:1rem; background:var(--blue); color:#fff; text-decoration:none; padding:.6rem; border-radius:8px; font-size:.82rem; font-weight:700; text-align:center; transition:background .2s; }
+    .author-cta:hover { background:var(--blue-d); }
+    .cta-banner { background:linear-gradient(135deg,var(--navy),#1a4a8a); border-radius:16px; padding:2.5rem; margin-top:3rem; text-align:center; }
+    .cta-banner h3 { font-family:'DM Sans',sans-serif; font-size:1.2rem; font-weight:800; color:#fff; margin-bottom:.5rem; }
+    .cta-banner p { color:rgba(255,255,255,.6); font-size:.88rem; margin-bottom:1.2rem; }
+    .cta-banner a { background:var(--blue); color:#fff; text-decoration:none; padding:.75rem 1.5rem; border-radius:10px; font-weight:700; font-size:.9rem; display:inline-block; transition:background .2s; }
+    .cta-banner a:hover { background:var(--blue-d); }
+    footer { background:var(--navy); padding:30px 5%; text-align:center; }
+    footer p { font-size:.82rem; color:rgba(255,255,255,.4); }
+    footer a { color:rgba(255,255,255,.5); text-decoration:none; margin:0 .7rem; }
+    footer a:hover { color:var(--blue-l); }
+    @media(max-width:900px) { .article-layout { grid-template-columns:1fr; } .sidebar { position:static; } }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="/" class="nav-logo">PLAN<span>EGY</span></a>
+  <a href="/blog" class="nav-back">← Zurück zum Blog</a>
+</nav>
+
+<div class="article-hero">
+  <div class="hero-inner">
+    <div class="breadcrumb">
+      <a href="/">Startseite</a>
+      <span>/</span>
+      <a href="/blog">Blog</a>
+      <span>/</span>
+      <span style="color:rgba(255,255,255,.7)">ESG-Reporting automatisieren: So kommen Energiedaten in den Bericht</span>
+    </div>
+    <div class="article-cat">ESG / CSRD</div>
+    <h1>ESG-Reporting automatisieren: So kommen Energiedaten in den Bericht</h1>
+    <div class="article-meta">
+      <span>📅 <strong>Dezember 2026</strong></span>
+      <span>⏱ <strong>12 Min. Lesezeit</strong></span>
+      <span>👤 <strong>Alexios Donas</strong>, PLANEGY</span>
+    </div>
+  </div>
+</div>
+
+<div class="article-layout">
+  <article class="article-body">
+    <div class="prose">
+      
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-20616/1798516878558_Energieverantwortliche-pruft-Strom-Unterzahler-im-Betrieb.jpeg" alt="Die Energieverantwortliche prüft die Strom-Unterzähler im Betrieb."></p>
+<p>ESG-Reporting lässt sich automatisieren, wenn Zählerwerte, Rechnungen und Personalzahlen ohne Abtippen aus dem Quellsystem in den Bericht laufen und jede Zahl bis zum Ursprung zurückverfolgbar bleibt. Am meisten bringt das bei Energie und CO₂: Diese Daten liegen oft schon digital vor, sie verlangen Rechenarbeit, und sie zeigen nebenbei, wo Sie zu viel bezahlen. Deshalb gehört an den Anfang jemand, der Ihre Anlagen und Messstellen versteht. Wir bei PLANEGY verbinden Energieberatung mit automatisiertem ESG- und CSRD-Reporting, einschließlich KPI-Dashboards und ERP-Integration.</p>
+<div data-blg-cta="after_tldr" data-blg-cta-layout="split" style="margin:28px 0;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;box-sizing:border-box;"><div style="border-radius:26px;padding:min(22px,3.2vw);background:radial-gradient(circle at 100% 0%,#d6e8f7 0 150px,rgba(255,255,255,0) 151px),radial-gradient(circle at 0% 100%,#d6e8f7 0 130px,rgba(255,255,255,0) 131px),linear-gradient(180deg,#e4f0fa 0%,#f1f7fc 100%);"><div style="background:#ffffff;border-radius:18px;box-shadow:0 12px 34px rgba(0,0,0,0.13);overflow:hidden;"><div style="display:flex;flex-wrap:wrap;"><div style="flex:1 0 36%;min-width:220px;box-sizing:border-box;padding:30px 76px 30px 26px;color:#ffffff;background:linear-gradient(104deg,#0c3c65 0%,#07233a 82%,rgba(0,0,0,0) 82.15%);"><div style="margin:0 0 14px;"><span style="display:inline-block;max-width:100%;box-sizing:border-box;border-radius:999px;padding:6px 13px;font-size:12px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;line-height:1.3;background:#ffffff;color:#0f4b7e;">PLANEGY</span></div><div style="font-size:12px;opacity:0.75;">planegy.de</div></div><div style="flex:999 1 300px;min-width:0;padding:30px 28px;"><div style="font-size:23px;font-weight:800;line-height:1.2;letter-spacing:-0.01em;color:#1f2937;margin:0;">Energiedaten verlässlich fürs ESG-Reporting nutzen</div><div style="font-size:15px;line-height:1.55;color:#64748b;margin:0 0 22px;">PLANEGY verbindet Energieberatung mit automatisiertem ESG- und CSRD-Reporting, einschließlich KPI-Dashboards und ERP-Integration.</div><a href="https://planegy.de/leistungen" style="display:inline-flex;align-items:center;gap:9px;border-radius:10px;font-weight:700;font-size:15px;text-decoration:none;padding:13px 22px 13px 26px;background:#1A7FD4;color:#ffffff;">ESG &amp; Nachhaltigkeit<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="display:block;flex:0 0 auto;"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></div></div></div></div></div>
+<h2 id="kurz-gesagt" tabindex="-1">Kurz gesagt</h2>
+<ul>
+<li>Beginnen Sie mit Strom, Wärme und Brennstoffen. Dort sind Messwerte vorhanden, und aus ihnen entstehen die CO₂-Zahlen, nach denen Kunden und Banken fragen.</li>
+<li>Die CSRD-Pflicht trifft ab Geschäftsjahr 2027 grundsätzlich nur noch Unternehmen mit mehr als 1.000 Beschäftigten und mehr als 450 Mio. € Umsatz. Kleinere Betriebe liefern vor allem Daten an ihre Kunden.</li>
+<li>Die meisten Fehler entstehen an der Quelle: falsche Einheit, unklarer Emissionsfaktor, nicht dokumentierter Ersatzwert.</li>
+<li>Ein Pilot an einem Standort zeigt, ob Messung, Rechenweg und Freigabe funktionieren, bevor weitere Kennzahlen folgen.</li>
+<li>Dieselben Daten helfen beim Energieaudit, bei der Anlagenplanung und bei Förderanträgen.</li>
+</ul>
+<h2 id="inhaltsverzeichnis" tabindex="-1">Inhaltsverzeichnis</h2>
+<ul>
+<li><a href="#wer-ab-2027-welche-daten-liefern-muss">Wer ab 2027 welche Daten liefern muss</a></li>
+<li><a href="#welche-esg-daten-sich-automatisch-erfassen-lassen">Welche ESG-Daten sich automatisch erfassen lassen</a></li>
+<li><a href="#vom-zahlerwert-zur-co-zahl-ein-rechenbeispiel">Vom Zählerwert zur CO₂-Zahl: ein Rechenbeispiel</a></li>
+<li><a href="#esg-reporting-in-funf-schritten-automatisieren">ESG-Reporting in fünf Schritten automatisieren</a></li>
+<li><a href="#so-bleiben-automatisierte-zahlen-prufbar">So bleiben automatisierte Zahlen prüfbar</a></li>
+<li><a href="#was-die-daten-uber-den-bericht-hinaus-bringen">Was die Daten über den Bericht hinaus bringen</a></li>
+<li><a href="#unsere-sicht-der-bericht-beginnt-am-zahler">Unsere Sicht: Der Bericht beginnt am Zähler</a></li>
+<li><a href="#esg-reporting-mit-planegy-aufsetzen">ESG-Reporting mit PLANEGY aufsetzen</a></li>
+<li><a href="#haufige-fragen">Häufige Fragen</a></li>
+<li><a href="#quellen">Quellen</a></li>
+</ul>
+<h2 id="wer-ab-2027-welche-daten-liefern-muss" tabindex="-1">Wer ab 2027 welche Daten liefern muss</h2>
+<p>Die CSRD ist die EU-Richtlinie zur Nachhaltigkeitsberichterstattung, die ESRS sind die Standards, nach denen berichtet wird. Die EU hat den Kreis der Pflichtigen 2026 stark verkleinert. Berichten müssen grundsätzlich Unternehmen mit <a href="https://www.umweltbundesamt.de/umweltberichterstattung-csr-richtlinie" rel="nofollow noopener noreferrer" target="_blank">mehr als 1.000 Beschäftigten und mehr als 450 Mio. € Nettoumsatz</a>, und zwar für Geschäftsjahre ab 2027. Ab demselben Zeitpunkt gelten grundsätzlich auch die überarbeiteten ESRS. Das deutsche Umsetzungsgesetz wurde 2026 noch in den Ausschüssen des Bundestags beraten. Wer nahe an den Schwellen liegt, prüft den Stand vor dem Projektstart.</p>
+<p>Viele mittelständische Betriebe sind damit aus der direkten Pflicht heraus und bekommen trotzdem Post vom Großkunden. Für diesen Fall gibt es seit September 2026 den freiwilligen EU-Standard, kurz VS (Voluntary Standard). Er begrenzt, was berichtspflichtige Kunden für ihren eigenen Bericht von Zulieferern mit bis zu 1.000 Beschäftigten verlangen dürfen. Betriebe mit mehr als zehn Beschäftigten kommen auf <a href="https://www.ihk.de/lippe-detmold/hauptnavigation/beraten-und-informieren/umweltschutz/aktuelles1/konsultation-entwurf-vs-7048974" rel="nofollow noopener noreferrer" target="_blank">insgesamt 23 Angaben</a>, und geprüft werden müssen diese nicht. Die Obergrenze gilt für Geschäftsjahre ab dem 1. Januar 2027.</p>
+<p>Zu diesen Angaben gehören der <a href="https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A32026R1560" rel="nofollow noopener noreferrer" target="_blank">Gesamtenergieverbrauch in Megawattstunden und die geschätzten Treibhausgasemissionen</a>. Für einen Zulieferer heißt das: Wer seine Energiedaten sauber automatisiert, beantwortet den aufwendigsten Teil des Fragebogens einmal und verwendet die Antwort für jeden Kunden wieder. Ohne diese Grundlage sucht im Februar jemand aus der Buchhaltung zwölf Stromrechnungen zusammen, und beim nächsten Kunden beginnt die Suche von vorn.</p>
+<p>Kommunen sind in einer anderen Lage. Die CSRD richtet sich an Unternehmen, und eine Stadtverwaltung berichtet meist aus eigenen Gründen: wegen eines Ratsbeschlusses, wegen ihrer Klimaziele oder weil sie ihre Liegenschaften steuern will. Der technische Weg ist derselbe. Schule, Rathaus, Kläranlage und Schwimmbad haben Zähler, und aus deren Werten entsteht der Bericht. Wie Pflicht und freiwillige Kennzahlen zusammenhängen, lesen Sie im Beitrag <a href="https://planegy.de/blog/csrd-vs-esg" target="_blank" rel="noopener">CSRD und ESG im Vergleich</a>.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-20616/1798516909781_Wer-ab-2027-welche-Daten-liefern-muss.jpeg" alt="Wer ab 2027 welche Daten liefern muss"></p>
+<h2 id="welche-esg-daten-sich-automatisch-erfassen-lassen" tabindex="-1">Welche ESG-Daten sich automatisch erfassen lassen</h2>
+<p>Typische Berichtsdaten sind <a href="https://www.umweltbundesamt.de/system/files/medien/479/publikationen/texte_152-2022_softwareloesungen_fuer_das_umwelt-_und_nachhaltigkeitsmanagement.pdf" rel="nofollow noopener noreferrer" target="_blank">Energie- und Wasserverbrauch, CO₂-Emissionen, Arbeitsunfälle, Fluktuation, Diversität und Lieferkettendaten</a>. Sie liegen in unterschiedlichen Systemen und haben unterschiedliche Tücken. Die Reihenfolge in der Tabelle entspricht der Reihenfolge, in der wir die Anbindung empfehlen.</p>
+<table>
+<thead>
+<tr>
+<th>Daten</th>
+<th>Wo sie liegen</th>
+<th>Weg in den Bericht</th>
+<th>Typischer Fehler</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Strom</td>
+<td>Messstellenbetreiber, eigene Unterzähler</td>
+<td>Lastgang als Datei oder über eine Schnittstelle</td>
+<td>Eigenverbrauch aus PV oder BHKW fehlt</td>
+</tr>
+<tr>
+<td>Erdgas, Flüssiggas, Heizöl</td>
+<td>Zähler, Lieferscheine, ERP</td>
+<td>Mengen aus der Rechnungsbuchung</td>
+<td>Brennwert und Heizwert vertauscht</td>
+</tr>
+<tr>
+<td>Fernwärme, Dampf</td>
+<td>Wärmemengenzähler, Rechnung</td>
+<td>Zählerimport, Faktor vom Versorger</td>
+<td>Pauschaler statt lokaler Faktor</td>
+</tr>
+<tr>
+<td>Kraftstoffe</td>
+<td>Tankkarten, Fuhrparkverwaltung</td>
+<td>Export mit Litern und Kraftstoffart</td>
+<td>Nur Eurobeträge gebucht</td>
+</tr>
+<tr>
+<td>Wasser, Abfall</td>
+<td>Gebührenbescheid, Entsorgungsnachweis</td>
+<td>Import oder ausgelesener Beleg</td>
+<td>Einheiten und Zeiträume passen nicht</td>
+</tr>
+<tr>
+<td>Personal, Unfälle</td>
+<td>Personalsystem</td>
+<td>Zusammengefasste Werte je Monat</td>
+<td>Köpfe und Vollzeitstellen gemischt</td>
+</tr>
+</tbody>
+</table>
+<p>Beim Strom ist die Ausgangslage besonders gut. Ab einem Jahresverbrauch von über 100.000 Kilowattstunden wird der Verbrauch mit viertelstündlich erfassten Werten gemessen. Das sind 35.040 Werte pro Jahr und Messstelle, die bereits existieren und nur abgeholt werden müssen. Bei kleineren Verbrauchern gilt dasselbe, sobald ein intelligentes Messsystem eingebaut ist. Dort können Sie vorhandene Zählerstandsgänge standardmäßig für die letzten 24 Monate einsehen. Sichern Sie diese Reihen fortlaufend, denn ein Basisjahr für Ihre Klimaziele liegt schnell weiter zurück.</p>
+<p>Der Hauptzähler reicht für den Bericht, aber selten für eine Entscheidung. Er sagt Ihnen, dass der Standort 1.200 Megawattstunden verbraucht hat. Ob die Druckluft, der Ofen oder die Lüftung daran schuld ist, erfahren Sie erst über Unterzähler. Dasselbe gilt für die IT: Wer einen größeren Serverraum betreibt, misst den Strom für Server und Kühlung getrennt, denn erst dieses Verhältnis macht <a href="https://indusaiventures.com/insights/sustainable-data-centers" target="_blank" rel="noopener">Kennzahlen für nachhaltige Rechenzentren</a> aussagekräftig.</p>
+<p>Bei Personaldaten genügt für den Bericht die zusammengefasste Zahl. Übertragen Sie deshalb nur Summen oder Quoten in das Berichtssystem, keine Namen und keine Einzelfälle. Das hält das Datenschutzthema klein und beschleunigt die Abstimmung mit dem Betriebsrat.</p>
+<h2 id="vom-zahlerwert-zur-co-zahl-ein-rechenbeispiel" tabindex="-1">Vom Zählerwert zur CO₂-Zahl: ein Rechenbeispiel</h2>
+<p>An der Umrechnung scheitern mehr Berichte als an der Schnittstelle. Nehmen wir einen Metallbetrieb mit 120 Beschäftigten, der im Jahr 1.200.000 Kilowattstunden Strom aus dem Netz bezieht. Er will seine Scope-2-Emissionen angeben, also die Emissionen aus eingekaufter Energie, und zwar standortbezogen: mit dem Durchschnitt des Stromnetzes, unabhängig vom eigenen Liefervertrag.</p>
+<p>Das Umweltbundesamt hat im März 2026 für das Jahr 2025 <a href="https://www.umweltbundesamt.de/system/files/medien/11850/publikationen/2026-03/16_2026_CC.pdf" rel="nofollow noopener noreferrer" target="_blank">352 g CO₂-Äquivalente je Kilowattstunde ohne und 406 g mit Vorketten</a> veröffentlicht. Vorketten sind Emissionen, die etwa bei Förderung und Transport der Brennstoffe entstehen. Derselbe Verbrauch ergibt damit zwei Ergebnisse:</p>
+<table>
+<thead>
+<tr>
+<th>Rechenweg</th>
+<th>Rechnung</th>
+<th>Ergebnis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ohne Vorketten</td>
+<td>1.200.000 kWh × 352 g</td>
+<td>422,4 t CO₂-Äquivalente</td>
+</tr>
+<tr>
+<td>Mit Vorketten</td>
+<td>1.200.000 kWh × 406 g</td>
+<td>487,2 t CO₂-Äquivalente</td>
+</tr>
+</tbody>
+</table>
+<p>Zwischen beiden Zahlen liegen 64,8 Tonnen, ohne dass sich im Betrieb irgendetwas geändert hat. Für Scope 2 gehört der Wert ohne Vorketten in die Rechnung, weil Scope 2 die Erzeugung der eingekauften Energie abbildet. Die Vorketten zählen zu Scope 3, den übrigen indirekten Emissionen. Wechselt ein Mitarbeiter im Folgejahr unbemerkt den Faktor, meldet das Unternehmen eine Einsparung oder einen Anstieg, den es nie gab. Beim Kundengespräch fällt das womöglich niemandem auf, bei einer Prüfung schon.</p>
+<p>Hinzu kommt, dass solche Faktoren jährlich aktualisiert und rückwirkend angepasst werden. Der Wert für 2025 ist eine Schätzung, der für 2024 vorläufig. Ein automatisierter Bericht speichert deshalb zu jeder Berechnung den Faktor, sein Bezugsjahr und die Fundstelle. Wird der Faktor korrigiert, rechnet das System das alte Jahr als neue Version nach und überschreibt nichts.</p>
+<p>Beim Gas steckt die Falle in der Einheit. Gasrechnungen weisen Kilowattstunden in der Regel bezogen auf den Brennwert aus, viele Emissionsfaktoren beziehen sich auf den niedrigeren Heizwert. Wer beides ohne Umrechnung multipliziert, weist zu hohe Emissionen aus, und das in jedem Jahr. Diese Regel legt am besten jemand fest, der auch die Kesselanlage kennt. Den Rechenweg für alle Energieträger finden Sie im Beitrag zum <a href="https://planegy.de/blog/energieverbrauch-csrd-bericht" target="_blank" rel="noopener">Energieverbrauch im CSRD-Bericht</a>.</p>
+<h2 id="esg-reporting-in-funf-schritten-automatisieren" tabindex="-1">ESG-Reporting in fünf Schritten automatisieren</h2>
+<p>Planen Sie für den Aufbau eines vollständigen Nachhaltigkeitsberichts <a href="https://www.ihk.de/blueprint/servlet/resource/blob/6182926/d9584b1b521a77216f09eaf31f1b122c/handlungshilfe-10-schritte-zur-csrd-data.pdf" rel="nofollow noopener noreferrer" target="_blank">rund zwölf Monate</a> ein, je nach Unternehmensgröße. Ein Energiepilot ist kleiner und liefert früher brauchbare Zahlen.</p>
+<h3 id="festlegen-wer-welche-zahl-braucht" tabindex="-1">1. Festlegen, wer welche Zahl braucht</h3>
+<p>Sammeln Sie die Anfragen, die tatsächlich vorliegen: Kundenfragebögen, Vorgaben der Bank, Beschlüsse des Gemeinderats. Schreiben Sie dahinter, welche Kennzahl jeweils gemeint ist und in welcher Einheit. Bei CSRD-pflichtigen Unternehmen kommt die doppelte Wesentlichkeitsanalyse dazu. Sie klärt, welche Themen das Unternehmen finanziell betreffen und wo es selbst auf Umwelt und Menschen wirkt. Schief geht dieser Schritt, wenn jemand vorsorglich jede denkbare Kennzahl aufnimmt. Alles, was später keiner liest, muss trotzdem Monat für Monat gepflegt werden.</p>
+<h3 id="messstellen-und-datenquellen-aufnehmen" tabindex="-1">2. Messstellen und Datenquellen aufnehmen</h3>
+<p>Gehen Sie durch den Betrieb und notieren Sie jeden Zähler mit Nummer, Standort, Medium, Einheit und zuständiger Person. Diese Liste ist unscheinbar und entscheidet über das ganze Projekt. Oft fehlen Unterzähler genau dort, wo viel verbraucht wird, oder zwei Gebäude hängen an einem Anschluss, von denen eines vermietet ist. Der Verbrauch des Mieters gehört dann gesondert ausgewiesen.</p>
+<p>Hier zahlt sich Energieberatung aus. Wer BHKW, Dampferzeuger oder Nahwärmenetze konzipiert, erkennt, welche Energieströme in der Liste fehlen. Ein BHKW etwa verbraucht Gas und erzeugt daraus Strom und Wärme. Taucht der selbst erzeugte Strom zusätzlich als Einkauf auf, zählt er doppelt. Wie Sie das Zählerkonzept anlegen, beschreibt unser Beitrag zum <a href="https://planegy.de/blog/energiedatenmanagement-aufbau" target="_blank" rel="noopener">Aufbau des Energiedatenmanagements</a>.</p>
+<h3 id="rechenregeln-und-zustandigkeiten-festschreiben" tabindex="-1">3. Rechenregeln und Zuständigkeiten festschreiben</h3>
+<p>Legen Sie für jede Kennzahl fest, aus welcher Quelle sie stammt, wie sie berechnet wird, wer sie freigibt und was bei einer Lücke geschieht. Eine Seite je Kennzahl genügt. Ohne diese Regeln automatisieren Sie die Gewohnheiten der Person, die bisher die Tabelle geführt hat, und wenn sie geht, kann niemand die Zahlen erklären.</p>
+<h3 id="systeme-anbinden" tabindex="-1">4. Systeme anbinden</h3>
+<p>Jetzt folgt die Technik. Das ERP-System, also die zentrale Unternehmenssoftware für Einkauf, Buchhaltung und Lager, liefert Mengen und Belege. Messsysteme liefern die Zeitreihen. Beides läuft an einer Stelle zusammen, die Einheiten vereinheitlicht, Faktoren zuordnet und das Dashboard speist. Einen möglichen Aufbau zeigt unser Beitrag zur <a href="https://planegy.de/blog/esg-datenarchitektur-energie" target="_blank" rel="noopener">ESG-Datenarchitektur für Energiedaten</a>.</p>
+<p>An dieser Anbindung sollten Sie zuletzt sparen. Software <a href="https://www.umweltbundesamt.de/system/files/medien/479/publikationen/texte_152-2022_softwareloesungen_fuer_das_umwelt-_und_nachhaltigkeitsmanagement.pdf" rel="nofollow noopener noreferrer" target="_blank">ohne automatisierte Datenerfassung</a> bringt gegenüber Excel oft nur wenig Zeitersparnis, und der Aufwand für Datenübernahme, Schnittstellen und Schulung wird in der Praxis häufig zu niedrig angesetzt. Eine Lizenz allein füllt also noch keinen Bericht. Bei PLANEGY gehören ERP-Integration, KPI-Dashboards und Berichterstellung deshalb zur Leistung.</p>
+<h3 id="an-einem-standort-testen-dann-ausweiten" tabindex="-1">5. An einem Standort testen, dann ausweiten</h3>
+<p>Lassen Sie den neuen Weg für einige Monate neben dem alten laufen und vergleichen Sie die Ergebnisse. Weichen sie voneinander ab, finden Sie die Ursache jetzt mit wenig Aufwand, etwa einen Zählerwechsel oder einen falschen Umrechnungsfaktor. Auch für die Kontrollen im Bericht gilt: <a href="https://www.dai.de/fileadmin/user_upload/240801_ESRS_Wegweiser_des_Deutschen_Aktieninstituts.pdf" rel="nofollow noopener noreferrer" target="_blank">erst im wahrscheinlichen Zielsystem erproben</a>, dann auf alle Kennzahlen übertragen.</p>
+<h2 id="so-bleiben-automatisierte-zahlen-prufbar" tabindex="-1">So bleiben automatisierte Zahlen prüfbar</h2>
+<p>Ein Prüfer, ein Kunde oder der Kämmerer stellt früher oder später dieselbe Frage: Woher kommt diese Zahl? Gut automatisiert ist ein Bericht, wenn Sie von der Jahressumme über den Monat und den Rechenschritt bis zum Zähler oder Beleg klicken können. Speichern Sie den Rohwert deshalb unverändert und legen Sie jede Korrektur als eigenen Eintrag daneben, mit Datum, Grund und Name.</p>
+<p>Besondere Aufmerksamkeit verdienen Ersatzwerte. Fällt eine Messung aus, darf der Messstellenbetreiber nach den anerkannten Regeln der Technik Ersatzwerte oder vorläufige Werte bilden. Das ist völlig in Ordnung, solange die Kennzeichnung beim Import erhalten bleibt. Geht sie verloren, steht im Bericht eine Schätzung, die wie eine Messung aussieht.</p>
+<p>Für den Alltag reichen wenige automatische Prüfungen. Das System meldet fehlende Tage, Verbrauch null an einem Produktionstag, Sprünge gegenüber dem Vorjahresmonat und Abweichungen zwischen Zählersumme und Rechnung. Eine Person mit Anlagenkenntnis bewertet die Meldung. Ein Sprung um 30 Prozent kann ein Messfehler sein, ebenso gut aber die neue Härterei, die seit März läuft.</p>
+<p>Künstliche Intelligenz ist dort nützlich, wo Belege in vielen Formaten eintreffen: Sie liest Mengen aus PDF-Rechnungen und schlägt eine Zuordnung vor. Die CO₂-Berechnung selbst gehört in feste, dokumentierte Formeln, damit dieselbe Eingabe immer dasselbe Ergebnis liefert. Von KI ausgelesene Werte gibt ein Mensch frei, bevor sie in den Bericht gehen.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-20616/1798516944051_So-bleiben-automatisierte-Zahlen-prufbar.jpeg" alt="So bleiben automatisierte Zahlen prüfbar"></p>
+<h2 id="was-die-daten-uber-den-bericht-hinaus-bringen" tabindex="-1">Was die Daten über den Bericht hinaus bringen</h2>
+<p>Ein Bericht, der einmal im Jahr verschickt wird, spart noch keine Kilowattstunde. Dieselben Daten monatlich im Dashboard schon eher, weil dann jemand sieht, dass die Lüftung am Wochenende durchläuft. Anwender bewerten <a href="https://www.umweltbundesamt.de/system/files/medien/479/publikationen/texte_152-2022_softwareloesungen_fuer_das_umwelt-_und_nachhaltigkeitsmanagement.pdf" rel="nofollow noopener noreferrer" target="_blank">Smart-Metering und automatisierte Auswertungen</a> als großen Mehrwert.</p>
+<p>Für kleine und mittlere Unternehmen liegt der Nutzen meist in der Energierechnung. Der Lastgang zeigt Leistungsspitzen und Grundlast, und beide sind Ansatzpunkte, um Kosten zu senken. Ein Industriebetrieb kann mit gemessenen Wärmeprofilen vergleichen, welche Erzeugung zu seinem Bedarf passt. Energieaudit nach EN 16247 und Energiemanagement nach ISO 50001 bauen auf denselben Verbrauchsdaten auf, und bei einem Förderantrag belegen sie den Ausgangszustand.</p>
+<p>Eine Gemeinde, die ihre Liegenschaften laufend erfasst, hat außerdem belastbare Werte zur Hand, wenn es um ihre Wärmeversorgung geht. Sie weiß, welche Schule den höchsten Wärmebedarf je Quadratmeter hat und welches Gebäude als Ankerkunde für ein Nahwärmenetz taugt. Mehr dazu steht auf unserer Seite zur <a href="https://planegy.de/kommunen" target="_blank" rel="noopener">kommunalen Wärmeplanung</a>. Für Stadtwerke gilt Ähnliches: Eigene Erzeugung, Netz und Gebäude lassen sich in einer Auswertung zusammenführen, statt für jeden Zweck neu abgefragt zu werden.</p>
+<h2 id="unsere-sicht-der-bericht-beginnt-am-zahler" tabindex="-1">Unsere Sicht: Der Bericht beginnt am Zähler</h2>
+<blockquote>
+<p>Wir kommen aus der Energiewirtschaft, mit über 20 Jahren Erfahrung in diesem Sektor, und betrachten ESG-Reporting deshalb von der Anlage her. Eine CO₂-Zahl beschreibt einen Kessel, ein Netz, eine Produktionslinie. Wer sie erklären und senken will, muss wissen, was dort technisch passiert.</p>
+<p>Aus diesem Grund halten wir es für richtig, Reporting und Energieberatung in eine Hand zu geben. Zeigt das Dashboard einen hohen Gasverbrauch, folgt die Frage nach der Lösung sofort: Abwärme nutzen, ein BHKW, BioLPG, Nahwärme oder etwas anderes. Wir bewerten diese Möglichkeiten technologieoffen und neutral, ohne eigene Produkte und ohne Herstellerinteressen.</p>
+<p>Unser Rat an Unternehmen und Kommunen: Fangen Sie mit den Energiedaten an, und zwar gründlich. Aus sauberen Messwerten entstehen der Bericht, die Investitionsentscheidung und der Förderantrag. Wir begleiten diesen Weg von der Analyse bis zur Umsetzung.</p>
+<p><em>Alexios Donas</em></p>
+</blockquote>
+<h2 id="esg-reporting-mit-planegy-aufsetzen" tabindex="-1">ESG-Reporting mit PLANEGY aufsetzen</h2>
+<p>Wir unterstützen Industrie, Gewerbe und Kommunen beim automatisierten ESG- und CSRD-Reporting: mit KPI-Dashboards, Berichterstellung und Integration in Ihr ERP-System. Auf Wunsch schließen sich Energieaudit, Anlagenkonzeption, Genehmigung und die Suche nach Fördermitteln an, etwa aus BEW, KfW, BAFA und EU-Programmen.</p>
+<p><img src="https://csuxjmfbwmkxiegfpljm.supabase.co/storage/v1/object/public/blog-images/organization-20616/1783501985791_planegy.jpg" alt="PLANEGY"></p>
+<p>Welche Bausteine zu Ihrem Vorhaben passen, sehen Sie in der <a href="https://planegy.de/leistungen" target="_blank" rel="noopener">Übersicht unserer Leistungen</a>. Wenn Sie Klimaschutz dauerhaft betreuen lassen möchten, gibt es dafür unser <a href="https://planegy.de/klimamanager-service" target="_blank" rel="noopener">Klimaschutzmanagement im Abo</a>.</p>
+<h2 id="haufige-fragen" tabindex="-1">Häufige Fragen</h2>
+<h3 id="was-kostet-die-automatisierung-des-esg-reportings" tabindex="-1">Was kostet die Automatisierung des ESG-Reportings?</h3>
+<p>Die Kosten setzen sich aus <a href="https://digitalzentrum-franken.de/fileadmin/user_upload/Downloads/Leitfaden_Kriterien_f%C3%BCr_die_Auswahl_eines_Anbieters_f%C3%BCr_Treibhausgasbilanzierung.pdf" rel="nofollow noopener noreferrer" target="_blank">Lizenz, Implementierung, Schulung und Support</a> zusammen. Am stärksten wirken die Zahl der Standorte, fehlende Unterzähler und die Schnittstellen. Mit einer vollständigen Zählerliste lässt sich der Aufwand deutlich genauer kalkulieren.</p>
+<h3 id="durfen-kunden-beliebige-esg-daten-von-uns-verlangen" tabindex="-1">Dürfen Kunden beliebige ESG-Daten von uns verlangen?</h3>
+<p>Für ihre gesetzliche Nachhaltigkeitsberichterstattung nicht, sofern Sie im vorangegangenen Geschäftsjahr durchschnittlich höchstens 1.000 Beschäftigte hatten. Angaben, die über den freiwilligen EU-Standard hinausgehen, <a href="https://www.dihk.de/de/themenfelder/nachhaltigkeit/freiwilliger-standard-fuer-nachhaltigkeitsinformationen-158328" rel="nofollow noopener noreferrer" target="_blank">dürfen Sie verweigern</a>. Die Obergrenze gilt für Geschäftsjahre ab dem 1. Januar 2027. Anfragen aus anderen gesetzlichen Gründen sind davon nicht erfasst.</p>
+<h3 id="reicht-excel-fur-den-anfang" tabindex="-1">Reicht Excel für den Anfang?</h3>
+<p>Für die Zählerliste und die Rechenregeln ja. Sobald mehrere Standorte, Personen oder Jahre zusammenkommen, wird es unübersichtlich, weil Änderungen an Formeln und Faktoren schwer nachzuvollziehen sind. Spätestens dann sollten die Daten automatisch einlaufen und Korrekturen protokolliert werden.</p>
+<h3 id="wie-wahlen-wir-die-passende-esg-software-aus" tabindex="-1">Wie wählen wir die passende ESG-Software aus?</h3>
+<p>Beginnen Sie mit Ihren Datenquellen und den benötigten Kennzahlen, dann wird die Auswahl schnell übersichtlich. Entscheidend ist, dass Zählerdaten und ERP angebunden werden und jede Zahl zur Quelle zurückführt. Die Kriterien und den Ablauf haben wir im Beitrag zur <a href="https://planegy.de/blog/esg-reporting-software-auswahl-und-implementierung-2026" target="_blank" rel="noopener">Auswahl von ESG-Reporting-Software</a> beschrieben.</p>
+<h2 id="quellen" tabindex="-1">Quellen</h2>
+<ul>
+<li><a href="https://www.umweltbundesamt.de/umweltberichterstattung-csr-richtlinie" rel="nofollow noopener noreferrer" target="_blank">Umweltbundesamt: Umweltberichterstattung und CSR-Richtlinie</a></li>
+<li><a href="https://www.ihk.de/lippe-detmold/hauptnavigation/beraten-und-informieren/umweltschutz/aktuelles1/konsultation-entwurf-vs-7048974" rel="nofollow noopener noreferrer" target="_blank">IHK Lippe zu Detmold: Freiwilliger Standard zur CSRD (VS)</a></li>
+<li><a href="https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A32026R1560" rel="nofollow noopener noreferrer" target="_blank">EUR-Lex: Delegierte Verordnung (EU) 2026/1560</a></li>
+<li><a href="https://www.umweltbundesamt.de/system/files/medien/479/publikationen/texte_152-2022_softwareloesungen_fuer_das_umwelt-_und_nachhaltigkeitsmanagement.pdf" rel="nofollow noopener noreferrer" target="_blank">Umweltbundesamt: Softwarelösungen für das Umwelt- und Nachhaltigkeitsmanagement, Texte 152/2022</a></li>
+<li><a href="https://www.umweltbundesamt.de/system/files/medien/11850/publikationen/2026-03/16_2026_CC.pdf" rel="nofollow noopener noreferrer" target="_blank">Umweltbundesamt: Treibhausgas-Emissionen des deutschen Strommix 1990 bis 2025</a></li>
+<li><a href="https://www.ihk.de/blueprint/servlet/resource/blob/6182926/d9584b1b521a77216f09eaf31f1b122c/handlungshilfe-10-schritte-zur-csrd-data.pdf" rel="nofollow noopener noreferrer" target="_blank">IHK: Handlungshilfe 10 Schritte zur CSRD</a></li>
+<li><a href="https://www.dai.de/fileadmin/user_upload/240801_ESRS_Wegweiser_des_Deutschen_Aktieninstituts.pdf" rel="nofollow noopener noreferrer" target="_blank">Deutsches Aktieninstitut: Wegweiser zur Umsetzung der ESRS</a></li>
+<li><a href="https://digitalzentrum-franken.de/fileadmin/user_upload/Downloads/Leitfaden_Kriterien_f%C3%BCr_die_Auswahl_eines_Anbieters_f%C3%BCr_Treibhausgasbilanzierung.pdf" rel="nofollow noopener noreferrer" target="_blank">Digitalzentrum Franken: Leitfaden zu Softwarelösungen für die Treibhausgasbilanzierung</a></li>
+<li><a href="https://www.dihk.de/de/themenfelder/nachhaltigkeit/freiwilliger-standard-fuer-nachhaltigkeitsinformationen-158328" rel="nofollow noopener noreferrer" target="_blank">DIHK: Freiwilliger Standard für Nachhaltigkeitsinformationen</a></li>
+</ul>
+<h2 id="empfehlungen" tabindex="-1">Empfehlungen</h2>
+<ul>
+<li><a href="https://planegy.de/blog/esg-datenarchitektur-energie" target="_blank" rel="noopener">ESG-Datenarchitektur für Energiedaten: Aufbau in fünf Schritten</a></li>
+<li><a href="https://planegy.de/blog/esg-kennzahlen-energie" target="_blank" rel="noopener">ESG-Kennzahlen für Energie: Auswahl, Rechenweg, Nachweise</a></li>
+<li><a href="https://planegy.de/blog/energieverbrauch-csrd-bericht" target="_blank" rel="noopener">Energieverbrauch im CSRD-Bericht: Angaben, Regeln, Rechenweg</a></li>
+<li><a href="https://planegy.de/blog/energiedatenmanagement-aufbau" target="_blank" rel="noopener">Energiedatenmanagement Aufbau: der 5-Schritte-Weg zur Praxis</a></li>
+</ul>
+    </div>
+    <div class="cta-banner">
+      <h3>Sie haben ein Energieprojekt?</h3>
+      <p>Beschreiben Sie uns kurz Ihre Ausgangssituation. Wir prüfen gemeinsam, ob und wie PLANEGY unterstützen kann.</p>
+      <a href="/kontakt">Projekt besprechen →</a>
+    </div>
+  </article>
+  <aside class="sidebar">
+    <div class="sidebar-card author-card">
+      <div class="author-avatar"><img src="alexios-donas.jpg" alt="Alexios Donas" style="width:100%;height:100%;border-radius:50%;object-fit:cover"></div>
+      <div class="author-name">Alexios Donas</div>
+      <div class="author-role">Energieberater & Gründer PLANEGY<br/>Zertifizierter Kommunaler Wärmemanager & European Energy Manager (EUREM)</div>
+      <a href="/kontakt" class="author-cta">Projekt besprechen</a>
+    </div>
+    <div class="sidebar-card">
+      <h3>📌 Leistungen</h3>
+      <a href="/leistungen" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Alle Leistungen</a>
+      <a href="/kommunen" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Für Kommunen</a>
+      <a href="/stadtwerke" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Für Stadtwerke</a>
+      <a href="/industrie" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Für Industrie &amp; Gewerbe</a>
+    </div>
+    <div class="sidebar-card">
+      <h3>📚 Mehr entdecken</h3>
+      <p style="font-size:.82rem;color:var(--slate);line-height:1.6">Weitere Fachartikel zu Energie, Wärmeplanung und Nachhaltigkeit im PLANEGY Blog.</p>
+      <a href="/blog" style="display:block;margin-top:.8rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Alle Artikel</a>
+    </div>
+  </aside>
+</div>
+
+<footer>
+  <p>
+    <a href="/">Startseite</a>
+    <a href="/leistungen">Leistungen</a>
+    <a href="/projekte">Projekte</a>
+    <a href="/blog">Blog</a>
+    <a href="/impressum">Impressum</a>
+    <a href="/datenschutz">Datenschutz</a>
+    <a href="#cookie-einstellungen" data-consent-settings>Cookie-Einstellungen</a>
+  </p>
+  <p style="margin-top:.8rem">© 2026 PLANEGY – Alexios Donas · Waiblingen</p>
+</footer>
+
+</body>
+</html>
