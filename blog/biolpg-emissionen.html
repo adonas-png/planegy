@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BioLPG-Emissionen: Werte, Vergleich und Nachweis für Betriebe – PLANEGY</title>
+  <meta name="description" content="BioLPG-Emissionen im Vergleich: Werte in g CO₂/kWh, Rechenbeispiel für 1.000 MWh, CO₂-Preis und Nachweise für Unternehmen und Kommunen." />
+  <meta name="author" content="Alexios Donas, PLANEGY" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="BioLPG-Emissionen: Werte, Vergleich und Nachweis für Betriebe" />
+  <meta property="og:description" content="BioLPG-Emissionen im Vergleich: Werte in g CO₂/kWh, Rechenbeispiel für 1.000 MWh, CO₂-Preis und Nachweise für Unternehmen und Kommunen." />
+  <meta property="og:image" content="https://planegy.de/assets/og-planegy.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="PLANEGY, Ingenieurbüro für Energieplanung" />
+  <meta property="og:url" content="https://planegy.de/blog/biolpg-emissionen" />
+  <meta property="og:site_name" content="PLANEGY" />
+  <meta property="og:locale" content="de_DE" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://planegy.de/assets/og-planegy.png" />
+  <link rel="canonical" href="https://planegy.de/blog/biolpg-emissionen" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "mainEntityOfPage": { "@type": "WebPage", "@id": "https://planegy.de/blog/biolpg-emissionen" },
+    "headline": "BioLPG-Emissionen: Werte, Vergleich und Nachweis für Betriebe",
+    "author": { "@type": "Person", "name": "Alexios Donas" },
+    "publisher": { "@type": "Organization", "name": "PLANEGY", "url": "https://planegy.de" },
+    "datePublished": "2027-01-01",
+    "dateModified": "2027-01-01",
+    "description": "BioLPG-Emissionen im Vergleich: Werte in g CO₂/kWh, Rechenbeispiel für 1.000 MWh, CO₂-Preis und Nachweise für Unternehmen und Kommunen."
+  }
+  </script>
+  <script src="/assets/consent.js" defer></script>
+  <link rel="stylesheet" href="/assets/fonts.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%231a7fd4'/><text y='.9em' font-size='75' x='12'>⚡</text></svg>" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --blue:#1a7fd4; --blue-l:#3b9ae1; --blue-d:#1565b0; --navy:#0d2b5e; --slate:#64748b; --border:#e2e8f0; --off:#f8fafc; }
+    html { scroll-behavior: smooth; }
+    body { font-family:'Inter',sans-serif; color:var(--navy); background:#fff; -webkit-font-smoothing:antialiased; }
+    nav { background:var(--navy); padding:0 5%; display:flex; align-items:center; justify-content:space-between; height:70px; position:sticky; top:0; z-index:100; }
+    .nav-logo { font-family:'DM Sans',sans-serif; font-size:1.4rem; font-weight:800; color:#fff; text-decoration:none; letter-spacing:-.5px; }
+    .nav-logo span { color:var(--blue-l); }
+    .nav-back { font-size:.85rem; color:rgba(255,255,255,.6); text-decoration:none; display:flex; align-items:center; gap:.4rem; transition:color .2s; }
+    .nav-back:hover { color:#fff; }
+    .article-hero { background:linear-gradient(135deg,#064e3b,#059669); padding:70px 5% 60px; position:relative; overflow:hidden; }
+    .article-hero::before { content:"🌿"; position:absolute; right:8%; top:50%; transform:translateY(-50%); font-size:14rem; opacity:.07; line-height:1; pointer-events:none; }
+    .hero-inner { max-width:860px; margin:0 auto; position:relative; z-index:1; }
+    .breadcrumb { display:flex; align-items:center; gap:.5rem; margin-bottom:1.5rem; font-size:.8rem; }
+    .breadcrumb a { color:rgba(255,255,255,.5); text-decoration:none; }
+    .breadcrumb a:hover { color:rgba(255,255,255,.9); }
+    .breadcrumb span { color:rgba(255,255,255,.3); }
+    .article-cat { display:inline-block; background:#059669; color:#fff; font-size:.72rem; font-weight:700; padding:.3rem .8rem; border-radius:4px; text-transform:uppercase; letter-spacing:.06em; margin-bottom:1rem; }
+    .article-hero h1 { font-family:'DM Sans',sans-serif; font-size:clamp(1.6rem,3.5vw,2.4rem); font-weight:800; color:#fff; line-height:1.15; letter-spacing:-.02em; margin-bottom:1rem; }
+    .article-meta { display:flex; align-items:center; gap:1.5rem; flex-wrap:wrap; }
+    .article-meta span { font-size:.82rem; color:rgba(255,255,255,.55); }
+    .article-meta strong { color:rgba(255,255,255,.8); }
+    .article-layout { max-width:1100px; margin:0 auto; padding:60px 5% 80px; display:grid; grid-template-columns:1fr 280px; gap:4rem; align-items:start; }
+    .article-body { min-width:0; }
+    .prose h2 { font-family:'DM Sans',sans-serif; font-size:1.4rem; font-weight:800; color:var(--navy); margin:2.5rem 0 .8rem; padding-bottom:.5rem; border-bottom:2px solid var(--blue); display:inline-block; }
+    .prose h3 { font-size:1.05rem; font-weight:700; color:var(--navy); margin:1.5rem 0 .5rem; }
+    .prose p { font-size:.97rem; color:#374151; line-height:1.85; margin-bottom:1rem; }
+    .prose ul,.prose ol { padding-left:1.5rem; margin-bottom:1rem; }
+    .prose li { font-size:.95rem; color:#374151; line-height:1.75; margin-bottom:.4rem; }
+    .prose strong { color:var(--navy); font-weight:700; }
+    .prose a { color:var(--blue); text-decoration:none; }
+    .prose a:hover { text-decoration:underline; }
+    .prose table { width:100%; border-collapse:collapse; margin:1.5rem 0; font-size:.88rem; }
+    .prose th { background:var(--navy); color:#fff; padding:.75rem 1rem; text-align:left; font-weight:600; }
+    .prose td { padding:.65rem 1rem; border-bottom:1px solid var(--border); color:#374151; }
+    .prose tr:nth-child(even) td { background:var(--off); }
+    .sidebar { position:sticky; top:90px; }
+    .sidebar-card { background:var(--off); border:1px solid var(--border); border-radius:14px; padding:1.5rem; margin-bottom:1.2rem; }
+    .sidebar-card h3 { font-family:'DM Sans',sans-serif; font-size:.95rem; font-weight:800; color:var(--navy); margin-bottom:1rem; }
+    .author-card { text-align:center; }
+    .author-avatar { width:70px; height:70px; border-radius:50%; background:linear-gradient(135deg,var(--navy),var(--blue)); display:flex; align-items:center; justify-content:center; font-size:2rem; margin:0 auto 1rem; }
+    .author-name { font-weight:700; font-size:.92rem; color:var(--navy); }
+    .author-role { font-size:.78rem; color:var(--slate); margin-top:.2rem; }
+    .author-cta { display:block; margin-top:1rem; background:var(--blue); color:#fff; text-decoration:none; padding:.6rem; border-radius:8px; font-size:.82rem; font-weight:700; text-align:center; transition:background .2s; }
+    .author-cta:hover { background:var(--blue-d); }
+    .cta-banner { background:linear-gradient(135deg,var(--navy),#1a4a8a); border-radius:16px; padding:2.5rem; margin-top:3rem; text-align:center; }
+    .cta-banner h3 { font-family:'DM Sans',sans-serif; font-size:1.2rem; font-weight:800; color:#fff; margin-bottom:.5rem; }
+    .cta-banner p { color:rgba(255,255,255,.6); font-size:.88rem; margin-bottom:1.2rem; }
+    .cta-banner a { background:var(--blue); color:#fff; text-decoration:none; padding:.75rem 1.5rem; border-radius:10px; font-weight:700; font-size:.9rem; display:inline-block; transition:background .2s; }
+    .cta-banner a:hover { background:var(--blue-d); }
+    footer { background:var(--navy); padding:30px 5%; text-align:center; }
+    footer p { font-size:.82rem; color:rgba(255,255,255,.4); }
+    footer a { color:rgba(255,255,255,.5); text-decoration:none; margin:0 .7rem; }
+    footer a:hover { color:var(--blue-l); }
+    @media(max-width:900px) { .article-layout { grid-template-columns:1fr; } .sidebar { position:static; } }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="/" class="nav-logo">PLAN<span>EGY</span></a>
+  <a href="/blog" class="nav-back">← Zurück zum Blog</a>
+</nav>
+
+<div class="article-hero">
+  <div class="hero-inner">
+    <div class="breadcrumb">
+      <a href="/">Startseite</a>
+      <span>/</span>
+      <a href="/blog">Blog</a>
+      <span>/</span>
+      <span style="color:rgba(255,255,255,.7)">BioLPG-Emissionen: Werte, Vergleich und Nachweis für Betriebe</span>
+    </div>
+    <div class="article-cat">BioLPG</div>
+    <h1>BioLPG-Emissionen: Werte, Vergleich und Nachweis für Betriebe</h1>
+    <div class="article-meta">
+      <span>📅 <strong>Januar 2027</strong></span>
+      <span>⏱ <strong>13 Min. Lesezeit</strong></span>
+      <span>👤 <strong>Alexios Donas</strong>, PLANEGY</span>
+    </div>
+  </div>
+</div>
+
+<div class="article-layout">
+  <article class="article-body">
+    <div class="prose">
+      
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-20616/1798599692467_Betriebsverantwortlicher-pruft-BioLPG-Lieferunterlagen.jpeg" alt="Der Betriebsverantwortliche prüft die Lieferunterlagen für BioLPG."></p>
+<p>BioLPG, also Flüssiggas aus biogenen Rohstoffen, verursacht über seinen Lebenszyklus <a href="https://www.heizungsjournal.de/mit-biogenem-fluessiggas-das-klima-schonen_18461" rel="nofollow noopener noreferrer" target="_blank">bis zu 90 Prozent weniger CO₂</a> als fossiles Flüssiggas. Am Schornstein messen Sie trotzdem fast dieselbe Menge CO₂. Im Energieausweis zählte 2026 nur ein Drittel Minderung, im nationalen Emissionshandel mit gültigem Nachweis dagegen die volle. Wie viel BioLPG Ihrem Betrieb oder Ihrer Kommune bringt, entscheidet sich also am Rohstoff, am passenden Emissionsfaktor und an den Papieren zur Lieferung. Wir bei PLANEGY bewerten diese Fragen technologieoffen und ohne eigene Produkte, von der Anlagenkonzeption bis zur Genehmigung.</p>
+<div data-blg-cta="after_tldr" data-blg-cta-layout="band" style="margin:28px 0;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;box-sizing:border-box;"><div style="border-radius:26px;padding:min(22px,3.2vw);background:radial-gradient(circle at 100% 0%,#d6e8f7 0 150px,rgba(255,255,255,0) 151px),radial-gradient(circle at 0% 100%,#d6e8f7 0 130px,rgba(255,255,255,0) 131px),linear-gradient(180deg,#e4f0fa 0%,#f1f7fc 100%);"><div style="background:#ffffff;border-radius:18px;box-shadow:0 12px 34px rgba(0,0,0,0.13);overflow:hidden;"><div style="padding:26px 28px 24px;background:radial-gradient(circle at 0% 120%,#0f497a 0 170px,rgba(0,0,0,0) 171px),linear-gradient(180deg,#0c3c65,#07233a);border-bottom:5px solid #1A7FD4;"><div style="margin:0 0 18px;"><span style="display:inline-block;max-width:100%;box-sizing:border-box;border-radius:999px;padding:6px 13px;font-size:12px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;line-height:1.3;background:#ffffff;color:#0f4b7e;">PLANEGY</span></div><div style="font-size:26px;font-weight:800;line-height:1.2;letter-spacing:-0.01em;color:#ffffff;margin:0;">BioLPG richtig in die Klimabilanz einordnen</div></div><div style="padding:22px 28px 28px;"><div style="font-size:15px;line-height:1.55;color:#64748b;margin:0 0 20px;">PLANEGY bewertet Energielösungen technologieoffen und unterstützt Betriebe bei der Suche nach passenden Fördermitteln und der Umsetzung.</div><a href="https://planegy.de/leistungen" style="display:inline-flex;align-items:center;gap:9px;border-radius:10px;font-weight:700;font-size:15px;text-decoration:none;padding:13px 22px 13px 26px;background:#1A7FD4;color:#ffffff;">Energieträger<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="display:block;flex:0 0 auto;"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></div></div></div></div>
+<h2 id="kurz-gesagt" tabindex="-1">Kurz gesagt</h2>
+<ul>
+<li>Bei der Verbrennung setzt BioLPG rund 236 g CO₂ je kWh frei, so viel wie fossiles Flüssiggas. Der Kohlenstoff stammt aber aus Pflanzen oder Reststoffen und wird deshalb anders bilanziert.</li>
+<li>Die Klimawirkung hängt vor allem vom Rohstoff ab. Mit Altspeiseöl als Basis sind die niedrigsten Werte erreichbar.</li>
+<li>Für Gebäude galten 2026 pauschal 180 g CO₂-Äquivalent je kWh für biogenes und 270 g für fossiles Flüssiggas.</li>
+<li>Mit anerkanntem Nachhaltigkeitsnachweis zählt der Bioanteil im nationalen Emissionshandel mit null. Bei 65 Euro je Tonne CO₂ macht das rund 1,5 Cent je kWh aus.</li>
+<li>Legen Sie Rohstoff, Bioanteil und Nachweis im Liefervertrag fest, bevor Sie die Einsparung berichten.</li>
+</ul>
+<h2 id="inhaltsverzeichnis" tabindex="-1">Inhaltsverzeichnis</h2>
+<ul>
+<li><a href="#was-bei-der-verbrennung-von-biolpg-entsteht">Was bei der Verbrennung von BioLPG entsteht</a></li>
+<li><a href="#biolpg-und-fossiles-flussiggas-im-vergleich">BioLPG und fossiles Flüssiggas im Vergleich</a></li>
+<li><a href="#der-rohstoff-bestimmt-die-klimabilanz">Der Rohstoff bestimmt die Klimabilanz</a></li>
+<li><a href="#rechenbeispiel-1000-mwh-flussiggas-im-jahr">Rechenbeispiel: 1.000 MWh Flüssiggas im Jahr</a></li>
+<li><a href="#ohne-nachweis-zahlt-die-einsparung-nicht">Ohne Nachweis zählt die Einsparung nicht</a></li>
+<li><a href="#so-gehen-sie-bei-der-umstellung-vor">So gehen Sie bei der Umstellung vor</a></li>
+<li><a href="#unsere-sicht-biolpg-gehort-in-jede-variantenrechnung">Unsere Sicht: BioLPG gehört in jede Variantenrechnung</a></li>
+<li><a href="#ihre-emissionen-und-optionen-prufen-lassen">Ihre Emissionen und Optionen prüfen lassen</a></li>
+<li><a href="#haufige-fragen-zu-biolpg-emissionen">Häufige Fragen zu BioLPG-Emissionen</a></li>
+<li><a href="#quellen">Quellen</a></li>
+</ul>
+<h2 id="was-bei-der-verbrennung-von-biolpg-entsteht" tabindex="-1">Was bei der Verbrennung von BioLPG entsteht</h2>
+<p>BioLPG besteht wie herkömmliches Flüssiggas aus Propan oder Butan. Es ist <a href="https://www.liquidgaseurope.eu/wp-content/uploads/2024/05/2020_BioLPG_qa.pdf" rel="nofollow noopener noreferrer" target="_blank">chemisch identisch</a> und hat dieselben niedrigen Werte bei Stickoxiden, Schwefeloxiden und Feinstaub. Ihr Kessel merkt keinen Unterschied, ein Messgerät im Abgas auch nicht. Für fossiles Flüssiggas setzt der deutsche Emissionshandel 0,0655 t CO₂ je Gigajoule an. Umgerechnet sind das rund 236 g je kWh oder gut 3 kg CO₂ je Kilogramm Gas.</p>
+<p>Der Unterschied liegt in der Herkunft des Kohlenstoffs. Fossiles Flüssiggas bringt Kohlenstoff in die Atmosphäre, der Millionen Jahre im Boden lag. Beim biogenen Gas haben Pflanzen ihn kurz zuvor aus der Luft aufgenommen. Deshalb werden <a href="https://www.umweltbundesamt.at/fileadmin/site/publikationen/rep1048.pdf" rel="nofollow noopener noreferrer" target="_blank">direkte CO₂-Emissionen aus Biobrennstoffen</a> in der Treibhausgasbilanz nicht hinzugerechnet. Methan und Lachgas, die bei jeder Verbrennung in kleinen Mengen entstehen, werden weiter erfasst.</p>
+<p>Dazu kommt die Vorkette. Rohstoffe müssen gesammelt, transportiert und mit Wasserstoff aufbereitet werden, und jeder dieser Schritte braucht Energie. Das Umweltbundesamt betrachtet darum <a href="https://www.umweltbundesamt.de/system/files/medien/11850/publikationen/2026-01/11_2026_CC.pdf" rel="nofollow noopener noreferrer" target="_blank">direkte Emissionen und Vorketten</a> und stellt ihnen die vermiedenen fossilen Emissionen gegenüber. Diese Gesamtrechnung heißt Lebenszyklusbilanz. Auf sie beziehen sich die bekannten Angaben von 80 oder 90 Prozent.</p>
+<p>Für Betreiber folgt daraus eine klare Trennung. Die Klimabilanz verbessert sich mit jeder nachgewiesenen Kilowattstunde BioLPG, während die Abgaswerte für Stickoxide weiter von Brenner, Einstellung und Wartung abhängen. Steht bei Ihnen ohnehin eine Genehmigung oder Messung an, prüfen Sie beides zusammen. Welche Punkte dabei anfallen, zeigt unser Beitrag zur <a href="https://planegy.de/blog/biolpg-umstellung-heizwerk" target="_blank" rel="noopener">BioLPG-Umstellung im Heizwerk</a>.</p>
+<h2 id="biolpg-und-fossiles-flussiggas-im-vergleich" tabindex="-1">BioLPG und fossiles Flüssiggas im Vergleich</h2>
+<p>In einer Besprechung sitzen oft drei Leute mit drei verschiedenen Zahlen für denselben Tank. Der Einkauf hat die 90 Prozent aus dem Angebot, die Energieberaterin rechnet mit dem Wert aus dem Gebäuderecht, und das Controlling fragt nach dem CO₂-Preis. Alle drei können recht haben, weil jede Zahl zu einem anderen Zweck gehört.</p>
+<table>
+<thead>
+<tr>
+<th>Zweck der Rechnung</th>
+<th>Fossiles Flüssiggas</th>
+<th>BioLPG</th>
+<th>Minderung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CO₂ am Schornstein</td>
+<td>rund 236 g/kWh</td>
+<td>praktisch gleich</td>
+<td>keine</td>
+</tr>
+<tr>
+<td>Nationaler Emissionshandel</td>
+<td>rund 236 g/kWh</td>
+<td>0 g/kWh mit anerkanntem Nachweis</td>
+<td>100 %</td>
+</tr>
+<tr>
+<td>Energieausweis, Fassung 2026</td>
+<td>270 g CO₂-Äq./kWh</td>
+<td>180 g CO₂-Äq./kWh</td>
+<td>33 %</td>
+</tr>
+<tr>
+<td>Lebenszyklus, Studienwert für Biopropan</td>
+<td>rund 265 g CO₂-Äq./kWh</td>
+<td>rund 58 g/kWh</td>
+<td>rund 78 %</td>
+</tr>
+<tr>
+<td>Lebenszyklus, Biopropan aus Altspeiseöl</td>
+<td>rund 265 g CO₂-Äq./kWh</td>
+<td>rund 19 g/kWh</td>
+<td>rund 93 %</td>
+</tr>
+</tbody>
+</table>
+<p>Die Werte für den Energieausweis stehen in Anlage 9 des Gebäudemodernisierungsgesetzes, kurz GModG. So heißt seit Juli 2026 das frühere Gebäudeenergiegesetz. Zum Vergleich: Heizöl steht dort mit 310 g und Erdgas mit 240 g je kWh. Der nächste Teil der Gesetzesänderung, der auch diese Anlage neu fasst, <a href="https://www.recht.bund.de/bgbl/1/2026/226/regelungstext.pdf?__blob=publicationFile" rel="nofollow noopener noreferrer" target="_blank">gilt ab dem 1. Januar 2027</a>. Nehmen Sie für einen Energieausweis deshalb die Tabelle, die am Ausstellungstag gilt.</p>
+<p>Die Lebenszykluswerte haben wir umgerechnet. Der fossile Vergleichswert beruht auf den <a href="https://www.bundesumweltministerium.de/fileadmin/Daten_BMU/Download_PDF/Glaeserne_Gesetze/21._LP/red-iii/Stellungnahmen/Verbaende/bimschg_red_iii_thg_stn_dvfg_bf.pdf" rel="nofollow noopener noreferrer" target="_blank">73,6 kg CO₂-Äquivalent je Gigajoule</a> aus der 38. Bundes-Immissionsschutzverordnung. Die biogenen Werte stammen aus einer <a href="https://www.intechopen.com/chapters/1177834" rel="nofollow noopener noreferrer" target="_blank">Studie zu Biopropan von 2024</a>, die 16 g je Megajoule als präzisen Fußabdruck nennt und 5,2 g für gebrauchtes Speiseöl. Die Rechenmethoden unterscheiden sich, daher zeigen die Prozentwerte eine Größenordnung. Für Ihre eigene Bilanz brauchen Sie den Wert aus dem Nachweis Ihrer Lieferung.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-20616/1798599770709_Lebenszyklus-Emissionen-von-fossilem-und-biogenem-Flussiggas.jpeg" alt="Lebenszyklus-Emissionen von fossilem und biogenem Flüssiggas"></p>
+<p>Die pauschalen 33 Prozent im Gebäuderecht sagen übrigens nichts über die Qualität Ihres Gases. Der Gesetzgeber hat dort einen einzigen Wert für jedes biogene Flüssiggas festgelegt, damit Ausweise vergleichbar bleiben. Wer Gas aus Reststoffen einkauft, steht in der Lebenszyklusbilanz besser da als im Energieausweis.</p>
+<h2 id="der-rohstoff-bestimmt-die-klimabilanz" tabindex="-1">Der Rohstoff bestimmt die Klimabilanz</h2>
+<p>Kommerzielles BioLPG entsteht vor allem bei der Herstellung von HVO, einem Dieselersatz aus hydrierten Pflanzenölen und Fetten. Dabei fällt Propan als Nebenprodukt an. Die Emissionen der Raffinerie müssen also auf mehrere Produkte verteilt werden, und dafür gibt es unterschiedliche Regeln. Je nachdem, ob nach Energiegehalt oder nach Marktwert aufgeteilt wird, verschiebt sich der Fußabdruck um <a href="https://www.intechopen.com/chapters/1177834" rel="nofollow noopener noreferrer" target="_blank">etwa 16 g CO₂ je Megajoule</a>. Zwei Angebote mit unterschiedlichen Prozentzahlen können deshalb dasselbe Gas beschreiben.</p>
+<p>Noch wichtiger ist, woraus das Öl gewonnen wurde. Altspeiseöl und andere Reststoffe tragen keine Last aus Ackerbau und Düngung, weshalb HVO aus Altspeiseöl auf <a href="https://www.innofuels.de/downloads/2025_Literaturzusammenstellung_Treibhaus.pdf" rel="nofollow noopener noreferrer" target="_blank">rund 90 Prozent Treibhausgasminderung</a> kommt. Bei Raps, Soja oder Palmöl zählen Anbau und Landnutzung mit, und der Vorteil fällt kleiner aus oder geht je nach Rechenweise verloren. Wenn Ihr Ziel eine hohe Einsparung ist, bestellen Sie Gas aus Abfall- und Reststoffen und lassen Sie sich das schriftlich zusichern. „BioLPG“ allein ist als Produktangabe zu ungenau.</p>
+<p>Auch der Wasserstoff für die Hydrierung geht in die Bilanz ein. Eine brasilianische Ökobilanz sieht seine Herkunft als <a href="https://www.mdpi.com/2071-1050/14/23/15734" rel="nofollow noopener noreferrer" target="_blank">zweitwichtigsten Einflussfaktor</a>, nach dem Rohstoff. Diese Angabe steht selten im ersten Angebot, fragen Sie also danach.</p>
+<p>Ein guter Vertrag nennt mindestens:</p>
+<ul>
+<li>die Rohstoffbasis, etwa Altspeiseöl oder andere Reststoffe</li>
+<li>den Bioanteil in Prozent, bezogen auf den Energiegehalt</li>
+<li>den Treibhausgaswert der Lieferung mit Einheit und Bezugsgröße</li>
+<li>das Zertifizierungssystem und den Zeitpunkt, zu dem der Nachweis vorliegt</li>
+<li>eine Regelung für den Fall, dass die zugesagte Qualität ausbleibt</li>
+</ul>
+<p>Planen Sie die Beschaffung früh. Biogenes Flüssiggas kommt derzeit <a href="https://www.bundesumweltministerium.de/fileadmin/Daten_BMU/Download_PDF/Glaeserne_Gesetze/21._LP/red-iii/Stellungnahmen/Verbaende/bimschg_red_iii_thg_stn_dvfg_bf.pdf" rel="nofollow noopener noreferrer" target="_blank">aus Koppelproduktion</a>, die Menge hängt also an den Raffinerien. Ein mehrjähriger Vertrag mit fester Menge ist für einen Betrieb mit durchgehender Prozesswärme mehr wert als ein etwas günstigerer Einzelkauf. Mehr zu Mengen und Bezugswegen lesen Sie in unserem Beitrag zur <a href="https://planegy.de/blog/biolpg-verfugbarkeit-deutschland" target="_blank" rel="noopener">BioLPG-Verfügbarkeit in Deutschland</a>.</p>
+<h2 id="rechenbeispiel-1000-mwh-flussiggas-im-jahr" tabindex="-1">Rechenbeispiel: 1.000 MWh Flüssiggas im Jahr</h2>
+<p>Ein mittelständischer Betrieb ohne Gasanschluss verbraucht im Jahr 1.000 MWh Flüssiggas für Dampf und Hallenheizung, gerechnet auf den Heizwert. Das entspricht gut 78 Tonnen Gas. Die Zahlen sind ein Modell und lassen sich linear auf Ihren Verbrauch übertragen.</p>
+<p>Für die CO₂-Kosten nehmen wir 65 Euro je Tonne. Diesen Wert hat die Deutsche Emissionshandelsstelle als <a href="https://www.dehst.de/DE/Themen/nEHS/Verkauf-Versteigerung/Kohlendioxidkostenaufteilungsgesetz/kohlendioxidkostenaufteilungsgesetz_node.html" rel="nofollow noopener noreferrer" target="_blank">maßgeblichen Preis für 2027</a> veröffentlicht, wenn Lieferanten die CO₂-Kosten auf Rechnungen ausweisen. Er wird jährlich neu bestimmt und folgt den Auktionen und dem Markt.</p>
+<table>
+<thead>
+<tr>
+<th>Bioanteil</th>
+<th>CO₂ im Emissionshandel</th>
+<th>CO₂-Kosten netto</th>
+<th>Emissionen mit den Gebäudewerten 2026</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0 %</td>
+<td>235,8 t</td>
+<td>15.327 €</td>
+<td>270 t CO₂-Äq.</td>
+</tr>
+<tr>
+<td>30 %</td>
+<td>165,1 t</td>
+<td>10.729 €</td>
+<td>243 t CO₂-Äq.</td>
+</tr>
+<tr>
+<td>100 %</td>
+<td>0 t</td>
+<td>0 €</td>
+<td>180 t CO₂-Äq.</td>
+</tr>
+</tbody>
+</table>
+<p>Bei 30 Prozent Bioanteil sinken die CO₂-Kosten um rund 4.600 Euro im Jahr, bei vollständiger Umstellung um gut 15.300 Euro. Je Kilowattstunde BioLPG sind das etwa 1,5 Cent netto, je Tonne Gas knapp 196 Euro. Damit haben Sie einen einfachen Prüfwert für jedes Angebot: Bis zu diesem Aufpreis gegenüber fossilem Flüssiggas ist BioLPG kostenneutral, sofern der Lieferant den Vorteil vollständig weitergibt. Lassen Sie sich den CO₂-Anteil im Angebot getrennt ausweisen, sonst können Sie das nicht erkennen.</p>
+<p>Liegt der Aufpreis höher, teilen Sie die verbleibenden Mehrkosten durch die eingesparten Tonnen. Bei einem angenommenen Aufpreis von 4 Cent je kWh bleiben nach Abzug des CO₂-Vorteils rund 2,5 Cent. Auf eine Megawattstunde sind das 25 Euro. Vermeidet das Gas nach Lebenszyklusbilanz etwa 0,2 Tonnen je MWh, kostet Sie die vermiedene Tonne rund 125 Euro. Diese Zahl können Sie neben jede andere Maßnahme legen, vom neuen Dampferzeuger bis zum Nahwärmenetz.</p>
+<p>In die Rechnung gehören auch die gesparten Investitionen. Weil BioLPG chemisch dem bisherigen Gas entspricht, können Tank, Leitungen und Brenner grundsätzlich weiterlaufen. Gerade bei Prozesswärme mit hoher Temperatur ist das ein starkes Argument, denn dort kostet ein Systemwechsel viel Geld und Stillstand. Ablauf und Kostenblöcke haben wir unter <a href="https://planegy.de/blog/lpg-auf-biolpg-umstellen" target="_blank" rel="noopener">LPG auf BioLPG umstellen</a> beschrieben.</p>
+<p>Klären Sie Fördergeld vor der Bestellung. In der Bundesförderung für Energie- und Ressourceneffizienz in der Wirtschaft gilt für fossiles Flüssiggas ein Faktor von <a href="https://www.bafa.de/SharedDocs/Downloads/DE/Energie/eew_infoblatt_co2_faktoren_2025.pdf?__blob=publicationFile&amp;v=6" rel="nofollow noopener noreferrer" target="_blank">0,239 t CO₂ je MWh</a>. Gelieferte Biobrennstoffe wie Biodiesel erkennt das Programm nicht als Energieträgerwechsel an, weil die Einsparung am eigenen Standort entstehen muss. Setzen Sie bei der Förderung daher an der Anlagentechnik an und führen Sie den Brennstoffwechsel in der Wirtschaftlichkeitsrechnung getrennt.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-20616/1798599788700_Rechenbeispiel-1.000-MWh-Flussiggas-im-Jahr.jpeg" alt="Rechenbeispiel: 1.000 MWh Flüssiggas im Jahr"></p>
+<h2 id="ohne-nachweis-zahlt-die-einsparung-nicht" tabindex="-1">Ohne Nachweis zählt die Einsparung nicht</h2>
+<p>Der teuerste Fehler passiert im Büro. Das Gas ist geliefert und verbrannt, der Klimabericht ist fertig, und dann fehlt der Beleg für den Bioanteil. Im Emissionshandel darf der Biomasseanteil nur mit null angesetzt werden, wenn ein anerkannter Nachhaltigkeitsnachweis vorliegt. Führen muss ihn das Unternehmen, das den Brennstoff in Verkehr bringt, in der Regel also Ihr Lieferant. Den Schaden tragen Sie trotzdem, wenn er Ihnen die CO₂-Kosten berechnet.</p>
+<p>Hinter dem Nachweis stehen Mindestwerte. Für Wärme aus Biomasse verlangen die Nachhaltigkeitsregeln <a href="https://www.ufop.de/files/7117/6857/6570/Evaluationsbericht_2024.pdf" rel="nofollow noopener noreferrer" target="_blank">70 bis 80 Prozent Treibhausgasminderung</a> bei Anlagen, die seit 2021 in Betrieb gegangen sind. Für Anlagen ab 2026 gilt die höhere Schwelle. Auch das spricht für Gas aus Reststoffen.</p>
+<p>Physisch muss im Tank kein reines BioLPG liegen. Bei der Massenbilanz wird buchhalterisch verfolgt, wie viel biogenes Gas in die Lieferkette gelangt und wem es zugeteilt wird. Achten Sie darauf, dass dieselbe Menge nur Ihnen zugeordnet ist und der Zeitraum zu Ihrem Berichtsjahr passt.</p>
+<h3 id="pflichten-im-gebaude" tabindex="-1">Pflichten im Gebäude</h3>
+<p>Wer nach dem 29. Juli 2026 eine neue Gas-, Öl- oder Flüssiggasheizung in ein bestehendes Gebäude einbaut, fällt unter die sogenannte Biotreppe. Der Anteil klimafreundlicher Brennstoffe an der Wärme muss ab 2029 mindestens 10 Prozent betragen, ab 2030 mindestens 15, ab 2035 mindestens 30 und ab 2040 mindestens 60 Prozent. Biogenes Flüssiggas ist dafür ausdrücklich anerkannt.</p>
+<p>Ihr Lieferant muss mit der Abrechnung bestätigen, dass die Anforderungen erfüllt sind. In den ersten 15 Jahren nach Inbetriebnahme heben Sie Abrechnungen und Bestätigungen fünf Jahre auf, jeweils ab Lieferung gerechnet. Legen Sie dafür gleich einen festen Ablageort je Gebäude an. In einer Kommune mit Schule, Bauhof und Feuerwehrhaus sucht sonst nach drei Jahren jemand in vier Ämtern.</p>
+<h3 id="klimabericht-und-warmeplanung" tabindex="-1">Klimabericht und Wärmeplanung</h3>
+<p>Ein <a href="https://blog.enerlyticsai.org/blog/heat-decarbonisation-plan" target="_blank" rel="noopener">Dekarbonisierungsplan für die Wärme</a> beginnt mit dem gemessenen Verbrauch jedes Gebäudes, denn ohne diese Basis lässt sich später keine eingesparte Tonne belegen. Danach ordnen Sie die Emissionen zu. In betrieblichen Treibhausgasbilanzen wird biogenes CO₂ aus der Verbrennung üblicherweise getrennt ausgewiesen, während Methan und Lachgas bei den direkten Emissionen (Scope 1) stehen. Die Vorkette gehört zu den indirekten Emissionen in Scope 3. Schreiben Sie Quelle und Fassung jedes Faktors dazu, dann ist die Zahl auch im nächsten Jahr noch nachvollziehbar.</p>
+<p>Für Kommunen ist BioLPG vor allem dort interessant, wo weder Wärmenetz noch Gasnetz hinkommt. Konventionelles Flüssiggas versorgt in Deutschland <a href="https://www.dvfg.de/wp-content/uploads/2026/06/Biogenes_Fluessiggas_in_der_KWP_Website_Positionspapier.pdf" rel="nofollow noopener noreferrer" target="_blank">über 620.000 Haushalte</a> dezentral. In der kommunalen Wärmeplanung sollten Sie solche Ortsteile einzeln betrachten und biogenes Flüssiggas dort als Option mitrechnen, statt den Außenbereich pauschal abzuhandeln. Einen Überblick über die Planungsschritte geben wir auf unserer Seite <a href="https://planegy.de/kommunen" target="_blank" rel="noopener">für Kommunen</a>.</p>
+<h2 id="so-gehen-sie-bei-der-umstellung-vor" tabindex="-1">So gehen Sie bei der Umstellung vor</h2>
+<ol>
+<li>Erfassen Sie den Flüssiggasverbrauch je Anlage für mindestens ein volles Jahr und rechnen Sie ihn auf den Heizwert um. Ein Kilogramm entspricht rund 12,8 kWh. Häufig werden hier Heizwert und Brennwert vermischt, was das Ergebnis um rund neun Prozent verzerrt.</li>
+<li>Legen Sie fest, wofür Sie die Einsparung brauchen: Klimabericht, Gebäudepflicht, CO₂-Kosten oder Kundenanforderung. Davon hängt der richtige Emissionsfaktor ab.</li>
+<li>Vergleichen Sie BioLPG mit den übrigen technischen Möglichkeiten am Standort, auf Basis der Kosten je vermiedener Tonne. Unsere Anlagenkonzeption ist technologieoffen und bezieht Nahwärme, Blockheizkraftwerke und Dampferzeuger ein.</li>
+<li>Klären Sie Genehmigung und Betriebssicherheit, bevor Sie einen Liefertermin zusagen. Zu unseren Leistungen gehören Genehmigungsverfahren für Flüssiggas, Explosionsschutzdokumente und Gefährdungsbeurteilungen.</li>
+<li>Holen Sie Angebote mit gleicher Rohstoffbasis, gleichem Bioanteil und getrennt ausgewiesenen CO₂-Kosten ein. Nur dann sind die Preise vergleichbar.</li>
+<li>Starten Sie mit dem Anteil, den Sie sicher belegen können, und erhöhen Sie ihn planmäßig. 30 Prozent mit lückenlosem Nachweis helfen Ihrer Bilanz mehr als 100 Prozent, die der Prüfer streicht.</li>
+</ol>
+<h2 id="unsere-sicht-biolpg-gehort-in-jede-variantenrechnung" tabindex="-1">Unsere Sicht: BioLPG gehört in jede Variantenrechnung</h2>
+<blockquote>
+<p>Wir halten BioLPG für eine starke Brückentechnologie der Wärmewende. Bestehende Anlagen können weiterlaufen, und die CO₂-Reduktion erreicht bis zu 90 Prozent. Für Betriebe mit Prozesswärme und für Ortsteile ohne Netzanschluss ist das ein Weg, der schnell wirkt.</p>
+<p>Entscheiden sollte die Rechnung für den konkreten Standort. Wir bewerten alle technischen Optionen neutral und bevorzugen weder eigene Produkte noch die Interessen eines Herstellers. Technik, Wirtschaftlichkeit und Regulierung gehören dabei in dieselbe Betrachtung, weil ein guter Emissionswert ohne Genehmigung und Nachweis niemandem hilft.</p>
+<p>Unser Rat: Beginnen Sie mit Rohstoff und Nachweis und verhandeln Sie danach über den Preis. Prüfen Sie parallel, welche Fördermittel zur Anlagentechnik passen.</p>
+<p><em>Alexios Donas</em></p>
+</blockquote>
+<h2 id="ihre-emissionen-und-optionen-prufen-lassen" tabindex="-1">Ihre Emissionen und Optionen prüfen lassen</h2>
+<p>Wenn Sie wissen möchten, was BioLPG an Ihrem Standort einspart, begleiten wir Sie von der Analyse bis zur Umsetzung. PLANEGY verbindet über 20 Jahre Erfahrung im Energiesektor mit technologieoffener Anlagenkonzeption, Genehmigungsbegleitung und der Suche nach passenden Fördermitteln.</p>
+<p><img src="https://csuxjmfbwmkxiegfpljm.supabase.co/storage/v1/object/public/blog-images/organization-20616/1783501985791_planegy.jpg" alt="PLANEGY"></p>
+<p>Einen Überblick finden Sie unter <a href="https://planegy.de/leistungen" target="_blank" rel="noopener">Energieanlagen, Energieträger und Genehmigung</a>. Für die laufende Arbeit an Klimazielen gibt es außerdem unser <a href="https://planegy.de/klimamanager-service" target="_blank" rel="noopener">Klimaschutzmanagement im Abo</a>.</p>
+<h2 id="haufige-fragen-zu-biolpg-emissionen" tabindex="-1">Häufige Fragen zu BioLPG-Emissionen</h2>
+<h3 id="ist-biolpg-co-neutral" tabindex="-1">Ist BioLPG CO₂-neutral?</h3>
+<p>Das CO₂ aus der Verbrennung wird bilanziell mit null angesetzt, weil die Pflanzen es zuvor aufgenommen haben. Über den gesamten Lebenszyklus bleiben Emissionen aus Sammlung, Transport und Herstellung. Je nach Rohstoff liegt die Einsparung gegenüber fossilem Flüssiggas bei bis zu 90 Prozent.</p>
+<h3 id="wie-viel-co-entsteht-je-kilogramm-flussiggas" tabindex="-1">Wie viel CO₂ entsteht je Kilogramm Flüssiggas?</h3>
+<p>Bei der Verbrennung von einem Kilogramm Flüssiggas entstehen rund 3 kg CO₂. Für BioLPG gilt physikalisch praktisch derselbe Wert. Im Emissionshandel zählt der nachgewiesene Bioanteil mit null.</p>
+<h3 id="muss-meine-bestehende-flussiggasheizung-ab-2029-biolpg-nutzen" tabindex="-1">Muss meine bestehende Flüssiggasheizung ab 2029 BioLPG nutzen?</h3>
+<p>Die Biotreppe nach § 43 GModG gilt für Heizungen, die nach dem 29. Juli 2026 neu in ein bestehendes Gebäude eingebaut werden. Eine Anlage, die schon vorher lief, fällt nicht unter diese Vorschrift. Freiwillig können Sie den Bioanteil jederzeit erhöhen und damit CO₂-Kosten und Emissionen senken.</p>
+<h3 id="kann-ich-biolpg-mit-fossilem-flussiggas-mischen" tabindex="-1">Kann ich BioLPG mit fossilem Flüssiggas mischen?</h3>
+<p>Ja, beide Gase sind chemisch identisch und lassen sich in jedem Verhältnis mischen. Für die Bilanz zählt der Bioanteil, den Ihr Lieferant belegt. Vereinbaren Sie ihn als Prozentsatz des Energiegehalts.</p>
+<h2 id="quellen" tabindex="-1">Quellen</h2>
+<ul>
+<li><a href="https://www.heizungsjournal.de/mit-biogenem-fluessiggas-das-klima-schonen_18461" rel="nofollow noopener noreferrer" target="_blank">HeizungsJournal: Mit biogenem Flüssiggas das Klima schonen</a></li>
+<li><a href="https://www.liquidgaseurope.eu/wp-content/uploads/2024/05/2020_BioLPG_qa.pdf" rel="nofollow noopener noreferrer" target="_blank">Liquid Gas Europe: BioLPG, Fragen und Antworten</a></li>
+<li><a href="https://www.umweltbundesamt.at/fileadmin/site/publikationen/rep1048.pdf" rel="nofollow noopener noreferrer" target="_blank">Umweltbundesamt Österreich: THG-Emissionsfaktoren</a></li>
+<li><a href="https://www.umweltbundesamt.de/system/files/medien/11850/publikationen/2026-01/11_2026_CC.pdf" rel="nofollow noopener noreferrer" target="_blank">Umweltbundesamt: Emissionsbilanz erneuerbarer Energieträger</a></li>
+<li><a href="https://www.recht.bund.de/bgbl/1/2026/226/regelungstext.pdf?__blob=publicationFile" rel="nofollow noopener noreferrer" target="_blank">Bundesgesetzblatt 2026 I Nr. 226</a></li>
+<li><a href="https://www.bundesumweltministerium.de/fileadmin/Daten_BMU/Download_PDF/Glaeserne_Gesetze/21._LP/red-iii/Stellungnahmen/Verbaende/bimschg_red_iii_thg_stn_dvfg_bf.pdf" rel="nofollow noopener noreferrer" target="_blank">Deutscher Verband Flüssiggas: Stellungnahme zur Umsetzung der RED III</a></li>
+<li><a href="https://www.dvfg.de/wp-content/uploads/2026/06/Biogenes_Fluessiggas_in_der_KWP_Website_Positionspapier.pdf" rel="nofollow noopener noreferrer" target="_blank">Deutscher Verband Flüssiggas: Biogenes Flüssiggas in der kommunalen Wärmeplanung</a></li>
+<li><a href="https://www.intechopen.com/chapters/1177834" rel="nofollow noopener noreferrer" target="_blank">Sepehri und Alaskari: The Impact of BioLPG’s on Carbon Footprint</a></li>
+<li><a href="https://www.innofuels.de/downloads/2025_Literaturzusammenstellung_Treibhaus.pdf" rel="nofollow noopener noreferrer" target="_blank">innofuels: Literaturzusammenstellung Treibhausgasemissionen</a></li>
+<li><a href="https://www.mdpi.com/2071-1050/14/23/15734" rel="nofollow noopener noreferrer" target="_blank">Menezes et al.: Obtaining bioLPG via the HVO Route in Brazil</a></li>
+<li><a href="https://www.dehst.de/DE/Themen/nEHS/Verkauf-Versteigerung/Kohlendioxidkostenaufteilungsgesetz/kohlendioxidkostenaufteilungsgesetz_node.html" rel="nofollow noopener noreferrer" target="_blank">Deutsche Emissionshandelsstelle: Kohlendioxidkostenaufteilungsgesetz</a></li>
+<li><a href="https://www.bafa.de/SharedDocs/Downloads/DE/Energie/eew_infoblatt_co2_faktoren_2025.pdf?__blob=publicationFile&amp;v=6" rel="nofollow noopener noreferrer" target="_blank">BAFA: Informationsblatt CO₂-Faktoren</a></li>
+<li><a href="https://www.ufop.de/files/7117/6857/6570/Evaluationsbericht_2024.pdf" rel="nofollow noopener noreferrer" target="_blank">Bundesanstalt für Landwirtschaft und Ernährung: Erfahrungsbericht 2024</a></li>
+</ul>
+<h2 id="empfehlungen" tabindex="-1">Empfehlungen</h2>
+<ul>
+<li><a href="https://planegy.de/blog/biolpg-waermewende" target="_blank" rel="noopener">BioLPG: Klimafreundliche Alternative für Bestandsanlagen</a></li>
+<li><a href="https://planegy.de/blog/biolpg-umstellung-heizwerk" target="_blank" rel="noopener">BioLPG-Umstellung im Heizwerk: Technik, Genehmigung, Nachweise</a></li>
+<li><a href="https://planegy.de/blog/biolpg-verfugbarkeit-deutschland" target="_blank" rel="noopener">BioLPG Verfügbarkeit in Deutschland: Was Unternehmen 2026 wissen müssen</a></li>
+<li><a href="https://planegy.de/blog/biolpg-einsatz-industrie" target="_blank" rel="noopener">BioLPG in der Industrie: Prozessenergie und Rohstoff für Bestandsanlagen</a></li>
+</ul>
+    </div>
+    <div class="cta-banner">
+      <h3>Sie haben ein Energieprojekt?</h3>
+      <p>Beschreiben Sie uns kurz Ihre Ausgangssituation. Wir prüfen gemeinsam, ob und wie PLANEGY unterstützen kann.</p>
+      <a href="/kontakt">Projekt besprechen →</a>
+    </div>
+  </article>
+  <aside class="sidebar">
+    <div class="sidebar-card author-card">
+      <div class="author-avatar"><img src="alexios-donas.jpg" alt="Alexios Donas" style="width:100%;height:100%;border-radius:50%;object-fit:cover"></div>
+      <div class="author-name">Alexios Donas</div>
+      <div class="author-role">Energieberater & Gründer PLANEGY<br/>Zertifizierter Kommunaler Wärmemanager & European Energy Manager (EUREM)</div>
+      <a href="/kontakt" class="author-cta">Projekt besprechen</a>
+    </div>
+    <div class="sidebar-card">
+      <h3>📌 Leistungen</h3>
+      <a href="/leistungen" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Alle Leistungen</a>
+      <a href="/kommunen" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Für Kommunen</a>
+      <a href="/stadtwerke" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Für Stadtwerke</a>
+      <a href="/industrie" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Für Industrie &amp; Gewerbe</a>
+    </div>
+    <div class="sidebar-card">
+      <h3>📚 Mehr entdecken</h3>
+      <p style="font-size:.82rem;color:var(--slate);line-height:1.6">Weitere Fachartikel zu Energie, Wärmeplanung und Nachhaltigkeit im PLANEGY Blog.</p>
+      <a href="/blog" style="display:block;margin-top:.8rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Alle Artikel</a>
+    </div>
+  </aside>
+</div>
+
+<footer>
+  <p>
+    <a href="/">Startseite</a>
+    <a href="/leistungen">Leistungen</a>
+    <a href="/projekte">Projekte</a>
+    <a href="/blog">Blog</a>
+    <a href="/impressum">Impressum</a>
+    <a href="/datenschutz">Datenschutz</a>
+    <a href="#cookie-einstellungen" data-consent-settings>Cookie-Einstellungen</a>
+  </p>
+  <p style="margin-top:.8rem">© 2027 PLANEGY – Alexios Donas · Waiblingen</p>
+</footer>
+
+</body>
+</html>
