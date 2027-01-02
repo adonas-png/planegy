@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spitzenlastkonzept fürs Wärmenetz: Auslegung, Technik, Recht – PLANEGY</title>
+  <meta name="description" content="So planen Sie die Spitzenlast im Wärmenetz: Leistung ermitteln, Speicher und Kessel kombinieren, WPG und BEW einhalten. Mit durchgerechnetem Beispiel." />
+  <meta name="author" content="Alexios Donas, PLANEGY" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Spitzenlastkonzept fürs Wärmenetz: Auslegung, Technik, Recht" />
+  <meta property="og:description" content="So planen Sie die Spitzenlast im Wärmenetz: Leistung ermitteln, Speicher und Kessel kombinieren, WPG und BEW einhalten. Mit durchgerechnetem Beispiel." />
+  <meta property="og:image" content="https://planegy.de/assets/og-planegy.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="PLANEGY, Ingenieurbüro für Energieplanung" />
+  <meta property="og:url" content="https://planegy.de/blog/spitzenlastkonzept-warmenetz" />
+  <meta property="og:site_name" content="PLANEGY" />
+  <meta property="og:locale" content="de_DE" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://planegy.de/assets/og-planegy.png" />
+  <link rel="canonical" href="https://planegy.de/blog/spitzenlastkonzept-warmenetz" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "mainEntityOfPage": { "@type": "WebPage", "@id": "https://planegy.de/blog/spitzenlastkonzept-warmenetz" },
+    "headline": "Spitzenlastkonzept fürs Wärmenetz: Auslegung, Technik, Recht",
+    "author": { "@type": "Person", "name": "Alexios Donas" },
+    "publisher": { "@type": "Organization", "name": "PLANEGY", "url": "https://planegy.de" },
+    "datePublished": "2027-01-02",
+    "dateModified": "2027-01-02",
+    "description": "So planen Sie die Spitzenlast im Wärmenetz: Leistung ermitteln, Speicher und Kessel kombinieren, WPG und BEW einhalten. Mit durchgerechnetem Beispiel."
+  }
+  </script>
+  <script src="/assets/consent.js" defer></script>
+  <link rel="stylesheet" href="/assets/fonts.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%231a7fd4'/><text y='.9em' font-size='75' x='12'>⚡</text></svg>" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root { --blue:#1a7fd4; --blue-l:#3b9ae1; --blue-d:#1565b0; --navy:#0d2b5e; --slate:#64748b; --border:#e2e8f0; --off:#f8fafc; }
+    html { scroll-behavior: smooth; }
+    body { font-family:'Inter',sans-serif; color:var(--navy); background:#fff; -webkit-font-smoothing:antialiased; }
+    nav { background:var(--navy); padding:0 5%; display:flex; align-items:center; justify-content:space-between; height:70px; position:sticky; top:0; z-index:100; }
+    .nav-logo { font-family:'DM Sans',sans-serif; font-size:1.4rem; font-weight:800; color:#fff; text-decoration:none; letter-spacing:-.5px; }
+    .nav-logo span { color:var(--blue-l); }
+    .nav-back { font-size:.85rem; color:rgba(255,255,255,.6); text-decoration:none; display:flex; align-items:center; gap:.4rem; transition:color .2s; }
+    .nav-back:hover { color:#fff; }
+    .article-hero { background:linear-gradient(135deg,#0d2b5e,#1a7fd4); padding:70px 5% 60px; position:relative; overflow:hidden; }
+    .article-hero::before { content:"🌡️"; position:absolute; right:8%; top:50%; transform:translateY(-50%); font-size:14rem; opacity:.07; line-height:1; pointer-events:none; }
+    .hero-inner { max-width:860px; margin:0 auto; position:relative; z-index:1; }
+    .breadcrumb { display:flex; align-items:center; gap:.5rem; margin-bottom:1.5rem; font-size:.8rem; }
+    .breadcrumb a { color:rgba(255,255,255,.5); text-decoration:none; }
+    .breadcrumb a:hover { color:rgba(255,255,255,.9); }
+    .breadcrumb span { color:rgba(255,255,255,.3); }
+    .article-cat { display:inline-block; background:#1a7fd4; color:#fff; font-size:.72rem; font-weight:700; padding:.3rem .8rem; border-radius:4px; text-transform:uppercase; letter-spacing:.06em; margin-bottom:1rem; }
+    .article-hero h1 { font-family:'DM Sans',sans-serif; font-size:clamp(1.6rem,3.5vw,2.4rem); font-weight:800; color:#fff; line-height:1.15; letter-spacing:-.02em; margin-bottom:1rem; }
+    .article-meta { display:flex; align-items:center; gap:1.5rem; flex-wrap:wrap; }
+    .article-meta span { font-size:.82rem; color:rgba(255,255,255,.55); }
+    .article-meta strong { color:rgba(255,255,255,.8); }
+    .article-layout { max-width:1100px; margin:0 auto; padding:60px 5% 80px; display:grid; grid-template-columns:1fr 280px; gap:4rem; align-items:start; }
+    .article-body { min-width:0; }
+    .prose h2 { font-family:'DM Sans',sans-serif; font-size:1.4rem; font-weight:800; color:var(--navy); margin:2.5rem 0 .8rem; padding-bottom:.5rem; border-bottom:2px solid var(--blue); display:inline-block; }
+    .prose h3 { font-size:1.05rem; font-weight:700; color:var(--navy); margin:1.5rem 0 .5rem; }
+    .prose p { font-size:.97rem; color:#374151; line-height:1.85; margin-bottom:1rem; }
+    .prose ul,.prose ol { padding-left:1.5rem; margin-bottom:1rem; }
+    .prose li { font-size:.95rem; color:#374151; line-height:1.75; margin-bottom:.4rem; }
+    .prose strong { color:var(--navy); font-weight:700; }
+    .prose a { color:var(--blue); text-decoration:none; }
+    .prose a:hover { text-decoration:underline; }
+    .prose table { width:100%; border-collapse:collapse; margin:1.5rem 0; font-size:.88rem; }
+    .prose th { background:var(--navy); color:#fff; padding:.75rem 1rem; text-align:left; font-weight:600; }
+    .prose td { padding:.65rem 1rem; border-bottom:1px solid var(--border); color:#374151; }
+    .prose tr:nth-child(even) td { background:var(--off); }
+    .sidebar { position:sticky; top:90px; }
+    .sidebar-card { background:var(--off); border:1px solid var(--border); border-radius:14px; padding:1.5rem; margin-bottom:1.2rem; }
+    .sidebar-card h3 { font-family:'DM Sans',sans-serif; font-size:.95rem; font-weight:800; color:var(--navy); margin-bottom:1rem; }
+    .author-card { text-align:center; }
+    .author-avatar { width:70px; height:70px; border-radius:50%; background:linear-gradient(135deg,var(--navy),var(--blue)); display:flex; align-items:center; justify-content:center; font-size:2rem; margin:0 auto 1rem; }
+    .author-name { font-weight:700; font-size:.92rem; color:var(--navy); }
+    .author-role { font-size:.78rem; color:var(--slate); margin-top:.2rem; }
+    .author-cta { display:block; margin-top:1rem; background:var(--blue); color:#fff; text-decoration:none; padding:.6rem; border-radius:8px; font-size:.82rem; font-weight:700; text-align:center; transition:background .2s; }
+    .author-cta:hover { background:var(--blue-d); }
+    .cta-banner { background:linear-gradient(135deg,var(--navy),#1a4a8a); border-radius:16px; padding:2.5rem; margin-top:3rem; text-align:center; }
+    .cta-banner h3 { font-family:'DM Sans',sans-serif; font-size:1.2rem; font-weight:800; color:#fff; margin-bottom:.5rem; }
+    .cta-banner p { color:rgba(255,255,255,.6); font-size:.88rem; margin-bottom:1.2rem; }
+    .cta-banner a { background:var(--blue); color:#fff; text-decoration:none; padding:.75rem 1.5rem; border-radius:10px; font-weight:700; font-size:.9rem; display:inline-block; transition:background .2s; }
+    .cta-banner a:hover { background:var(--blue-d); }
+    footer { background:var(--navy); padding:30px 5%; text-align:center; }
+    footer p { font-size:.82rem; color:rgba(255,255,255,.4); }
+    footer a { color:rgba(255,255,255,.5); text-decoration:none; margin:0 .7rem; }
+    footer a:hover { color:var(--blue-l); }
+    @media(max-width:900px) { .article-layout { grid-template-columns:1fr; } .sidebar { position:static; } }
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="/" class="nav-logo">PLAN<span>EGY</span></a>
+  <a href="/blog" class="nav-back">← Zurück zum Blog</a>
+</nav>
+
+<div class="article-hero">
+  <div class="hero-inner">
+    <div class="breadcrumb">
+      <a href="/">Startseite</a>
+      <span>/</span>
+      <a href="/blog">Blog</a>
+      <span>/</span>
+      <span style="color:rgba(255,255,255,.7)">Spitzenlastkonzept fürs Wärmenetz: Auslegung, Technik, Recht</span>
+    </div>
+    <div class="article-cat">Wärmeplanung</div>
+    <h1>Spitzenlastkonzept fürs Wärmenetz: Auslegung, Technik, Recht</h1>
+    <div class="article-meta">
+      <span>📅 <strong>Januar 2027</strong></span>
+      <span>⏱ <strong>14 Min. Lesezeit</strong></span>
+      <span>👤 <strong>Alexios Donas</strong>, PLANEGY</span>
+    </div>
+  </div>
+</div>
+
+<div class="article-layout">
+  <article class="article-body">
+    <div class="prose">
+      
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-20616/1798702299868_Heizwerk-versorgt-ein-Warmenetz-im-Winter.jpeg" alt="Ein Heizwerk versorgt im Winter ein Wärmenetz."></p>
+<p>Ein Spitzenlastkonzept legt fest, welche Anlagen Ihr Wärmenetz an den kältesten Tagen versorgen, wie groß sie sein müssen und mit welcher Energie sie laufen. Es geht um wenige Stunden im Jahr, aber um viel Leistung: In der Berliner Fernwärme liefern Spitzenlastanlagen <a href="https://www.bew.berlin/binaries/content/assets/website/downloads/dekarbonisierungsfahrplan-fur-die-warmenetze.pdf" rel="nofollow noopener noreferrer" target="_blank">rund 5 % der Jahreswärme und müssen fast 50 % der Höchstleistung stellen</a>. Wer diese Hälfte erst am Ende plant, zahlt für zu große Kessel oder gefährdet die Förderung. Deshalb sollten Technik, Brennstoff, Genehmigung und Fördermittel von Anfang an gemeinsam und ohne Vorfestlegung auf ein Produkt bewertet werden. So arbeiten wir bei PLANEGY.</p>
+<div data-blg-cta="after_tldr" data-blg-cta-layout="split" style="margin:28px 0;font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;box-sizing:border-box;"><div style="border-radius:26px;padding:min(22px,3.2vw);background:radial-gradient(circle at 100% 0%,#d6e8f7 0 150px,rgba(255,255,255,0) 151px),radial-gradient(circle at 0% 100%,#d6e8f7 0 130px,rgba(255,255,255,0) 131px),linear-gradient(180deg,#e4f0fa 0%,#f1f7fc 100%);"><div style="background:#ffffff;border-radius:18px;box-shadow:0 12px 34px rgba(0,0,0,0.13);overflow:hidden;"><div style="display:flex;flex-wrap:wrap;"><div style="flex:1 0 36%;min-width:220px;box-sizing:border-box;padding:30px 76px 30px 26px;color:#ffffff;background:linear-gradient(104deg,#0c3c65 0%,#07233a 82%,rgba(0,0,0,0) 82.15%);"><div style="margin:0 0 14px;"><span style="display:inline-block;max-width:100%;box-sizing:border-box;border-radius:999px;padding:6px 13px;font-size:12px;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;line-height:1.3;background:#ffffff;color:#0f4b7e;">PLANEGY</span></div><div style="font-size:12px;opacity:0.75;">planegy.de</div></div><div style="flex:999 1 300px;min-width:0;padding:30px 28px;"><div style="font-size:23px;font-weight:800;line-height:1.2;letter-spacing:-0.01em;color:#1f2937;margin:0;">Spitzenlast ganzheitlich planen</div><div style="font-size:15px;line-height:1.55;color:#64748b;margin:0 0 22px;">PLANEGY bewertet Technologien neutral und unterstützt bei Energielösungen, Genehmigungsverfahren und Fördermitteln, von der Analyse bis zur Umsetzung.</div><a href="https://planegy.de/leistungen" style="display:inline-flex;align-items:center;gap:9px;border-radius:10px;font-weight:700;font-size:15px;text-decoration:none;padding:13px 22px 13px 26px;background:#1A7FD4;color:#ffffff;">Energieträger<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="display:block;flex:0 0 auto;"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a></div></div></div></div></div>
+<h2 id="kurz-gesagt" tabindex="-1">Kurz gesagt</h2>
+<ul>
+<li>Grundlage jeder Auslegung ist die Jahresdauerlinie, also die nach Größe sortierte Wärmeleistung aller Stunden eines Jahres.</li>
+<li>Ein Wärmespeicher fängt Morgenspitzen ab. Für eine mehrtägige Kältewelle brauchen Sie zusätzlich gesicherte Erzeugerleistung.</li>
+<li>Neue Wärmenetze müssen mindestens 65 % erneuerbare Wärme oder unvermeidbare Abwärme einspeisen. Für die Bundesförderung sind es 75 %, und fossile Kessel dürfen höchstens 10 % beitragen.</li>
+<li>Spitzenlast und Reserve sind zwei Aufgaben. Rechnen Sie den Ausfall des größten Erzeugers am kältesten Tag immer mit.</li>
+<li>Klären Sie den Brennstoff vor der Kesselgröße, denn an ihm hängen Genehmigung, Förderfähigkeit und CO₂-Bilanz.</li>
+</ul>
+<h2 id="inhaltsverzeichnis" tabindex="-1">Inhaltsverzeichnis</h2>
+<ul>
+<li><a href="#warum-wenige-kalte-tage-das-ganze-netz-pragen">Warum wenige kalte Tage das ganze Netz prägen</a></li>
+<li><a href="#die-spitzenleistung-richtig-ermitteln">Die Spitzenleistung richtig ermitteln</a></li>
+<li><a href="#ein-beispiel-mit-120-anschlussen">Ein Beispiel mit 120 Anschlüssen</a></li>
+<li><a href="#welche-technik-die-spitze-abdeckt">Welche Technik die Spitze abdeckt</a></li>
+<li><a href="#gesetz-forderung-und-genehmigung-zusammen-denken">Gesetz, Förderung und Genehmigung zusammen denken</a></li>
+<li><a href="#die-kosten-der-spitze-ehrlich-rechnen">Die Kosten der Spitze ehrlich rechnen</a></li>
+<li><a href="#unsere-sicht-erst-die-last-dann-das-gerat">Unsere Sicht: erst die Last, dann das Gerät</a></li>
+<li><a href="#ihr-spitzenlastkonzept-mit-planegy">Ihr Spitzenlastkonzept mit PLANEGY</a></li>
+<li><a href="#haufige-fragen">Häufige Fragen</a></li>
+<li><a href="#quellen">Quellen</a></li>
+</ul>
+<h2 id="warum-wenige-kalte-tage-das-ganze-netz-pragen" tabindex="-1">Warum wenige kalte Tage das ganze Netz prägen</h2>
+<p>Ein Januarmorgen, minus zwölf Grad, kurz nach sechs: Die Heizungen kommen aus der Nachtabsenkung, in den Wohnungen läuft die Dusche, die Schule heizt vor. Für diesen Moment muss das Netz ausgelegt sein, auch wenn er nur selten eintritt.</p>
+<p>Planer teilen den Wärmebedarf deshalb in Lastbereiche. In Berlin laufen Grundlastanlagen <a href="https://www.bew.berlin/binaries/content/assets/website/downloads/dekarbonisierungsfahrplan-fur-die-warmenetze.pdf" rel="nofollow noopener noreferrer" target="_blank">mehr als 6.000 Vollbenutzungsstunden im Jahr, Mittellastanlagen meist 1.500 bis 6.000 und Spitzenlastanlagen einige Hundert Stunden</a>. Vollbenutzungsstunden geben an, wie lange eine Anlage mit voller Leistung laufen müsste, um ihre Jahreswärme zu erzeugen. Eine internationale Auswertung kommt auf <a href="https://www.iea-dhc.org/fileadmin/documents/Annex_XIV/IEA_DHC_XIV-04_RE-PEAK_summary.pdf" rel="nofollow noopener noreferrer" target="_blank">im Median rund 200 Stunden Spitzenlast pro Jahr, mit einer Spanne von 50 bis 1.250 Stunden</a>. Ein Wert aus dem Nachbarort taugt also höchstens zur Plausibilitätsprüfung.</p>
+<p>Wirtschaftlich folgt daraus eine klare Arbeitsteilung. Anlagen mit hohen Anschaffungs- und niedrigen Betriebskosten, etwa Großwärmepumpen oder Abwärmenutzung, sollen möglichst durchlaufen. Für die Spitze zählen niedrige Investitionskosten, schnelle Regelbarkeit und hohe Verfügbarkeit. Eine Großwärmepumpe allein auf den kältesten Tag auszulegen, halten wir in den meisten Netzen für den teuersten Weg: Ein großer Teil der Investition steht dann fast das ganze Jahr still.</p>
+<h2 id="die-spitzenleistung-richtig-ermitteln" tabindex="-1">Die Spitzenleistung richtig ermitteln</h2>
+<p>Hier entstehen die teuersten Fehler. Oft werden die Nennleistungen aller alten Heizkessel addiert und mit einem Sicherheitszuschlag versehen. Alte Kessel sind aber häufig überdimensioniert, und nie ziehen alle Kunden gleichzeitig ihre volle Leistung. Besser ist diese Reihenfolge.</p>
+<h3 id="bedarf-und-lastprofile-erfassen" tabindex="-1">1. Bedarf und Lastprofile erfassen</h3>
+<p>Sammeln Sie Verbrauchsdaten je Gebäude, am besten über mehrere Jahre, und bereinigen Sie sie um die Witterung. Für Großabnehmer wie Schwimmbad, Klinik oder Produktionsbetrieb brauchen Sie stündliche Werte. Ein Betrieb mit Prozesswärme verändert die Lastkurve stärker als dreißig Einfamilienhäuser. Kommunen können dabei auf ihrer Wärmeplanung aufbauen, denn eine saubere <a href="https://planegy.de/blog/warmebedarfsanalyse-kommune" target="_blank" rel="noopener">Wärmebedarfsanalyse der Kommune</a> liefert einen großen Teil der Ausgangsdaten. Prüfen Sie auch geplante Sanierungen und spätere Anschlüsse, weil beide die Spitze verschieben.</p>
+<h3 id="gleichzeitigkeit-ansetzen" tabindex="-1">2. Gleichzeitigkeit ansetzen</h3>
+<p>Der Gleichzeitigkeitsfaktor beschreibt, welcher Teil der bestellten Leistung tatsächlich zur selben Zeit abgerufen wird. Bei 10 bis 20 Abnehmern liegt er <a href="https://www.qmholzheizwerke.ch/_Resources/Persistent/06fc7270659af7ca306710f7fe89ffec06b6acc9/20261102_PHB-QMH_2026_D_def.pdf" rel="nofollow noopener noreferrer" target="_blank">bei etwa 95 %, bei mehr als 100 Abnehmern bei ungefähr 60 %</a>. Die Werte streuen je nach Kundenstruktur, und dauerhafte Prozesswärme erhöht sie. Vorsicht bei Netzen im Aufbau: Im ersten Bauabschnitt mit 15 Häusern gilt noch nicht der Faktor des fertigen Netzes. Rechnen Sie auch nicht doppelt. Wer bereits mit Tagesmittelwerten der Leistung arbeitet, hat einen Teil des Effekts schon berücksichtigt.</p>
+<h3 id="netzverluste-und-temperaturen-erganzen" tabindex="-1">3. Netzverluste und Temperaturen ergänzen</h3>
+<p>Zur Leistung der Kunden kommen die Wärmeverluste der Leitungen. Sie fallen das ganze Jahr an und hängen stark an den Temperaturen. Bei Heißwassernetzen liegt die Vorlauftemperatur im Winter <a href="https://www.lfu.bayern.de/publikationen/get_pdf.htm?art_nr=lfu_klima_00152" rel="nofollow noopener noreferrer" target="_blank">bei mindestens 75 bis 85 °C, bei kalten Nahwärmenetzen bei 25 bis 45 °C</a>. Im warmen Netz muss der Spitzenlasterzeuger also neben der Menge auch das Temperaturniveau liefern. Bevor Sie zusätzliche Leistung kaufen, lohnt der Blick auf Rücklauftemperatur, Dämmung und Hydraulik, denn <a href="https://planegy.de/blog/warmenetz-verluste-reduzieren" target="_blank" rel="noopener">geringere Verluste im Wärmenetz</a> senken den Bedarf dauerhaft.</p>
+<h3 id="jahresdauerlinie-zeichnen-und-aufteilen" tabindex="-1">4. Jahresdauerlinie zeichnen und aufteilen</h3>
+<p>Sortieren Sie alle 8.760 Stundenwerte absteigend. Links steht die kurze, steile Spitze, rechts der flache Sommerbedarf für Warmwasser und Verluste. Als erste Orientierung nennt der Leitfaden Nahwärme von Fraunhofer UMSICHT <a href="https://www.umsicht.fraunhofer.de/content/dam/umsicht/de/dokumente/kompetenz/energie/leitfaden-nahwaerme.pdf" rel="nofollow noopener noreferrer" target="_blank">einen Grundlastanteil von 10 bis 40 % der Höchstleistung, der 60 bis 80 % der Jahreswärme abdeckt</a>. Der Leitfaden stammt von 1998. Für heutige Förder- und Klimavorgaben muss der Grundlastanteil oft höher liegen, wie das folgende Beispiel zeigt.</p>
+<h2 id="ein-beispiel-mit-120-anschlussen" tabindex="-1">Ein Beispiel mit 120 Anschlüssen</h2>
+<p>Die folgenden Zahlen sind ein vereinfachtes Rechenbeispiel mit angenommenen Deckungsanteilen. Ein Ort plant ein Netz mit 120 Anschlüssen und zusammen 3.000 kW Anschlussleistung. Bei 60 % Gleichzeitigkeit bleiben 1.800 kW, mit 200 kW Netzverlusten sind es 2.000 kW. Der Jahresbedarf ab Heizzentrale liegt bei 5.000 MWh.</p>
+<table>
+<thead>
+<tr>
+<th>Variante</th>
+<th>Erneuerbare Grundlast</th>
+<th>Spitzenlastkessel</th>
+<th>Wärme aus dem Kessel</th>
+<th>Anteil am Jahr</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A: knappe Grundlast</td>
+<td>800 kW</td>
+<td>1.200 kW</td>
+<td>1.000 MWh</td>
+<td>20 %</td>
+</tr>
+<tr>
+<td>B: größere Grundlast</td>
+<td>1.200 kW</td>
+<td>800 kW</td>
+<td>500 MWh</td>
+<td>10 %</td>
+</tr>
+<tr>
+<td>C: wie B, mit Speicher</td>
+<td>1.200 kW</td>
+<td>800 kW</td>
+<td>300 MWh</td>
+<td>6 %</td>
+</tr>
+</tbody>
+</table>
+<p>Variante A sieht zunächst solide aus. Mit 80 % erneuerbarer Wärme erfüllt sie die gesetzliche Quote für neue Netze. Mit einem fossilen Kessel verfehlt sie trotzdem die Bundesförderung, weil 20 % Kesselwärme doppelt so viel sind wie dort erlaubt. Variante B liegt rechnerisch genau auf der Grenze. Ein kalter Winter oder zwei Wochen Stillstand der Wärmepumpe reichen, um sie zu überschreiten. Erst Variante C hat Luft.</p>
+<p>Der Kessel wird in Variante C übrigens nicht kleiner, und das ist Absicht. Ein Speicher mit 4 MWh kann die fehlenden 800 kW fünf Stunden lang liefern. Das reicht für die Morgenspitze, danach muss er wieder geladen werden. In einer Frostwoche liegt der Bedarf aber auch nachts so hoch, dass dafür kaum Leistung übrig ist. Bei 30 Kelvin Temperaturunterschied zwischen oben und unten entsprechen 4 MWh rund 115 Kubikmetern Wasser. Bei nur 20 Kelvin wären es gut 170 Kubikmeter, weshalb niedrige Rücklauftemperaturen auch beim Speicher Geld sparen.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-20616/1798702299097_Gro-er-Pufferspeicher-in-einer-kommunalen-Heizzentrale.jpeg" alt="Großer Pufferspeicher in einer kommunalen Heizzentrale."></p>
+<p>Bleibt die Reserve. Fällt am kältesten Tag die 1.200-kW-Grundlastanlage aus, stehen nur noch 800 von 2.000 kW bereit. Wird die Grundlast auf zwei Module mit je 600 kW verteilt, fehlen beim Ausfall eines Moduls nur 600 kW. Diese Lücke lässt sich mit einem zweiten Kessel oder einem Anschluss für eine mobile Heizzentrale schließen. Die Stadtwerke Flensburg halten <a href="https://www.stadtwerke-flensburg.de/fileadmin/user_upload/PDFs/1.3_Foerdepost/Expertengremium_Trafoplan.pdf" rel="nofollow noopener noreferrer" target="_blank">vier Heizwerke zugleich für besonders kalte Tage und als Schadensreserve</a> vor. Im Förderrecht müssen Sie beides sauber trennen: Als Besicherung gilt nur, was <a href="https://www.bafa.de/SharedDocs/Downloads/DE/Energie/bew_merkblatt_3_1.pdf?__blob=publicationFile&amp;v=7" rel="nofollow noopener noreferrer" target="_blank">ausschließlich bei Ausfall, Wartung oder Instandhaltung</a> läuft.</p>
+<h2 id="welche-technik-die-spitze-abdeckt" tabindex="-1">Welche Technik die Spitze abdeckt</h2>
+<p>Heute übernehmen noch überwiegend fossile Kessel diese Aufgabe. Für den Umstieg bevorzugen Netzbetreiber <a href="https://www.iea-dhc.org/fileadmin/documents/Annex_XIV/IEA_DHC_XIV-04_RE-PEAK_summary.pdf" rel="nofollow noopener noreferrer" target="_blank">Wärmespeicher und Laststeuerung, meist in Kombination</a>. Das deckt sich mit der technischen Logik: Zuerst wird die Spitze gesenkt, dann der verbleibende Rest mit einem regelbaren Erzeuger abgesichert.</p>
+<table>
+<thead>
+<tr>
+<th>Baustein</th>
+<th>Passt besonders gut</th>
+<th>Vor der Entscheidung klären</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wärmespeicher</td>
+<td>bei kurzen Spitzen am Morgen und Abend</td>
+<td>Platz, Temperaturunterschied, Ladeleistung</td>
+</tr>
+<tr>
+<td>Laststeuerung</td>
+<td>bei Schulen, Gewerbe und großen Wohnanlagen</td>
+<td>Regelung der Übergabestationen, Vertrag mit den Kunden</td>
+</tr>
+<tr>
+<td>Kessel mit BioLPG</td>
+<td>bei mehrtägiger Kälte und Standorten ohne Gasnetz</td>
+<td>Tankstandort, Liefervertrag, Nachweise, Anrechnung</td>
+</tr>
+<tr>
+<td>Holz- oder Pelletkessel</td>
+<td>bei längeren Laufzeiten und regionalem Brennstoff</td>
+<td>Lagerfläche, Emissionen, Mindestlast</td>
+</tr>
+<tr>
+<td>Elektrokessel</td>
+<td>bei starkem Netzanschluss und günstigen Stromstunden</td>
+<td>Anschlussleistung, Netzentgelte, Strompreis im Winter</td>
+</tr>
+<tr>
+<td>Vorhandener Gas- oder Ölkessel</td>
+<td>als Übergang im Bestandsnetz</td>
+<td>Restlaufzeit, Umrüstung, Ausstieg bis Ende 2044</td>
+</tr>
+</tbody>
+</table>
+<p>Für die meisten kleineren und mittleren Netze würden wir mit einer Kombination aus Speicher und Kessel in die Prüfung gehen. Der Speicher hält die Grundlastanlage gleichmäßig am Laufen, der Kessel sichert die Frostwoche. Wie viel Volumen sinnvoll ist, hängt von Erzeuger, Temperaturen und Lastprofil ab. Wer <a href="https://planegy.de/blog/warmespeicher-dimensionierung" target="_blank" rel="noopener">Wärmespeicher richtig dimensionieren</a> will, sollte deshalb mit Stundenwerten rechnen und einen pauschalen Literwert nur als Startpunkt nehmen.</p>
+<p>BioLPG, also Flüssiggas aus biogenen Rohstoffen, ist für diese Rolle interessant, weil es im Tank vor Ort lagert und genau dann verfügbar ist, wenn es kalt wird. Wir setzen es in unserer Beratung als Brückentechnologie an und rechnen mit einer CO₂-Reduktion von bis zu 90 %. Bei wenigen Hundert Betriebsstunden fällt ein höherer Brennstoffpreis zudem weniger ins Gewicht als bei einer Anlage, die das ganze Jahr läuft.</p>
+<p>Beim Elektrokessel entscheidet der Stromanschluss. An windigen Tagen kann er günstigen Strom in Wärme verwandeln. An einem windstillen Januarmorgen treffen dagegen hohe Wärmelast und knapper Strom zusammen, und die Wärmepumpen im selben Netz ziehen gleichzeitig Leistung. Fragen Sie den Netzbetreiber früh nach der verfügbaren Anschlussleistung.</p>
+<p>Wie eine große Lösung aussehen kann, zeigt die Machbarkeitsuntersuchung zur Rechenzentrumsabwärme in Eschborn: <a href="https://www.eschborn.de/fileadmin/eschborn/Bilder/Tourismus/klimaschutz/Kommunale_W%C3%A4rmeplanung/MBS_Abwaerme-Rechenzentren-Eschborn-Frankfurt-LEA.pdf" rel="nofollow noopener noreferrer" target="_blank">drei Großwärmepumpen mit je 12,3 MW liefern 97,5 % der Wärme, dazu kommen ein Speicher mit 2.400 m³ und zwei Gaskessel mit je 10 MW für die Spitze</a>. Gegenüber Gas- und Ölheizungen sinken die CO₂-Emissionen dort im Mittel um knapp 80 %. Die Kessel stehen also mit viel Leistung bereit und tragen wenig zur Jahresmenge bei.</p>
+<h2 id="gesetz-forderung-und-genehmigung-zusammen-denken" tabindex="-1">Gesetz, Förderung und Genehmigung zusammen denken</h2>
+<p>Die Regeln greifen ineinander, werden aber oft von verschiedenen Stellen bearbeitet. Genau dort verlieren Projekte Zeit: Der Kessel ist bestellt, dann stellt sich heraus, dass der Brennstoff die Förderquote sprengt.</p>
+<h3 id="was-das-warmeplanungsgesetz-verlangt" tabindex="-1">Was das Wärmeplanungsgesetz verlangt</h3>
+<p>Das Wärmeplanungsgesetz (WPG) wurde zuletzt im Dezember 2026 geändert. Die Klimaziele für Netze blieben bestehen: Jedes Wärmenetz braucht ab 2030 mindestens 30 % und ab 2040 mindestens 80 % Wärme aus erneuerbaren Energien oder unvermeidbarer Abwärme, spätestens Ende 2044 dann 100 %. Für neue Netze gelten seit März 2025 mindestens 65 %. Ein neuer fossiler Spitzenlastkessel hat damit ein festes Enddatum, das in die Abschreibung gehört.</p>
+<p><img src="https://media.ai-fast-cdn.com/blog-images/organization-20616/1798702323577_Zeitachse-der-Klimaziele-fur-Warmenetze.jpeg" alt="Zeitachse der Klimaziele für Wärmenetze"></p>
+<p>Für Industriebetriebe ist eine Ausnahme wichtig: Die 30-%-Stufe gilt nicht für Netze, die nahezu ausschließlich Unternehmen des Produzierenden Gewerbes versorgen. Die späteren Stufen bleiben.</p>
+<p>Kommunen bis 15.000 Einwohner können seit der Novelle ein vereinfachtes Verfahren wählen, die <a href="https://www.energiewechsel.de/KAENEF/Redaktion/DE/FAQ/Waermeplanung/faq-waermeplanung-wpg.html" rel="nofollow noopener noreferrer" target="_blank">kleine Wärmeplanung mit Frist bis Ende 2028</a>. Dabei werden mögliche Netzgebiete als Prüfgebiete ausgewiesen. Eine erste Abschätzung der Spitzenlast sollte schon hier erfolgen, weil sie über Flächenbedarf und Standort der Heizzentrale mitentscheidet. Wie sich das in den Gesamtprozess einfügt, steht in unserem <a href="https://planegy.de/blog/kommunale-warmeplanung-leitfaden-fur-kommunen-2026" target="_blank" rel="noopener">Leitfaden zur kommunalen Wärmeplanung</a>.</p>
+<h3 id="was-die-bundesforderung-verlangt" tabindex="-1">Was die Bundesförderung verlangt</h3>
+<p>Die Bundesförderung für effiziente Wärmenetze (BEW) ist strenger als das Gesetz. Neue Netze müssen mindestens 17 Gebäude oder 101 Wohneinheiten versorgen und <a href="https://www.bafa.de/SharedDocs/Downloads/DE/Energie/bew_merkblatt_3_1.pdf?__blob=publicationFile&amp;v=7" rel="nofollow noopener noreferrer" target="_blank">75 % erneuerbare Wärme oder Abwärme nutzen, fossile Gas- und Ölkessel dürfen höchstens 10 % der Jahreswärme liefern</a>. Mit fossilen KWK-Anlagen, die zugleich Strom und Wärme erzeugen, sind zusammen maximal 25 % erlaubt. Auch Spitzenlastanlagen, die selbst keine Förderung bekommen, müssen bis 2045 treibhausgasneutral sein.</p>
+<p>Gefördert werden <a href="https://www.bafa.de/DE/Energie/Energieeffizienz/Waermenetze/Effiziente_Waermenetze/effiziente_waermenetze.html" rel="nofollow noopener noreferrer" target="_blank">40 % der anerkannten Ausgaben, begrenzt auf die Wirtschaftlichkeitslücke</a>, also den Betrag, ohne den sich das Projekt nicht rechnen würde. Wärmespeicher, Wärmepumpen und Biomassekessel gehören bei Bestandsnetzen zu den förderfähigen Einzelmaßnahmen. Voraussetzung ist ein Transformationsplan. Dessen Erstellung wird seit April 2026 nicht mehr bezuschusst, das gehört also ins Budget.</p>
+<p>Prüfen Sie bei jedem Brennstoff außerdem, wie er im Antrag zählt. Wärme aus nicht förderfähigen Quellen darf im Jahresmittel <a href="https://www.bdew.de/energie/bew-antraege-ab-01042026-bafa-merkblatt-bringt-klarheit/" rel="nofollow noopener noreferrer" target="_blank">grundsätzlich nur bis zu 10 Prozent</a> einbezogen werden. Mit einem schlanken Spitzenlastanteil wie in Variante C bleibt dafür Spielraum.</p>
+<h3 id="was-die-genehmigung-verlangt" tabindex="-1">Was die Genehmigung verlangt</h3>
+<p>Entscheidend ist die Feuerungswärmeleistung, also die mit dem Brennstoff zugeführte Leistung. Kessel für Erdgas, Flüssiggas oder leichtes Heizöl brauchen ab 20 MW eine immissionsschutzrechtliche Genehmigung, Kessel für naturbelassenes Holz schon ab 1 MW. Auch Motoren und Gasturbinen mit Gas oder Heizöl liegen ab 1 MW in der Genehmigungspflicht. Der Brennstoff kann das Verfahren also völlig verändern, obwohl die Wärmeleistung gleich bleibt.</p>
+<p>Ab 1 MW muss der Betreiber die Anlage zudem vor der Inbetriebnahme bei der Behörde anzeigen. Das gilt <a href="https://www.berlin.de/sen/uvk/umwelt/industrie-und-gewerbeanlagen/44-bimschv/" rel="nofollow noopener noreferrer" target="_blank">auch für Spitzenlastanlagen mit höchstens 300 Betriebsstunden im Jahr</a>. Mehrere kleine Kessel können gemeinsam als eine Anlage zählen. Bei Flüssiggas kommen die Anforderungen an Lagerung und Explosionsschutz hinzu. Wir begleiten diese Verfahren und erstellen auch die zugehörigen Explosionsschutzdokumente.</p>
+<h2 id="die-kosten-der-spitze-ehrlich-rechnen" tabindex="-1">Die Kosten der Spitze ehrlich rechnen</h2>
+<p>Ein Spitzenlastkessel wirkt im Angebot günstig, weil sein Preis je Kilowatt niedrig ist. Aussagekräftig wird er erst je gelieferter Megawattstunde. Angenommen, Kapital und Wartung kosten 40.000 € im Jahr: Bei 500 MWh sind das 80 € je MWh, bei 300 MWh schon rund 133 €, jeweils ohne Brennstoff. Das spricht trotzdem nicht gegen Variante C, denn der Speicher spart Brennstoff und CO₂ und sichert den Förderabstand. Vergleichen Sie deshalb immer die Jahreskosten des gesamten Netzes und nie die eines einzelnen Geräts.</p>
+<p>Für diesen Vergleich empfiehlt das bayerische Landesamt für Umwelt <a href="https://www.lfu.bayern.de/publikationen/get_pdf.htm?art_nr=lfu_klima_00152" rel="nofollow noopener noreferrer" target="_blank">die dynamische Annuitätenmethode nach VDI 2067</a>. Sie verteilt Investitionen samt Zinsen auf gleiche Jahresbeträge und addiert Brennstoff und Betrieb. Wie stark allein der Zins wirkt, zeigt wieder Eschborn: Mit Förderung kostet die Wärme dort 105 € je MWh bei 3 % Zins und 118 € bei 9 %.</p>
+<p>Rechnen Sie mindestens drei Fälle durch: einen durchschnittlichen Winter, einen sehr kalten Winter und den längeren Ausfall der größten Grundlastanlage. Variieren Sie dazu Strompreis, Brennstoffpreis und Anschlussquote. Eine Lösung, die nur im Durchschnittsjahr gewinnt, würden wir nicht bauen.</p>
+<h2 id="unsere-sicht-erst-die-last-dann-das-gerat" tabindex="-1">Unsere Sicht: erst die Last, dann das Gerät</h2>
+<blockquote>
+<p>Wir halten es für einen Fehler, ein Wärmenetz vom Lieblingsgerät her zu planen. Wer mit der Wärmepumpe, dem Holzkessel oder dem Blockheizkraftwerk beginnt, sucht für die Spitze am Ende nur noch einen Lückenfüller. Wir beginnen bei der Last und vergleichen dann alle technischen Optionen neutral, ohne eigene Produkte und ohne Herstellerinteressen.</p>
+<p>Technologieoffen heißt für uns auch, Brücken zu nutzen. BioLPG kann in der Spitzenlast viel CO₂ einsparen, während die Grundlast Schritt für Schritt auf Umweltwärme und Abwärme umgestellt wird. Ein Netz muss am ersten Betriebstag sicher heizen und zugleich einen glaubwürdigen Weg zur Klimaneutralität haben.</p>
+<p>Technik, Wirtschaftlichkeit und Genehmigung gehören dabei auf einen Tisch. Eine Variante, die sich rechnet, aber nicht genehmigt oder gefördert wird, hilft keiner Kommune und keinem Betrieb.</p>
+<p><em>Alexios Donas</em></p>
+</blockquote>
+<h2 id="ihr-spitzenlastkonzept-mit-planegy" tabindex="-1">Ihr Spitzenlastkonzept mit PLANEGY</h2>
+<p>Mit über 20 Jahren Erfahrung im Energiesektor begleiten wir Kommunen, Unternehmen und Energieversorger von der Analyse bis zur Umsetzung. Dazu gehören die kommunale Wärmeplanung nach WPG, die <a href="https://planegy.de/leistungen" target="_blank" rel="noopener">Konzeption von Energieanlagen</a> wie Nahwärmesystemen, BHKW und BioLPG-Anlagen sowie die Genehmigungsverfahren.</p>
+<p><img src="https://csuxjmfbwmkxiegfpljm.supabase.co/storage/v1/object/public/blog-images/organization-20616/1783501985791_planegy.jpg" alt="PLANEGY"></p>
+<p>Unser Förderservice reicht von der Suche nach passenden Programmen bis zur Akquise von Mitteln bis 1,2 Mio. € aus BEW, KfW, BAFA und EU-Programmen. Wenn Sie ein Netz planen oder umbauen, können Sie <a href="https://planegy.de/kontakt" target="_blank" rel="noopener">Ihr Projekt mit uns besprechen</a>. Hilfreich sind dafür Verbrauchsdaten, ein Lageplan und eine Liste der vorhandenen Erzeuger.</p>
+<h2 id="haufige-fragen" tabindex="-1">Häufige Fragen</h2>
+<h3 id="was-ist-der-unterschied-zwischen-grundlast-und-spitzenlast" tabindex="-1">Was ist der Unterschied zwischen Grundlast und Spitzenlast?</h3>
+<p>Grundlast ist der Wärmebedarf, der fast das ganze Jahr anliegt, vor allem für Warmwasser, Prozesse und Netzverluste. Spitzenlast ist der zusätzliche Bedarf an wenigen sehr kalten Tagen oder zu kurzen Stoßzeiten. Grundlastanlagen sollen lange und gleichmäßig laufen, Spitzenlastanlagen müssen schnell und zuverlässig einspringen.</p>
+<h3 id="kommt-ein-warmenetz-ganz-ohne-spitzenlastkessel-aus" tabindex="-1">Kommt ein Wärmenetz ganz ohne Spitzenlastkessel aus?</h3>
+<p>Ja, wenn mehrere Grundlastmodule, Speicher und Laststeuerung zusammen auch eine längere Kälteperiode und den Ausfall eines Erzeugers abdecken. Das gelingt eher bei gut gedämmten Gebäuden und niedrigen Netztemperaturen. Lassen Sie es mit Stundenwerten eines sehr kalten Winters nachrechnen, bevor Sie auf den Kessel verzichten.</p>
+<h3 id="wie-wird-ein-warmenetz-an-das-stromnetz-gekoppelt" tabindex="-1">Wie wird ein Wärmenetz an das Stromnetz gekoppelt?</h3>
+<p>Die Verbindung läuft über Wärmepumpen, Elektrokessel und BHKW. Mit einem Speicher können Wärmepumpen dann laufen, wenn Strom günstig ist, und BHKW dann, wenn Strom gebraucht wird. Vorrang hat dabei immer die <a href="https://www.bew.berlin/binaries/content/assets/website/downloads/dekarbonisierungsfahrplan-fur-die-warmenetze.pdf" rel="nofollow noopener noreferrer" target="_blank">vollständige Deckung der Wärmelast</a>.</p>
+<h3 id="darf-ein-vorhandener-gaskessel-als-spitzenlastkessel-weiterlaufen" tabindex="-1">Darf ein vorhandener Gaskessel als Spitzenlastkessel weiterlaufen?</h3>
+<p>Im Bestandsnetz ist das übergangsweise möglich, solange das gesamte Netz die gesetzlichen Quoten einhält. Bis Ende 2044 muss die Wärme vollständig aus erneuerbaren Energien oder unvermeidbarer Abwärme stammen. Wer Fördermittel für die Transformation beantragt, muss beschreiben, wie alle fossilen Anlagen bis 2045 abgeschaltet werden.</p>
+<h3 id="wann-sollte-das-spitzenlastkonzept-entstehen" tabindex="-1">Wann sollte das Spitzenlastkonzept entstehen?</h3>
+<p>Eine erste Abschätzung gehört in die Wärmeplanung oder Vorstudie, die genaue Auslegung in die Machbarkeitsstudie. Vor der Bestellung von Anlagen sollten Brennstoff, Standort, Stromanschluss und Genehmigungsweg feststehen. Bei jedem größeren Netzausbau wird das Konzept mit den gemessenen Lastdaten aktualisiert.</p>
+<h2 id="quellen" tabindex="-1">Quellen</h2>
+<ul>
+<li><a href="https://www.bew.berlin/binaries/content/assets/website/downloads/dekarbonisierungsfahrplan-fur-die-warmenetze.pdf" rel="nofollow noopener noreferrer" target="_blank">Dekarbonisierungsfahrplan für die Wärmenetze, BEW Berliner Energie und Wärme</a></li>
+<li><a href="https://www.iea-dhc.org/fileadmin/documents/Annex_XIV/IEA_DHC_XIV-04_RE-PEAK_summary.pdf" rel="nofollow noopener noreferrer" target="_blank">RE-PEAK: Zusammenfassung, IEA DHC</a></li>
+<li><a href="https://www.qmholzheizwerke.ch/_Resources/Persistent/06fc7270659af7ca306710f7fe89ffec06b6acc9/20261102_PHB-QMH_2026_D_def.pdf" rel="nofollow noopener noreferrer" target="_blank">Planungshandbuch, QM Holzheizwerke</a></li>
+<li><a href="https://www.lfu.bayern.de/publikationen/get_pdf.htm?art_nr=lfu_klima_00152" rel="nofollow noopener noreferrer" target="_blank">Wärmenetze in Kommunen, Bayerisches Landesamt für Umwelt</a></li>
+<li><a href="https://www.umsicht.fraunhofer.de/content/dam/umsicht/de/dokumente/kompetenz/energie/leitfaden-nahwaerme.pdf" rel="nofollow noopener noreferrer" target="_blank">Leitfaden Nahwärme, Fraunhofer UMSICHT</a></li>
+<li><a href="https://www.stadtwerke-flensburg.de/fileadmin/user_upload/PDFs/1.3_Foerdepost/Expertengremium_Trafoplan.pdf" rel="nofollow noopener noreferrer" target="_blank">Unterlagen zum Transformationsplan, Stadtwerke Flensburg</a></li>
+<li><a href="https://www.bafa.de/SharedDocs/Downloads/DE/Energie/bew_merkblatt_3_1.pdf?__blob=publicationFile&amp;v=7" rel="nofollow noopener noreferrer" target="_blank">Merkblatt 3.1 zur Bundesförderung für effiziente Wärmenetze, BAFA</a></li>
+<li><a href="https://www.bafa.de/DE/Energie/Energieeffizienz/Waermenetze/Effiziente_Waermenetze/effiziente_waermenetze.html" rel="nofollow noopener noreferrer" target="_blank">Bundesförderung für effiziente Wärmenetze, Programmseite des BAFA</a></li>
+<li><a href="https://www.bdew.de/energie/bew-antraege-ab-01042026-bafa-merkblatt-bringt-klarheit/" rel="nofollow noopener noreferrer" target="_blank">BEW-Anträge ab April 2026, BDEW</a></li>
+<li><a href="https://www.eschborn.de/fileadmin/eschborn/Bilder/Tourismus/klimaschutz/Kommunale_W%C3%A4rmeplanung/MBS_Abwaerme-Rechenzentren-Eschborn-Frankfurt-LEA.pdf" rel="nofollow noopener noreferrer" target="_blank">Machbarkeitsuntersuchung Abwärme aus Rechenzentren, Stadt Eschborn</a></li>
+<li><a href="https://www.energiewechsel.de/KAENEF/Redaktion/DE/FAQ/Waermeplanung/faq-waermeplanung-wpg.html" rel="nofollow noopener noreferrer" target="_blank">Häufige Fragen zum Wärmeplanungsgesetz, BMWE</a></li>
+<li><a href="https://www.berlin.de/sen/uvk/umwelt/industrie-und-gewerbeanlagen/44-bimschv/" rel="nofollow noopener noreferrer" target="_blank">44. BImSchV, Informationen des Landes Berlin</a></li>
+</ul>
+<h2 id="empfehlungen" tabindex="-1">Empfehlungen</h2>
+<ul>
+<li><a href="https://planegy.de/blog/betreibermodelle-warmenetz" target="_blank" rel="noopener">Betreibermodelle für Wärmenetze: Vergleich und Auswahl</a></li>
+<li><a href="https://planegy.de/blog/warmenetz-verluste-reduzieren" target="_blank" rel="noopener">Wärmenetzverluste reduzieren: Die wirksamsten technischen Hebel</a></li>
+<li><a href="https://planegy.de/blog/leitungsrecht-warmenetz" target="_blank" rel="noopener">Leitungsrecht im Wärmenetz: Trassen rechtssicher sichern</a></li>
+<li><a href="https://planegy.de/blog/pv-power-to-heat-warmenetz" target="_blank" rel="noopener">PV und Power-to-Heat im Wärmenetz: Planung, Kosten, Förderung</a></li>
+</ul>
+    </div>
+    <div class="cta-banner">
+      <h3>Sie haben ein Energieprojekt?</h3>
+      <p>Beschreiben Sie uns kurz Ihre Ausgangssituation. Wir prüfen gemeinsam, ob und wie PLANEGY unterstützen kann.</p>
+      <a href="/kontakt">Projekt besprechen →</a>
+    </div>
+  </article>
+  <aside class="sidebar">
+    <div class="sidebar-card author-card">
+      <div class="author-avatar"><img src="alexios-donas.jpg" alt="Alexios Donas" style="width:100%;height:100%;border-radius:50%;object-fit:cover"></div>
+      <div class="author-name">Alexios Donas</div>
+      <div class="author-role">Energieberater & Gründer PLANEGY<br/>Zertifizierter Kommunaler Wärmemanager & European Energy Manager (EUREM)</div>
+      <a href="/kontakt" class="author-cta">Projekt besprechen</a>
+    </div>
+    <div class="sidebar-card">
+      <h3>📌 Leistungen</h3>
+      <a href="/leistungen" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Alle Leistungen</a>
+      <a href="/kommunen" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Für Kommunen</a>
+      <a href="/stadtwerke" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Für Stadtwerke</a>
+      <a href="/industrie" style="display:block;margin-top:.5rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Für Industrie &amp; Gewerbe</a>
+    </div>
+    <div class="sidebar-card">
+      <h3>📚 Mehr entdecken</h3>
+      <p style="font-size:.82rem;color:var(--slate);line-height:1.6">Weitere Fachartikel zu Energie, Wärmeplanung und Nachhaltigkeit im PLANEGY Blog.</p>
+      <a href="/blog" style="display:block;margin-top:.8rem;color:var(--blue);font-size:.85rem;font-weight:700;text-decoration:none">→ Alle Artikel</a>
+    </div>
+  </aside>
+</div>
+
+<footer>
+  <p>
+    <a href="/">Startseite</a>
+    <a href="/leistungen">Leistungen</a>
+    <a href="/projekte">Projekte</a>
+    <a href="/blog">Blog</a>
+    <a href="/impressum">Impressum</a>
+    <a href="/datenschutz">Datenschutz</a>
+    <a href="#cookie-einstellungen" data-consent-settings>Cookie-Einstellungen</a>
+  </p>
+  <p style="margin-top:.8rem">© 2027 PLANEGY – Alexios Donas · Waiblingen</p>
+</footer>
+
+</body>
+</html>
